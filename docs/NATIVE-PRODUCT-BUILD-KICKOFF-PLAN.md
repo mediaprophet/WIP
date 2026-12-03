@@ -251,3 +251,27 @@ flowchart TD
      - **Desktop/Server SKU B — Appliance / User-Agent Overlay (`/opt/webizen` on Unmodified Debian 13 `Trixie`):** `qualiadb.deb`, `webizen-hostd.deb`, and `webizen-os-shell.deb` (`libc6 >= 2.36`, piggyback overlay rather than a Debian fork).
      - **Downloadable Mobile Product:** Native `aether-native` Android/iOS & Debian Mobile `arm64` packages + Android 16 AVF `pKVM` Pocket Co-Signer (`PhonePocketCosignerAndElevator`) + `qualia-mobile-harness` companion pairing & WASM PWA fallback.
 - **Verification Gate:** Fresh-install launch receipts on target platforms confirming `:4242` `QDNF` + 5-meter usage accounting + Permissive Commons `WebizenSentinel` active on boot, Anvil-selected native GPU rendering (`Vulkan` / `CUDA` / `Metal` / `DX12` with tested `gpu-cpu-fallback`), Directory-first gate before user asset creation, `.qap`/`.qpkg` package verification (`poet`, `wellfair`, `cooperative-projects`, `Thoughtware Galaxy`), and preserved license/provenance notices.
+
+---
+
+## 5. Aligned Cross-Repository Pin Matrix & Qualification Summary (`2026-12-04`)
+
+All 14 repositories across the root hardware/scripting layer, core GPU/database/UI engines, production studios, native applications, and public `webizen.au` exhibition are aligned on unified Git revisions and pushed:
+
+| Tier | Repository | Branch | Pushed Commit SHA (`2026-12-04`) | Key Scope & Verification |
+| :--- | :--- | :--- | :--- | :--- |
+| **Root** | `anvil` | `main` | `10a0d68b6da66c6caa2eb1c4bc107f11034bf67c` | `NodeProfile64` (`.np64`), fastest native accelerator routing (`Vulkan`, `CUDA`, `Metal`, `DX12`, `NPU`), PQC transport alignment. |
+| **Root** | `vibe-script` | `main` | `a46fece984f9ffc06dc07773d2c9e7c3e9a736ce` | `vibescript-abi` host contracts, QUDT dimensional sidecars, zero-JS application scripting toolchain. |
+| **Rights** | `license` | `main` | `7584084e5a9d0a3011554746b5ffd8c46d694f95` | Human-centric rights ontology, CNSA 2.0 `QECP` / `ML-DSA-87` / `ML-KEM-768` schema & generator (`21/21` unittest + GitHub Pages CI passed). |
+| **Packaging** | `qap-compiler` | `main` | `307e424f0eb4597f4b25367faae70c5353dd362e` | `.qap` / `.qar` `QECP` (`Ed25519 + ML-DSA-87`) hybrid post-quantum signing (`qapc build-all` + 6-profile `check-env` + CI passed). |
+| **UI / Ring B** | `Aether` | `main` | `afceb624fc115291cbf05367b93fca83c9fba7b3` | `WP-NP-09` `E0` `chora-worker` MPL-2.0 sibling-worker ring-fence, `aws-lc-rs` `X25519MLKEM768` TLS (`check_gpu_policy.py` passed). |
+| **GPU Root** | `etalon` | `0.0.41.3` | `fbc48a3f9d6d183dbff5b727f866136ae37ed507` | Unified `anvil` (`10a0d68b`) & `vibescript-abi` (`a46fece9`) root pins, `etalon-wgsl-forge` roofline/bandit (`sync-repo-files --check` passed). |
+| **Foundation** | `qualiaDB` | `0.0.41.3` | `d12d43b18760ccbd317b2a886e26b6532aca7790` | `WP-NP-01..04` ontologies/directory/`:4242` `QDNF` & 5 meters, full `QECP` `ML-DSA-87` + `ML-KEM-768 + X25519` + `aws-lc-rs` TLS (`Etalon and VibeScript`, `WASM Release`, `QDNF MSVC` CI passed). |
+| **Studio** | `hypermedia-production` | `0.0.41.3` | `58900edd8257f39bde82306bd517267a9c5fb989` | `WP-NP-05` Directory-gated `"My Agents"` provenance, `.qar` cost lineage, `QECP` `.10d` `PROV`/`CBLD` sealing across all 400 morphisms. |
+| **Dev Tool** | `synth` | `0.0.41.3` | `ae94248d4ef46db72e82a8361c3314574bffe363` | `WP-NP-05` hosted `DirectoryAssetReadinessGate`, `QECP` update bundle verification (`update-qecp-fingerprint.hex`), pinned `etalon`/`qualiaDB`/`hypermedia`. |
+| **QApp** | `poet` | `0.0.41-poet-overhaul` | `254891cdc7501e52d846ec8172519668c610ed45` | `WP-NP-10` 10D **Thoughtware Galaxy** Studio, `VirtualEntity`/`VirtualProperty`, `Q42LEX` v4 UTF unrecorded-term lexicon, `QECP` PDF export (CI passed). |
+| **QApp** | `wellfair` | `0.0.41-wellfair-native-overhaul` | `172a3a37faae3a613f29b21ca6b7460072618730` | Fiduciary Sanctuary health/welfare/guardianship vault, `PqEnvelopeKeypair` (`ML-KEM-768 + X25519`) consent credentials (CI passed). |
+| **QApp** | `cooperative-projects` | `0.0.41-cooperative-projects-overhaul` | `af3e695bc9598a45ea9a839ac43cd77d13bfa301` | `WP-NP-02`/`04` multi-principal delegation, civics topic scopes, `FoundationalBootstrappingTranche`, `.q42` directory & `QECP` agreements (CI passed). |
+| **OS Shell** | `webizen-os-shell` | `main` | `aaf6525005133282abfc135c5df3e3eed4204490` | `WP-NP-07`/`08`/`11` real `.q42` Directory, 400-morphism Synth, native Anvil `webizen.au` surface, `package-dual-sku`, 6-target `.deb`, `C1` window smoke passed. |
+| **Public Web** | `webizen-website` | `main` | `4c0bd9d904cbca13d58932c1eb3287800b805b27` | `WP-NP-06` `:4242` native Anvil elevation, Space Camp (`M0..M2`), `QECP` manifest verification, `25,781,819`-byte (`24.59 MiB < 25 MiB`) WASM fallback deployed to `https://webizen.au`. |
+
