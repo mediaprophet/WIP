@@ -30,13 +30,14 @@ This rollout consolidates three major multi-agent engineering waves landed acros
 
 ---
 
-## 2. Synchronized Release Tag & Commit Matrix (`2026-12-07`)
+## 2. Synchronized Release Tag & Commit Matrix (`2026-12-07`, Cascaded Pins)
 
 | Repository | Branch | Release Tag | Commit SHA | Highlight Scope |
 | :--- | :--- | :--- | :--- | :--- |
-| **`mediaprophet/qualiaDB`** | `0.0.41.4` | `v0.0.41.11` | `0d45dde8b` | PQC M1–M5 (`PQC-1..10`), 63 QUDT v3.5.3 units, SHACL natural-order ontologies, `mmap` `KAnonShardView`, LWE `BioSeal`, `anchor_pqc_bindings` & E2E matrix |
-| **`mediaprophet/hypermedia-production`** | `0.0.41.3` | `v0.0.41.8` | `2168199` | `1,186`-morphism (`84` categories / `3,558` `NQuin48`s, `1,186/1,186` explicit `ParamSpec`), `#![no_std]` `CA-Polar(256,112)` SCL-8, `0xF9AD` $D_4$ sync, fountain tiler, `S1`/`S2` caller meshes, `S3`–`S6` carriers |
-| **`mediaprophet/etalon`** | `0.0.41.3` | `v0.0.41.6` | `222744c` | 5 `naga`-validated `EmfCellRecord64` anchor vision WGSL shaders, 5-frame `LlrRingBuffer`, `< 30 ms` Live Photon Loop |
+| **`mediaprophet/etalon`** | `0.0.41.3` | `v0.0.41.6` | `66b2888` | 5 `naga`-validated `EmfCellRecord64` anchor vision WGSL shaders, 5-frame `LlrRingBuffer`, `< 30 ms` Live Photon Loop + `rustfmt` green |
+| **`mediaprophet/qualiaDB`** | `0.0.41.4` | `v0.0.41.12` | `12f1abb69` | PQC M1–M5 (`PQC-1..10`), 63 QUDT v3.5.3 units, SHACL natural-order ontologies, `mmap` `KAnonShardView`, LWE `BioSeal`, `anchor_pqc_bindings` & E2E matrix; `etalon` pin + `Cargo.lock` + `etalon-revision.txt` synced (`8/8` identity tests) |
+| **`mediaprophet/hypermedia-production`** | `0.0.41.3` | `v0.0.41.9` | `e9964bc` | `1,186`-morphism (`84` categories / `3,558` `NQuin48`s, `1,186/1,186` explicit `ParamSpec`), `#![no_std]` `CA-Polar(256,112)` SCL-8, `0xF9AD` $D_4$ sync, fountain tiler, `S1`/`S2` caller meshes, `S3`–`S6` carriers; cascaded `etalon` & `qualiaDB` pins |
+| **`mediaprophet/synth`** | `0.0.41.3` | `v0.0.41.24` | `aa909434` | `1,186`-morphism catalog + `[70]`–`[84]` category handbooks + cascaded `qualiaDB` (`v0.0.41.12`) & `hypermedia-production` (`v0.0.41.9`) pins |
 | **`mediaprophet/poet`** | `0.0.41-poet-overhaul` | `v0.0.41.1` | `a670f80` | 10D Thoughtware Galaxy + ISO PDF/VT delta tiles, micro-kerning, jacquard tags, vintage weave PUF, `Aether` Safe-Call Trust HUD |
 | **`mediaprophet/wellfair`** | `0.0.41-wellfair-native-overhaul` | `v0.0.41.1` | `9fdff7c` | `SanctuaryBioSealVault`, 4-layer live-call anti-deepfake shield, 6-stage custody FSM, ACL s 100 receipts, stalker block-lists, epoch-locked NFC child capsules, `.qar` archiver |
 | **`mediaprophet/webizen-host`** | `main` | `v0.0.41.1` | `c0db8b4` | `AnchorDataboxBridge` Solid TriG/JSON-LD ↔ `.q42` adapter, `/public/shards/{000..fff}.q42` endpoint, SHACL-gated LDN guardian inbox |
