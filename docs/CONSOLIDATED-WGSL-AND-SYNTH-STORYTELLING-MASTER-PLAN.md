@@ -183,17 +183,40 @@ All 8 CLI subcommands (`synth story ...`) share 1:1 schema parity with `synth-mc
 
 ---
 
-## 7. Topological `0.0.41.5-emf-wesl-story` Remote Branch & Commit SHA Ledger
+## 7. Reconciled Topological `0.0.41.5-emf-wesl-story` Remote Branch & Commit SHA Ledger
 
-All 8 modified repositories have been pushed to `origin/0.0.41.5-emf-wesl-story` (leaving `0.0.42` reserved for release and avoiding any overwrite of locally advanced `0.0.41.3` / `0.0.41.4` / `main` working branches):
+All 8 modified repositories have been reconciled with today's active `origin` pushes (`etalon:0.0.41.3 @ 5da1138`, `qualiaDB:0.0.41.4 @ 6d231ff11`, `webizen-website:main @ 1027cd0`) and pushed strictly onto `origin/0.0.41.5-emf-wesl-story` (keeping `0.0.42` reserved for release and leaving `0.0.41.3`, `0.0.41.4`, and `main` untouched):
 
-| Tier | Repository | Remote Branch | Base Commit | Pushed Commit SHA |
+| Tier | Repository | Active `origin` Branch Merged In | Reconciled Cloud Branch | Final Reconciled Commit SHA |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tier 0** | `mediaprophet/anvil` | `origin/0.0.41.5-emf-wesl-story` | `0334faa` (`main`) | `1280ad7640b85444279f9ce16eb7c94c6635b820` |
-| **Tier 1** | `mediaprophet/etalon` | `origin/0.0.41.5-emf-wesl-story` | `419c068` (`0.0.41.3`) | `0a591b99c1129f11d750803671bdcefeac2c94d5` |
-| **Tier 2** | `mediaprophet/qualiaDB` | `origin/0.0.41.5-emf-wesl-story` | `8b593a618` (`0.0.41.4`) | `49099238bf34b3a33a70472c703481dc30785570` |
-| **Tier 3** | `mediaprophet/hypermedia-production` | `origin/0.0.41.5-emf-wesl-story` | `0928c5f` (`0.0.41.3`) | `bb07693c138b4c500ee4e43d057a9619c30b3f61` |
-| **Tier 4** | `mediaprophet/synth` | `origin/0.0.41.5-emf-wesl-story` | `b4e51a4` (`0.0.41.3`) | `837637a798b9ea589c8b40b9ee879fff4b43962d` |
-| **Tier 5A** | `mediaprophet/poet` | `origin/0.0.41.5-emf-wesl-story` | `90861dd` (`0.0.41-poet-overhaul`) | `eca2d85df31c50c59f767f32700b53a60ee88f57` |
-| **Tier 5B** | `mediaprophet/webizen-website` | `origin/0.0.41.5-emf-wesl-story` | `6f50d13` (`main`) | `2692b8e52180e6ec467d16ff9d17c459526e5acd` |
-| **Tier 5C** | `mediaprophet/WIP` | `origin/0.0.41.5-emf-wesl-story` | `8b7f63a` (`main`) | Recorded on `origin/0.0.41.5-emf-wesl-story` |
+| **Tier 0** | `mediaprophet/anvil` | `main @ 0334faa` | `origin/0.0.41.5-emf-wesl-story` | `1280ad7640b85444279f9ce16eb7c94c6635b820` |
+| **Tier 1** | `mediaprophet/etalon` | `0.0.41.3 @ 5da1138` (`mesh.wgsl` botanical SGGX) | `origin/0.0.41.5-emf-wesl-story` | `ea67b89e203f4092411516b4116f604c7753125f` |
+| **Tier 2** | `mediaprophet/qualiaDB` | `0.0.41.4 @ 6d231ff11` (`portal_water_state`, `water_controls`) | `origin/0.0.41.5-emf-wesl-story` | `3ed477fedcc2fdc9c035b306445116b95fed800a` |
+| **Tier 3** | `mediaprophet/hypermedia-production` | `0.0.41.3 @ 0928c5f` | `origin/0.0.41.5-emf-wesl-story` | `b347faeec1c78119b30ce0ea1e78446d1c3dfe36` |
+| **Tier 4** | `mediaprophet/synth` | `0.0.41.3 @ b4e51a47` | `origin/0.0.41.5-emf-wesl-story` | `69e8b69594a650989714fc6c086ea4442b00f555` |
+| **Tier 5A** | `mediaprophet/poet` | `0.0.41-poet-overhaul @ 90861dd` | `origin/0.0.41.5-emf-wesl-story` | `eca2d85df31c50c59f767f32700b53a60ee88f57` |
+| **Tier 5B** | `mediaprophet/webizen-website` | `main @ 1027cd0` (Zero-Asset Construct + `.hmc` RDF) | `origin/0.0.41.5-emf-wesl-story` | `ce574f84d3e1e9c6c91fd25c0ebcc4740067029d` |
+| **Tier 5C** | `mediaprophet/WIP` | `main @ 8b7f63a` | `origin/0.0.41.5-emf-wesl-story` | Recorded on `origin/0.0.41.5-emf-wesl-story` |
+
+---
+
+## 8. Open-Universe Construct (`webizen-website`), Zero-Asset Architecture & Standalone `.hmc` / `Q42EMF64` Twin Integration Requirements
+
+To ensure complete continuity between the online WESL / `.emf` wave-optics shader upgrade and the live Open-Universe Construct (`webizen-website` + standalone `intenteco/*` and `qualia-poiesis/*` asset repositories), the following six architectural invariants and shader-coupling contracts govern all runtime, authoring, and CI paths:
+
+1. **Zero-Asset CI Gate (`tooling/copy_aaa_review.py --check`):**
+   - `webizen-website` MUST contain **0** binary 3D/field assets (`.10d`, `.hmc`, `.glb`, `.bin`, `.f32`) and MUST NOT contain `packages/` or `production/` directories.
+   - All biosphere taxa live in standalone `intenteco/<species-or-hydrology-slug>` repositories (e.g., `intenteco/cotter-bend-river @ be909e7`, `intenteco/cotter-bend-terrain @ 3f95f0e`), and all made-world artifacts live in standalone `qualia-poiesis/<thing-slug>` repositories (e.g., `qualia-poiesis/jayco-vintage-windup-camper @ 3343eb4`).
+2. **Strict Asset vs. Place RDF Separation:**
+   - World placements, specimen occurrences, and SHA-256-verified `hmcArchiveUrl` bindings (`30/30` species in `data/ewm/species-catalog.{ttl,q42}` and `110` place bindings across `data/ewm/places/*.{n3,ttl,q42}`) live strictly in Place RDF/Q42 graphs — never inside standalone `.hmc` asset repositories.
+3. **One Continuous Open-Universe Simulation (`HeliocentricIcrf -> PlanetaryWgs84 -> LocalEnu`):**
+   - Never fragment the experience into separate "multiple worlds" UI silos. Top-bar spatial anchors (`Cotter Bend · Camp`, `Murrumbidgee Valley`, `Orbital · Earth–Sun`) traverse continuous multi-scale coordinates across `ScaleRegime` (`HeliocentricIcrf`, `PlanetaryWgs84`, `LocalEnu`), backed by `df64` / sector-relative camera rebasing (`ECO-01`) and `MobileWebGl2EmfPolicy` (`H0` `<= 14` TU budget on mobile phones).
+4. **Canonical `.hmc` + `Q42EMF64` v4 Water & Creek Authority (`lush-woodland-water.hmc`):**
+   - `intenteco/cotter-bend-river/dist/variants/lush-woodland-water.hmc` (`QBDL` v1 containing Holographic 10D v2 `geometry/water-surface.10d`, `Q42VOL` v4 `ontology/hydrology.q42`, and `Q42EMF64` v4 `fields/water-optics.emf` with `32` Hilbert-3D `instantaneous_E_B_v1` bricks) is the sole water source; legacy `WTR1`/`.bin` water and `canberra-reference-terrain` (which previously occluded the river channel) are rejected/evicted fail-closed.
+   - `scene_q42::water_from_bytes` and `PortalWaterState::admit_emf_optics_envelope` validate `Q42EMF64` v4 (`CRC-32C` + `QUALIA-FIELD-INDEX-v1` `BLAKE3`) fail-closed and couple Malmberg–Maryott permittivity-derived temperature (`epsilon_relative -> °C`) and conductivity-derived salinity (`S/m -> PSU`) directly into `etalon-render`'s 4-lane Quan–Fry dispersive + Brewster Stokes + Case-2 Beer–Lambert `water.wgsl`.
+5. **Upgraded Online Botanical PROSPECT-D `.emf` + SGGX Foliage & Live RDF Diagnostic Timeline (`<script type="text/n3" id="qualia-diagnostic-timeline">`):**
+   - `etalon-render`'s `mesh.wgsl` executes branchless (`select()`) 4-lane `.emf` PROSPECT-D chlorophyll *a+b* Beer–Lambert mesophyll transmittance (`[0.445, 0.545, 0.610, 0.675]` µm) + SGGX cuticular wax Cauchy Fresnel velvet rim sheen + Vogel 4-order wind sway, feeding linear `CIE 1931 XYZ` temporal resolve (`OUT-04`) and wide-gamut `Rec.2020 -> AgX` display transform (`OUT-01`), with `0` `DiagnosticTimeline` violations (`LegacyAssetMounted`, `DualWaterPlaneCollision`, `RiverTerrainOcclusion`, `MetricEnvelopeViolation`, `FoliageShaderFallback`, `PostBootAssetWipeout`).
+6. **Human Interaction & Made-World Actuation Invariants:**
+   - **Input Contract:** Right-click (`button == 2`) opens the Webizen contextual radial menu (suppressing the native browser context menu); left-click (`button == 0`) in `Observe` / `Walk` modes (not `Drive` / `Fly`) walks to clicked terrain or objects.
+   - **1980s Jayco Wind-Up Camper (`qualia-poiesis/jayco-vintage-windup-camper`):** Starts unhitched and unpacked at camp (`7.6 m` separation from the VW Passat B7 field car, within its SI metric envelope `[1.6..2.30 m W, 1.1..2.35 m H, 3.0..5.20 m L]`), enforcing the `Packed-before-Hitch` state-machine interlock in `source/actuation.vibe`.
+
