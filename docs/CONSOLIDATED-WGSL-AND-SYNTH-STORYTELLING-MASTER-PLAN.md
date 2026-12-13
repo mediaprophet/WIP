@@ -183,20 +183,20 @@ All 8 CLI subcommands (`synth story ...`) share 1:1 schema parity with `synth-mc
 
 ---
 
-## 7. Reconciled Topological `0.0.41.5-emf-wesl-story` Remote Branch & Commit SHA Ledger
+## 7. Unified `origin/0.0.41.6` (and `origin/0.0.41.5-emf-wesl-story`) Topological Remote Branch & Commit SHA Ledger
 
-All 8 modified repositories have been reconciled with today's active `origin` pushes (`etalon:0.0.41.3 @ 5da1138`, `qualiaDB:0.0.41.4 @ 6d231ff11`, `webizen-website:main @ 1027cd0`) and pushed strictly onto `origin/0.0.41.5-emf-wesl-story` (keeping `0.0.42` reserved for release and leaving `0.0.41.3`, `0.0.41.4`, and `main` untouched):
+All 8 modified repositories have been reconciled with today's active `origin` pushes (`etalon:0.0.41.3 @ 5da1138`, `qualiaDB:0.0.41.4 @ 6d231ff11`/`1d8ca3e34`, `webizen-website:main @ 1027cd0`), verified against CI (`tombi`, `typos`, `prettier`, `rustfmt`, `-D warnings`, `ab_glyph 0.2.33`/`owned_ttf_parser 0.25.3`, and `phenomenal_shader_modules_parse`), and consolidated onto a single unified **`origin/0.0.41.6`** branch across all 8 repositories (with `origin/0.0.41.5-emf-wesl-story` pointing to the exact same commits, keeping `0.0.42` reserved for release and leaving `0.0.41.3`, `0.0.41.4`, and `main` untouched):
 
-| Tier | Repository | Active `origin` Branch Merged In | Reconciled Cloud Branch | Final Reconciled Commit SHA |
+| Tier | Repository | Active `origin` Branch Merged In | Unified Consolidated Branch | Final Green Commit SHA |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tier 0** | `mediaprophet/anvil` | `main @ 0334faa` | `origin/0.0.41.5-emf-wesl-story` | `1280ad7640b85444279f9ce16eb7c94c6635b820` |
-| **Tier 1** | `mediaprophet/etalon` | `0.0.41.3 @ 5da1138` (`mesh.wgsl` botanical SGGX) | `origin/0.0.41.5-emf-wesl-story` | `ea67b89e203f4092411516b4116f604c7753125f` |
-| **Tier 2** | `mediaprophet/qualiaDB` | `0.0.41.4 @ 6d231ff11` (`portal_water_state`, `water_controls`) | `origin/0.0.41.5-emf-wesl-story` | `3ed477fedcc2fdc9c035b306445116b95fed800a` |
-| **Tier 3** | `mediaprophet/hypermedia-production` | `0.0.41.3 @ 0928c5f` | `origin/0.0.41.5-emf-wesl-story` | `b347faeec1c78119b30ce0ea1e78446d1c3dfe36` |
-| **Tier 4** | `mediaprophet/synth` | `0.0.41.3 @ b4e51a47` | `origin/0.0.41.5-emf-wesl-story` | `69e8b69594a650989714fc6c086ea4442b00f555` |
-| **Tier 5A** | `mediaprophet/poet` | `0.0.41-poet-overhaul @ 90861dd` | `origin/0.0.41.5-emf-wesl-story` | `eca2d85df31c50c59f767f32700b53a60ee88f57` |
-| **Tier 5B** | `mediaprophet/webizen-website` | `main @ 1027cd0` (Zero-Asset Construct + `.hmc` RDF) | `origin/0.0.41.5-emf-wesl-story` | `ce574f84d3e1e9c6c91fd25c0ebcc4740067029d` |
-| **Tier 5C** | `mediaprophet/WIP` | `main @ 8b7f63a` | `origin/0.0.41.5-emf-wesl-story` | Recorded on `origin/0.0.41.5-emf-wesl-story` |
+| **Tier 0** | `mediaprophet/anvil` | `main @ 0334faa` | `origin/0.0.41.6` | `1280ad7640b85444279f9ce16eb7c94c6635b820` |
+| **Tier 1** | `mediaprophet/etalon` | `0.0.41.3 @ 5da1138` (`mesh.wgsl` botanical SGGX) | `origin/0.0.41.6` | `f02b1aaa0622819936e12f05c4b8026b8a8f38f6` |
+| **Tier 2** | `mediaprophet/qualiaDB` | `0.0.41.4 @ 6d231ff11` (`portal_water_state`, `water_controls`) | `origin/0.0.41.6` | `52ff687bfc7111c56f7326ac5a2a80e90af27066` |
+| **Tier 3** | `mediaprophet/hypermedia-production` | `0.0.41.3 @ 0928c5f` | `origin/0.0.41.6` | `639cde2c1d52f58bade57b35dfb55c3cd7e61996` |
+| **Tier 4** | `mediaprophet/synth` | `0.0.41.3 @ b4e51a47` | `origin/0.0.41.6` | `8aa6035af08e5307710a5197a9ae4e36683e1c93` |
+| **Tier 5A** | `mediaprophet/poet` | `0.0.41-poet-overhaul @ 90861dd` | `origin/0.0.41.6` | `eca2d85df31c50c59f767f32700b53a60ee88f57` |
+| **Tier 5B** | `mediaprophet/webizen-website` | `main @ 1027cd0` (Zero-Asset Construct + `.hmc` RDF) | `origin/0.0.41.6` | `ce574f84d3e1e9c6c91fd25c0ebcc4740067029d` |
+| **Tier 5C** | `mediaprophet/WIP` | `main @ 8b7f63a` | `origin/0.0.41.6` | Recorded on `origin/0.0.41.6` |
 
 ---
 
