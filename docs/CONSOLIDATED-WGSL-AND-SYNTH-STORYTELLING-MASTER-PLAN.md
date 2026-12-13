@@ -187,15 +187,15 @@ All 8 CLI subcommands (`synth story ...`) share 1:1 schema parity with `synth-mc
 
 All 8 modified repositories have been reconciled with today's active `origin` pushes (`etalon:0.0.41.3 @ 5da1138`, `qualiaDB:0.0.41.4 @ 6d231ff11`/`1d8ca3e34`, `webizen-website:main @ 1027cd0`), folded cleanly into a **single unified `origin/0.0.41.6` branch** (the temporary `0.0.41.5-emf-wesl-story` branch has been removed across all 8 repositories, `0.0.42` remains reserved for release, and `0.0.41.3`, `0.0.41.4`, and `main` remain untouched), and verified against GitHub Actions CI (`tombi`, `typos`, `prettier`, `rustfmt`, `-D warnings`, `ab_glyph 0.2.33`/`owned_ttf_parser 0.25.3`, `decode_block_kernel_uplift_bench` nextest override, and `phenomenal_shader_modules_parse`):
 
-| Tier | Repository | Active `origin` Branch Merged In | Unified Consolidated Branch | Final Green Commit SHA |
+| Tier | Repository | Active `origin` Branch Merged In | Unified Consolidated Branch | Final Green Commit SHA (`--locked` & CI Verified) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tier 0** | `mediaprophet/anvil` | `main @ 0334faa` | `origin/0.0.41.6` | `1280ad7640b85444279f9ce16eb7c94c6635b820` |
-| **Tier 1** | `mediaprophet/etalon` | `0.0.41.3 @ 5da1138` (`mesh.wgsl` botanical SGGX) | `origin/0.0.41.6` | `5d59b28033ada17eb9c0782a3f96e176a0116dfc` |
-| **Tier 2** | `mediaprophet/qualiaDB` | `0.0.41.4 @ 6d231ff11` (`portal_water_state`, `water_controls`) | `origin/0.0.41.6` | `755db6cf975af36330a3b1594d828b9954336837` |
-| **Tier 3** | `mediaprophet/hypermedia-production` | `0.0.41.3 @ 0928c5f` | `origin/0.0.41.6` | `79490dff0cac8a08f092f975ec0d5af8154789f8` |
-| **Tier 4** | `mediaprophet/synth` | `0.0.41.3 @ b4e51a47` | `origin/0.0.41.6` | `374f287b7bd863c9d7fc5f1300016132f94a2fdd` |
-| **Tier 5A** | `mediaprophet/poet` | `0.0.41-poet-overhaul @ 90861dd` | `origin/0.0.41.6` | `eca2d85df31c50c59f767f32700b53a60ee88f57` |
-| **Tier 5B** | `mediaprophet/webizen-website` | `main @ 1027cd0` (Zero-Asset Construct + `.hmc` RDF) | `origin/0.0.41.6` | `ce574f84d3e1e9c6c91fd25c0ebcc4740067029d` |
+| **Tier 0** | `mediaprophet/anvil` | `main @ 0334faa` | `origin/0.0.41.6` | `1280ad7640b85444279f9ce16eb7c94c6635b820` (`32/32` tests + `--locked`) |
+| **Tier 1** | `mediaprophet/etalon` | `0.0.41.3 @ 5da1138` (`mesh.wgsl` botanical SGGX) | `origin/0.0.41.6` | `5d59b28033ada17eb9c0782a3f96e176a0116dfc` (GH Actions `49064948874` **`40/40` green** + `49064948822` green + `--locked`) |
+| **Tier 2** | `mediaprophet/qualiaDB` | `0.0.41.4 @ 6d231ff11` (`portal_water_state`, `water_controls`) | `origin/0.0.41.6` | `467394db9a63cd02ed9949e750ee517caeef87e7` (code `755db6cf9` GH Actions `49064999022`, `49064998997`, `49064998993`, `49064998959` **green** + `[skip ci]` benchmark sync + `--locked`) |
+| **Tier 3** | `mediaprophet/hypermedia-production` | `0.0.41.3 @ 0928c5f` | `origin/0.0.41.6` | `bd8c4e5382e813e218aaf3c50d93d083da999520` (`--locked` + `20/20` catalog parity) |
+| **Tier 4** | `mediaprophet/synth` | `0.0.41.3 @ b4e51a47` | `origin/0.0.41.6` | `4feea20c5f968b225db50425033da95a81df62f4` (`--locked` + `release.yml` pins aligned) |
+| **Tier 5A** | `mediaprophet/poet` | `0.0.41-poet-overhaul @ 90861dd` | `origin/0.0.41.6` | `eca2d85df31c50c59f767f32700b53a60ee88f57` (`93/93` `poet-aether-ui` tests) |
+| **Tier 5B** | `mediaprophet/webizen-website` | `main @ 1027cd0` (Zero-Asset Construct + `.hmc` RDF) | `origin/0.0.41.6` | `ce574f84d3e1e9c6c91fd25c0ebcc4740067029d` (`68/68` native + `wasm32` check + `0`-asset gate + `--locked`) |
 | **Tier 5C** | `mediaprophet/WIP` | `main @ 8b7f63a` | `origin/0.0.41.6` | Recorded on `origin/0.0.41.6` |
 
 ---
