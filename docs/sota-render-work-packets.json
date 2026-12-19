@@ -233,7 +233,7 @@
       "title": "Multi-Layer Height-Blended Terrain Splatting, Triplanar Cliffs & Decals (terrain.wgsl)",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB", "mediaprophet/hypermedia-production"],
       "depends_on": ["WP-SOTA-08"],
-      "status": "IN_PROGRESS",
+      "status": "ACCEPTED",
       "redirect_count": 0,
       "required_probes": ["terrain_triplanar_probe", "pass_trace_reachability"],
       "required_aovs": ["beauty", "albedo", "normal", "orm"],
@@ -241,7 +241,13 @@
         "Dedicated terrain.wgsl supports 4-8 height-blended PBR splat layers, automatic world-space triplanar cliff mapping, shoreline wetness darkening/roughness, CDLOD tessellation, and decal projection",
         "Zero UV stretching on steep slopes (>45 deg) and seamless root/waterline transitions verified visually"
       ],
-      "evidence": [],
+      "evidence": [
+        "etalon@0.0.41.6:1a6335fa53033c4d9d538fe2ba123d923960d5c0",
+        "qualiaDB@0.0.41.6:18f7e948eecb14114881f8cc2eac099ed5dce480",
+        "etalon-render: 707/707 tests passing (WGSL + SPIR-V + WebGL2 ES300 at 11/14 TUs & 1344B UBO for terrain, terrain_shadow, terrain_ao_prepass)",
+        "qualia-core-db: 17/17 GPU pixel tests + 3/3 sota_optical_probes + Prism tests passing (steep cliff >55deg isotropy=0.7145, wet_roughness=0.184 vs dry=0.877, 2 projected decals 4595px delta, terrain_splat live pass)",
+        "Independent Adversarial QA Reviewer: VERDICT PASS (0 redirects; terrain_triplanar beauty/albedo/normal/orm PNGs visually verified)"
+      ],
       "escalation_log": []
     },
     {
@@ -250,7 +256,7 @@
       "title": "Wire MeshSlabArenaGpu, 2-Phase HZB Indirect Culling & GPU Biome Scatter",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-09"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["pass_trace_reachability", "hzb_indirect_cull_probe"],
       "required_aovs": ["beauty", "lod_heatmap", "shadow"],
