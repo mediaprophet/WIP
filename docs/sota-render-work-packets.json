@@ -209,7 +209,7 @@
       "title": "Temporal Multi-Ring GTAO + Bent Normals + Screen-Space Contact Shadows",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-07"],
-      "status": "IN_PROGRESS",
+      "status": "ACCEPTED",
       "redirect_count": 0,
       "required_probes": ["shadow_grounding", "gtao_crevice_probe"],
       "required_aovs": ["beauty", "ao", "shadow"],
@@ -218,7 +218,13 @@
         "Short-range screen-space contact shadow raymarch anchors small objects/foliage/feet to terrain",
         "Zero banding artifacts in ao.png and verified crevice grounding on beauty.png"
       ],
-      "evidence": [],
+      "evidence": [
+        "etalon@0.0.41.6:097d639bb474f03aff2986c5ad79657f3e2fe721",
+        "qualiaDB@0.0.41.6:2dbcb6f988062e4fa54e31f13472dde3aef6d0e1",
+        "etalon-render: 704/704 tests passing (WGSL + SPIR-V + WebGL2 ES300 strictly <= 14 TUs via packed Rgba8Unorm GTAO + octahedral bent normals + contact shadow)",
+        "qualia-core-db: 17/17 GPU pixel tests + 3/3 sota_optical_probes + Prism tests passing (open_floor_ao=0.9998, crevice_ao_p10=0.5373, temporal_delta=0.000229, 10 active GPU passes)",
+        "Independent Adversarial QA Reviewer: VERDICT PASS (0 redirects; ao.png, gtao_crevice_ao.png, gtao_crevice.png visually verified with zero legacy box/ring banding)"
+      ],
       "escalation_log": []
     },
     {
@@ -227,7 +233,7 @@
       "title": "Multi-Layer Height-Blended Terrain Splatting, Triplanar Cliffs & Decals (terrain.wgsl)",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB", "mediaprophet/hypermedia-production"],
       "depends_on": ["WP-SOTA-08"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["terrain_triplanar_probe", "pass_trace_reachability"],
       "required_aovs": ["beauty", "albedo", "normal", "orm"],
