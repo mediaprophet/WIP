@@ -161,7 +161,7 @@
       "title": "Wire Clustered Multi-Light (cluster_light.wgsl) + LTC Area Lights into PortalGpu",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-03"],
-      "status": "IN_PROGRESS",
+      "status": "ACCEPTED",
       "redirect_count": 0,
       "required_probes": ["pass_trace_reachability", "multi_light_cluster_probe"],
       "required_aovs": ["beauty", "indirect"],
@@ -170,7 +170,13 @@
         "mesh.wgsl evaluates directional, point, spot, and LTC rect/disk/sphere area lights from the active cluster list with physical inverse-square falloff",
         "Multi-light night/interior probe visually verifies crisp local lighting and specular area highlights"
       ],
-      "evidence": [],
+      "evidence": [
+        "etalon@0.0.41.6:3fe52d5cec9de172bc3108d8971dc2f0715999cd",
+        "qualiaDB@0.0.41.6:81f515a5791def44a133587ac16a90684081293f",
+        "etalon-render: 703/703 tests passing (WGSL + SPIR-V + WebGL2 ES300 <= 14 TUs & <= 16 KiB UBOs)",
+        "qualia-core-db: 17/17 GPU pixel tests + 3/3 sota_optical_probes + Prism tests passing (cluster_light_cull dispatches=2, 1024 frustum clusters, Heitz LTC rect area + point + spot separation PASS)",
+        "Independent Adversarial QA Reviewer: VERDICT PASS (0 redirects; multi_light_cluster.png visually verified)"
+      ],
       "escalation_log": []
     },
     {
@@ -179,7 +185,7 @@
       "title": "Wire 4-Cascade CSM (2048-4096) + PCSS Soft Shadows + Local Shadow Atlas",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-06"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["shadow_grounding", "pass_trace_reachability"],
       "required_aovs": ["beauty", "shadow"],
