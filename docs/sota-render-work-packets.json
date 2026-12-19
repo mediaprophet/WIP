@@ -143,8 +143,8 @@
       "title": "Re-Author & Visually Verify cotter-bend-river Reference Environment Proof",
       "repos": ["intenteco/cotter-bend-river", "mediaprophet/synth"],
       "depends_on": ["WP-SOTA-02", "WP-SOTA-03", "WP-SOTA-04"],
-      "status": "IN_PROGRESS",
-      "redirect_count": 0,
+      "status": "ACCEPTED",
+      "redirect_count": 1,
       "required_probes": ["hmc_texture_integrity", "zero_fallback_enforcement"],
       "required_aovs": ["beauty", "albedo", "normal", "orm", "ao", "shadow"],
       "acceptance_criteria": [
@@ -152,7 +152,14 @@
         "Headless render under ETALON_STRICT_NO_FALLBACK=1 succeeds with zero neutral fallbacks",
         "Independent QA Reviewer visually approves beauty + AOV renders showing textured rock/cobble, reflected sky on water, and grounded shadows"
       ],
-      "evidence": [],
+      "evidence": [
+        "hypermedia-production@0.0.41.6:f76dfddf12e7d3372efa87bb02209f088eff84ec (world-scale mode=box UV projection with positive Jacobian)",
+        "synth@0.0.41.6:65f4ea8981eca463dc0e5af7199ef1dcac668c0e (--aov CLI/env capture + synced pins)",
+        "intenteco/cotter-bend-river@main:9c1e01a (committed locally; org push requires intenteco write token or fork PR)",
+        "cotter-bend-river.hmc: 12/12 verified textures/sha256/* maps, 47 MAT4 materials & contiguous ranges preserved across lod0/lod1/lod2, 0 dangling digests",
+        "Headless llvmpipe synth preview under ETALON_STRICT_NO_FALLBACK=1: auto_discovered=true, resident=12/12, active_tonemap=agx, ibl_cubemap_bound=true, sun_shadow_csm4, ao_temporal_denoise, all 5 fallback counters=0",
+        "Independent Adversarial QA Reviewer: VERDICT PASS after 1 redirect (all 10 PNGs including beauty, corridor-closeup, and all 6 AOVs visually verified)"
+      ],
       "escalation_log": []
     },
     {
