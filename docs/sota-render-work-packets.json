@@ -311,8 +311,8 @@
       "title": "MAT5 Extended Optical BSDF Layers & World-Scale Micro-Detail Maps",
       "repos": ["mediaprophet/qualiaDB", "mediaprophet/etalon", "mediaprophet/hypermedia-production"],
       "depends_on": ["WP-SOTA-10"],
-      "status": "IN_PROGRESS",
-      "redirect_count": 0,
+      "status": "ACCEPTED",
+      "redirect_count": 1,
       "required_probes": ["mat5_optical_layers_probe"],
       "required_aovs": ["beauty", "albedo", "normal", "orm"],
       "acceptance_criteria": [
@@ -320,8 +320,19 @@
         "Backward-compatible automatic admission of existing MAT4 assets",
         "Material look-dev ball gallery visually verifies all 6 optical layers cleanly"
       ],
-      "evidence": [],
-      "escalation_log": []
+      "evidence": [
+        "etalon@0.0.41.6:c8dcb3bd4a1bceb596779a8c5759607936e75c61",
+        "qualiaDB@0.0.41.6:7eb03ec43aa44f457e17a6be530570999b90dfed",
+        "hypermedia-production@0.0.41.6:df6a77dab0941a268d49159ec57ec5e9fd3741a6",
+        "etalon-render: 709 + 2 sota_visual_audit tests passing (WGSL + SPIR-V + WebGL2 ES300 textureGrad <= 14 TUs & 512B MaterialUniform stride, 0 new SSBOs)",
+        "qualia-core-db: 30/30 MAT5/GPU/pixel/zero-alloc unit tests + 1/1 viewport_shader_prism_tests + 3/3 sota_optical_probes (8-ball 4x2 look-dev gallery: clearcoat peak/mean=6.08x, grounded wax warmth=10.04x mean=0.204, velvet sheen rim/core=2.83x, Airy thin-film L1 chromaticity shift=0.362, pole-aligned brushed brass aspect=2.99x, emerald Beer-Lambert G/R=5.85x, zero-absorption thin-walled crystal G/R=0.886, Steep POM+textureSampleGrad+Nyquist micro-detail beauty_delta=0.053 normal_delta=0.117, 0 fallbacks)",
+        "hypermedia-production: asset-production-vibe MAT5 bsdf_graph + explicit materials tests passing (2/2)",
+        "Tier-3 Principal Graphics Architect (pro): ARCHITECT VERDICT APPROVE after Redirect #1 remediation; Independent Adversarial QA Reviewer: VERDICT PASS"
+      ],
+      "escalation_log": [
+        "2026-12-19 Trigger #4 (Cross-Repo MAT5 Binary & GPU ABI Review) — Principal Graphics Architect (pro): ARCHITECT VERDICT REMEDIATE. Binding directive: (1) include subsurface_anisotropy/subsurface_radius_rgb/sheen_roughness in uses_mat5_extensions(), normalize -0.0 bytes, add explicit height-source flags & stop reading Roughness (occlusion_map.g) as POM height, fix attenuation_distance==0.0 volume_tau=vec3(1.0), align coat_roughness defaults in compile_10d_pbr_mat5.rs; (2) fix BSDF energy conservation (remove 1.15x SSS wrap & double-counted sss_ibl, gate SSS by (1-F) & AO, remove 2.15x sheen_ibl boost & fit Charlie E(mu,r), remove 0.05/0.75/1.15 transmission floors/gains, attenuate clearcoat IBL by directional reflectance & compute coat spec_occlusion from coat_rough, implement Airy/Belcour-Barla thin-film Fresnel with pi phase shift & vdoth, restore anisotropic mirrored-UV handedness, add MAT5 parity to area lights); (3) run POM binary refinement before secant interpolation, transform delta_uv into material_uv space, hoist dpdx/dpdy + textureSampleGrad to eliminate mortar mip blur, fix micro-detail octave-2 gradient scale (2.73) + Nyquist pixel-footprint fade + hemisphere clamp; (4) eliminate polar-tangent pretzel glare on anisotropic brass sphere and add Thin-Film Iridescence ball + metric.",
+        "2026-12-19 Redirect #1 Re-Audit — Principal Graphics Architect (pro): ARCHITECT VERDICT APPROVE. All 4 Must-Fix sections verified in source, metrics, and regenerated 8-ball 4x2 gallery PNGs."
+      ]
     },
     {
       "id": "WP-SOTA-13",
@@ -329,7 +340,7 @@
       "title": "Tiled Sparse Virtual Texturing (SVT), KTX2/EXR Pyramids & Live Procedural Material DAG Cook",
       "repos": ["mediaprophet/qualiaDB", "mediaprophet/etalon", "mediaprophet/hypermedia-production", "mediaprophet/synth"],
       "depends_on": ["WP-SOTA-12"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["svt_mip_feedback_probe", "hmc_texture_integrity"],
       "required_aovs": ["beauty", "albedo", "lod_heatmap"],
