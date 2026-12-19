@@ -45,8 +45,8 @@
       "title": "Strict Verification Telemetry, Pass-Trace Emitter & Headless Optical Probe Runner",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": [],
-      "status": "OPEN",
-      "redirect_count": 0,
+      "status": "ACCEPTED",
+      "redirect_count": 1,
       "required_probes": ["pass_trace_reachability", "zero_fallback_enforcement"],
       "required_aovs": ["beauty", "albedo", "normal", "orm", "ao", "shadow", "indirect"],
       "acceptance_criteria": [
@@ -54,7 +54,13 @@
         "PortalGpu::render_internal emits render_pass_trace.json listing every executed pass, bound resource IDs, and draw/dispatch counts",
         "Headless Vulkan (lavapipe-compatible) probe harness dumps beauty + 6 AOV PNGs and executes mirror_sphere_ibl, shadow_grounding, cornell_gi, and seam_2x2 probes"
       ],
-      "evidence": [],
+      "evidence": [
+        "etalon@0.0.41.6:d64e4d917cba0ffe657dbf13bf4fd283c394f83b",
+        "qualiaDB@0.0.41.6:d0ee7f95e50150a5c227fc1915d390b3a876838f",
+        "etalon-render: 700/700 tests passing (WGSL + SPIR-V + WebGL2 ES300)",
+        "qualia-core-db sota_optical_probes: 3/3 headless llvmpipe Vulkan tests passing (explicit dir + tempfile RAII)",
+        "Independent Adversarial QA Reviewer: VERDICT PASS after 1 redirect (all 11 PNGs visually verified)"
+      ],
       "escalation_log": []
     },
     {
@@ -63,7 +69,7 @@
       "title": "Fix Texture Dropping Across Chained .10d Morphisms & Multi-Part Material Collapse",
       "repos": ["mediaprophet/hypermedia-production", "mediaprophet/synth"],
       "depends_on": [],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["hmc_texture_integrity", "multi_part_material_preservation"],
       "required_aovs": ["beauty", "albedo", "normal", "orm"],
@@ -83,8 +89,8 @@
       "title": "Wire ibl_cubemap.rs + GGX BRDF LUT into mesh.wgsl & water.wgsl + Fix AgX Bloom Override",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-01"],
-      "status": "OPEN",
-      "redirect_count": 0,
+      "status": "ACCEPTED",
+      "redirect_count": 1,
       "required_probes": ["mirror_sphere_ibl", "pass_trace_reachability"],
       "required_aovs": ["beauty", "indirect", "normal", "orm"],
       "acceptance_criteria": [
@@ -93,7 +99,13 @@
         "bloom.wgsl composite honors OutputTonemapCurve::Agx + IGN dithering instead of hardcoding pbr_neutral_v1",
         "mirror_sphere_ibl probe passes directional reflection variance and sky/sun reflection verification"
       ],
-      "evidence": [],
+      "evidence": [
+        "etalon@0.0.41.6:f5d979872e1e679bc715181906c945d78226680c",
+        "qualiaDB@0.0.41.6:75740711ef55f684456550312ee7a1a25a55c4b0",
+        "etalon-render: 702/702 tests passing (WGSL + SPIR-V + WebGL2 ES300 <= 14 TUs)",
+        "qualia-core-db: 29/29 GPU render tests + 3/3 sota_optical_probes passing (ibl_convolve_dispatches=6, active_tonemap=agx, mirror_sphere_ibl PASS, water_reflection_ibl PASS, shadow_grounding=0.1013)",
+        "Independent Adversarial QA Reviewer: VERDICT PASS after 1 redirect (fixed bokeh/leopard spots with 256-sample Hammersley + solar disc suppression on mip>=1, single-weighted Rayleigh cerulean sky, canonical Karis f0*brdf.x+brdf.y split-sum, and AgX Punchy look)"
+      ],
       "escalation_log": []
     },
     {
@@ -102,7 +114,7 @@
       "title": "Unify webizen-browser viewport-webizen-3d onto Canonical EtalonSceneGraph",
       "repos": ["mediaprophet/webizen-browser"],
       "depends_on": ["WP-SOTA-03"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["mirror_sphere_ibl", "zero_fallback_enforcement"],
       "required_aovs": ["beauty", "albedo", "normal"],
