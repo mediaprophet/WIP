@@ -1,0 +1,436 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "SOTA-SCALABLE-3D-RENDERING-2026-12",
+  "plan_doc": "docs/SOTA-SCALABLE-3D-RENDERING-MASTER-PLAN.md",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC-BY-NC-ND-4.0",
+  "strict_governance": {
+    "no_self_approval": true,
+    "require_separate_qa_reviewer": true,
+    "strict_no_fallback_env": "ETALON_STRICT_NO_FALLBACK=1",
+    "max_redirects_before_architect_escalation": 2,
+    "architect_escalation_model": "pro",
+    "mandatory_gates": [
+      "G1_BUILD_CLIPPY_PRISM",
+      "G2_LIVE_GRAPH_REACHABILITY",
+      "G3_STRICT_NO_FALLBACK_AND_PHYSICS_PROBES",
+      "G4_MULTI_AOV_VISUAL_INSPECTION",
+      "G5_MASTER_INTEGRITY_AND_INDEPENDENT_QA"
+    ],
+    "escalation_triggers": [
+      "redirect_count >= 2",
+      "passes_unit_tests_but_fails_sota_visual_bar",
+      "worker_proposes_shortcut_stub_or_fallback",
+      "cross_repo_abi_or_container_format_change"
+    ]
+  },
+  "target_branches": {
+    "mediaprophet/qualiaDB": "0.0.41.6",
+    "mediaprophet/etalon": "0.0.41.6",
+    "mediaprophet/hypermedia-production": "0.0.41.6",
+    "mediaprophet/synth": "0.0.41.6",
+    "mediaprophet/anvil": "0.0.41.6",
+    "mediaprophet/poet": "0.0.41.6",
+    "mediaprophet/webizen-website": "0.0.41.6",
+    "mediaprophet/webizen-browser": "dual-stack-native-v1",
+    "mediaprophet/Aether": "wp5-aether-chrome-polish",
+    "mediaprophet/WIP": "main",
+    "mediaprophet/ecopunk": "main",
+    "intenteco/cotter-bend-river": "main"
+  },
+  "packets": [
+    {
+      "id": "WP-SOTA-01",
+      "phase": 1,
+      "title": "Strict Verification Telemetry, Pass-Trace Emitter & Headless Optical Probe Runner",
+      "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
+      "depends_on": [],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["pass_trace_reachability", "zero_fallback_enforcement"],
+      "required_aovs": ["beauty", "albedo", "normal", "orm", "ao", "shadow", "indirect"],
+      "acceptance_criteria": [
+        "ETALON_STRICT_NO_FALLBACK=1 hard-fails on any 1x1 neutral texture substitution, unresolved MAT4/MAT5 SHA-256 digest, ignored UV/material section, or swallowed GPU error",
+        "PortalGpu::render_internal emits render_pass_trace.json listing every executed pass, bound resource IDs, and draw/dispatch counts",
+        "Headless Vulkan (lavapipe-compatible) probe harness dumps beauty + 6 AOV PNGs and executes mirror_sphere_ibl, shadow_grounding, cornell_gi, and seam_2x2 probes"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-02",
+      "phase": 1,
+      "title": "Fix Texture Dropping Across Chained .10d Morphisms & Multi-Part Material Collapse",
+      "repos": ["mediaprophet/hypermedia-production", "mediaprophet/synth"],
+      "depends_on": [],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["hmc_texture_integrity", "multi_part_material_preservation"],
+      "required_aovs": ["beauty", "albedo", "normal", "orm"],
+      "acceptance_criteria": [
+        "compile_skl2_rig, bind_skin_and_morphs, and compile_ssm1_and_eont_affordances preserve textures and material bindings verbatim",
+        "simplify, unwrap_slim, and compile_10d_pbr preserve per-part submeshes and multi-material MAT4 tables",
+        "FilesProducer seals all referenced textures/sha256/<digest> entries into .hmc with zero dangling digests",
+        "wave_optics_and_npr_render/hybrid.rs admits textured materials instead of returning an external-texture error",
+        "synth preview auto-loads sibling .hmc textures by default"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-03",
+      "phase": 1,
+      "title": "Wire ibl_cubemap.rs + GGX BRDF LUT into mesh.wgsl & water.wgsl + Fix AgX Bloom Override",
+      "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
+      "depends_on": ["WP-SOTA-01"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["mirror_sphere_ibl", "pass_trace_reachability"],
+      "required_aovs": ["beauty", "indirect", "normal", "orm"],
+      "acceptance_criteria": [
+        "IblCubemapGenerator sky/irradiance/prefiltered specular cubemaps and 128x128 GGX BRDF LUT are bound and sampled in mesh.wgsl and water.wgsl inside PortalGpu::render_internal",
+        "Directionless scalar probes and hardcoded 2-color water reflection gradient are replaced by true directional IBL sampling",
+        "bloom.wgsl composite honors OutputTonemapCurve::Agx + IGN dithering instead of hardcoding pbr_neutral_v1",
+        "mirror_sphere_ibl probe passes directional reflection variance and sky/sun reflection verification"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-04",
+      "phase": 1,
+      "title": "Unify webizen-browser viewport-webizen-3d onto Canonical EtalonSceneGraph",
+      "repos": ["mediaprophet/webizen-browser"],
+      "depends_on": ["WP-SOTA-03"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["mirror_sphere_ibl", "zero_fallback_enforcement"],
+      "required_aovs": ["beauty", "albedo", "normal"],
+      "acceptance_criteria": [
+        "viewport-webizen-3d renders through canonical etalon-render / PortalGpu shaders with PBR textures, IBL, shadows, AgX tone mapping, and sRGB encoding",
+        "decode_10d_mesh_world_space preserves MAT4/UV01 and binds real textures from .hmc",
+        "Destructive strided triangle skipping (step_by) and <=28 placement cap are completely removed"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-05",
+      "phase": 1,
+      "title": "Re-Author & Visually Verify cotter-bend-river Reference Environment Proof",
+      "repos": ["intenteco/cotter-bend-river", "mediaprophet/synth"],
+      "depends_on": ["WP-SOTA-02", "WP-SOTA-03", "WP-SOTA-04"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["hmc_texture_integrity", "zero_fallback_enforcement"],
+      "required_aovs": ["beauty", "albedo", "normal", "orm", "ao", "shadow"],
+      "acceptance_criteria": [
+        "cotter-bend-river.hmc contains all referenced textures/sha256/* maps and distinct multi-part materials (granite boulders, cobble bars, riffles, water)",
+        "Headless render under ETALON_STRICT_NO_FALLBACK=1 succeeds with zero neutral fallbacks",
+        "Independent QA Reviewer visually approves beauty + AOV renders showing textured rock/cobble, reflected sky on water, and grounded shadows"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-06",
+      "phase": 2,
+      "title": "Wire Clustered Multi-Light (cluster_light.wgsl) + LTC Area Lights into PortalGpu",
+      "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
+      "depends_on": ["WP-SOTA-03"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["pass_trace_reachability", "multi_light_cluster_probe"],
+      "required_aovs": ["beauty", "indirect"],
+      "acceptance_criteria": [
+        "ClusterLightPipelineGpu is initialized and dispatched in PortalGpu::render_internal",
+        "mesh.wgsl evaluates directional, point, spot, and LTC rect/disk/sphere area lights from the active cluster list with physical inverse-square falloff",
+        "Multi-light night/interior probe visually verifies crisp local lighting and specular area highlights"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-07",
+      "phase": 2,
+      "title": "Wire 4-Cascade CSM (2048-4096) + PCSS Soft Shadows + Local Shadow Atlas",
+      "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
+      "depends_on": ["WP-SOTA-06"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["shadow_grounding", "pass_trace_reachability"],
+      "required_aovs": ["beauty", "shadow"],
+      "acceptance_criteria": [
+        "Csm4ShadowUniform (4 cascades up to 2048-4096) and ShadowAtlasAllocator are active in PortalGpu::render_internal",
+        "Rotated Poisson PCSS variable penumbra and smooth cascade blending active on H2-H3; graceful downgrade to 2 cascades on H0-H1",
+        "shadow_grounding probe verifies contact stability, zero peter-panning, and local spot/point shadow casting"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-08",
+      "phase": 2,
+      "title": "Temporal Multi-Ring GTAO + Bent Normals + Screen-Space Contact Shadows",
+      "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
+      "depends_on": ["WP-SOTA-07"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["shadow_grounding", "gtao_crevice_probe"],
+      "required_aovs": ["beauty", "ao", "shadow"],
+      "acceptance_criteria": [
+        "ao_generate.wgsl upgraded to multi-ring GTAO with interleaved spatial noise, temporal accumulation, and bent-normal output",
+        "Short-range screen-space contact shadow raymarch anchors small objects/foliage/feet to terrain",
+        "Zero banding artifacts in ao.png and verified crevice grounding on beauty.png"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-09",
+      "phase": 2,
+      "title": "Multi-Layer Height-Blended Terrain Splatting, Triplanar Cliffs & Decals (terrain.wgsl)",
+      "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB", "mediaprophet/hypermedia-production"],
+      "depends_on": ["WP-SOTA-08"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["terrain_triplanar_probe", "pass_trace_reachability"],
+      "required_aovs": ["beauty", "albedo", "normal", "orm"],
+      "acceptance_criteria": [
+        "Dedicated terrain.wgsl supports 4-8 height-blended PBR splat layers, automatic world-space triplanar cliff mapping, shoreline wetness darkening/roughness, CDLOD tessellation, and decal projection",
+        "Zero UV stretching on steep slopes (>45 deg) and seamless root/waterline transitions verified visually"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-10",
+      "phase": 2,
+      "title": "Wire MeshSlabArenaGpu, 2-Phase HZB Indirect Culling & GPU Biome Scatter",
+      "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
+      "depends_on": ["WP-SOTA-09"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["pass_trace_reachability", "hzb_indirect_cull_probe"],
+      "required_aovs": ["beauty", "lod_heatmap", "shadow"],
+      "acceptance_criteria": [
+        "PortalGpu replaces single Option<MeshGpu> with MeshSlabArenaGpu + 2-phase HZB IndirectCullPipelineGpu",
+        "Deterministic GPU biome scatter dispatches foliage_lod.wgsl (grass/ground-cover), instanced rocks/debris, alpha-tested leaf-card trees with hierarchical wind, Band 2 impostor_parallax.rs, and far-horizon sggx_microflake.wgsl",
+        "Outdoor biome render visually passes silhouette, density, and ground-cover richness QA"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-11",
+      "phase": 2,
+      "title": "GPU PGA Dual-Quaternion Skinning, Morph Targets & Full GLB Hierarchy Importer",
+      "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
+      "depends_on": ["WP-SOTA-10"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["gpu_skinning_parity_probe"],
+      "required_aovs": ["beauty", "normal"],
+      "acceptance_criteria": [
+        "mesh.wgsl vertex_main binds JOINTS_0, WEIGHTS_0, morph deltas, and joint motor palette SSBO for GPU PGA skinning (removing CPU f64 vertex re-upload hot path)",
+        "glb.rs preserves full node hierarchies, skeletons, animation clips, morph targets, and multi-UV sets",
+        "Animated character/fauna round-trip from GLB -> .10d -> GPU render matches CPU reference within <1e-3 world error"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-12",
+      "phase": 3,
+      "title": "MAT5 Extended Optical BSDF Layers & World-Scale Micro-Detail Maps",
+      "repos": ["mediaprophet/qualiaDB", "mediaprophet/etalon", "mediaprophet/hypermedia-production"],
+      "depends_on": ["WP-SOTA-10"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["mat5_optical_layers_probe"],
+      "required_aovs": ["beauty", "albedo", "normal", "orm"],
+      "acceptance_criteria": [
+        "MAT5 binary container & WGSL BSDF add clearcoat, dual-lobe BSSRDF SSS, sheen, anisotropy, transmission/IOR, height/POM (H2-H3), displacement (H4-H6), and physical-scale detail normal/roughness maps",
+        "Backward-compatible automatic admission of existing MAT4 assets",
+        "Material look-dev ball gallery visually verifies all 6 optical layers cleanly"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-13",
+      "phase": 3,
+      "title": "Tiled Sparse Virtual Texturing (SVT), KTX2/EXR Pyramids & Live Procedural Material DAG Cook",
+      "repos": ["mediaprophet/qualiaDB", "mediaprophet/etalon", "mediaprophet/hypermedia-production", "mediaprophet/synth"],
+      "depends_on": ["WP-SOTA-12"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["svt_mip_feedback_probe", "hmc_texture_integrity"],
+      "required_aovs": ["beauty", "albedo", "lod_heatmap"],
+      "acceptance_criteria": [
+        ".hmc supports tiled KTX2 (UASTC -> BC7/ASTC) virtual texture pyramids up to 8K-16K/UDIM plus 16-bit lossless EXR layers for H5-H6",
+        "GPU mip-feedback buffer streams only visible tiles bounded by Anvil VRAM tier (512 on H0 -> 16K on H5-H6)",
+        "Procedural Material DAG recipes stored in Master can cook target-density tiles on demand without degrading the Master"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-14",
+      "phase": 3,
+      "title": "Hierarchical Meshlet Cluster DAG (MSHL v2) & GPU Screen-Error LOD Selector",
+      "repos": ["mediaprophet/qualiaDB", "mediaprophet/etalon", "mediaprophet/hypermedia-production"],
+      "depends_on": ["WP-SOTA-10"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["meshlet_watertight_probe", "master_lod0_integrity"],
+      "required_aovs": ["beauty", "lod_heatmap"],
+      "acceptance_criteria": [
+        "Watertight 64-128 tri meshlet cluster DAG compiler writes MSHL v2 into .10d while preserving lossless LOD0",
+        "GPU screen-space error cut enforces <=4px (H0-H1), <=1px (H3), and <=0.5px (H5-H6) with zero boundary cracks",
+        "lod_heatmap.png confirms smooth continuous cluster transitions across camera distances"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-15",
+      "phase": 3,
+      "title": "Scalable GI & Reflections Ladder (DDGI + SSR on H2-H3; RAY_QUERY RT Reflections/Shadows/Surfel GI on H4-H5)",
+      "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
+      "depends_on": ["WP-SOTA-07", "WP-SOTA-10"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["cornell_gi", "mirror_sphere_ibl", "pass_trace_reachability"],
+      "required_aovs": ["beauty", "indirect"],
+      "acceptance_criteria": [
+        "Real 3D DDGI / Radiance Cascades probe volume + hierarchical-Z SSR active on H2-H3 (replacing fake 2D image-space SDFGI)",
+        "Hardware RAY_QUERY RT reflections, RT soft shadows, and RT Surfel GI active on H4-H5",
+        "cornell_gi probe passes occluded indirect color-bleed luminance delta > 0.04 linear"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-16",
+      "phase": 3,
+      "title": "Catmull-Rom TAA, MSAA, Froxel Volumetric Fog, Aerial LUT & Optical Camera Post-Stack",
+      "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
+      "depends_on": ["WP-SOTA-08", "WP-SOTA-15"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["taa_subpixel_convergence", "volumetric_aerial_sync"],
+      "required_aovs": ["beauty", "indirect"],
+      "acceptance_criteria": [
+        "temporal_resolve.wgsl upgraded from nearest textureLoad to sub-pixel jittered Catmull-Rom bicubic reprojection + variance clamp + CAS sharpening, plus MSAA 4x option",
+        "Sky-synced aerial-perspective LUT + froxel volumetric fog & shadowed light shafts + refracted/reflected water",
+        "Physical DOF, motion blur, auto-exposure histogram, 3D LUT color grading, and OUT-05 Harding <3Hz safety pass wired"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-17",
+      "phase": 3,
+      "title": "End-to-End Anvil H0-H5 Specializer Wiring & Same-Master Multi-Tier Visual Parity Suite",
+      "repos": ["mediaprophet/anvil", "mediaprophet/etalon", "mediaprophet/qualiaDB"],
+      "depends_on": ["WP-SOTA-13", "WP-SOTA-14", "WP-SOTA-15", "WP-SOTA-16"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["multi_tier_h0_h1_h3_h5_parity", "zero_fallback_enforcement"],
+      "required_aovs": ["beauty", "lod_heatmap", "indirect"],
+      "acceptance_criteria": [
+        "anvil-gpu H0-H5 override constants drive EtalonSceneGraph automatically without manual shader forks",
+        "Side-by-side renders of the exact unmodified .hmc Master at H0, H1, H3, and H4/H5 pass QA visual inspection with graceful degradation and zero master mutation"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-18",
+      "phase": 4,
+      "title": "Live Hot-Reloaded Look-Dev Studio & H0-H5/Fulldome Tier Emulator in Poet & Webizen Browser",
+      "repos": ["mediaprophet/poet", "mediaprophet/webizen-browser", "mediaprophet/Aether", "mediaprophet/synth"],
+      "depends_on": ["WP-SOTA-17"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["live_lookdev_zero_rebuild"],
+      "required_aovs": ["beauty"],
+      "acceptance_criteria": [
+        "Interactive sliders/inspectors update sun/sky, exposure/AgX/ACES/LUT, Material DAG parameters, scatter density, and camera lens live with zero Rust/WASM rebuilds",
+        "One-click viewport emulator switches between H0 Phone, H1 Mobile, H3 Desktop, H5 Cinema, and OUT-02 Fulldome preview"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-19",
+      "phase": 4,
+      "title": "Canonical Permissive-Commons PBR & Spectral Material Library (30+ Hero Materials)",
+      "repos": ["mediaprophet/ecopunk", "mediaprophet/synth", "mediaprophet/hypermedia-production"],
+      "depends_on": ["WP-SOTA-13", "WP-SOTA-18"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["hmc_texture_integrity", "mat5_optical_layers_probe"],
+      "required_aovs": ["beauty", "albedo", "normal", "orm"],
+      "acceptance_criteria": [
+        "30+ authored procedural DAG + 2K-4K tiled KTX2 + .emf spectral materials (barks, granite/sandstone/basalt, cobble/silt, leaf litter, foliage cards, water, timber, textiles, glass/metals)",
+        "Every material passes visual QA on standardized shader-ball + biome test scenes under ETALON_STRICT_NO_FALLBACK=1"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-20",
+      "phase": 4,
+      "title": "Phone-to-Workstation/Colab Read-Only Burst Render & High-Res Bake Bridge",
+      "repos": ["mediaprophet/synth", "mediaprophet/qualiaDB", "mediaprophet/anvil"],
+      "depends_on": ["WP-SOTA-17", "WP-SOTA-18"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["provenance_derived_cache_probe"],
+      "required_aovs": ["beauty"],
+      "acceptance_criteria": [
+        "H0/H1 clients dispatch read-only H4/H5 proof renders or high-res DAG/cage bakes to QDNF peers or Colab A1/A2",
+        "Returned derived caches carry QECP provenance signatures referencing the untouched Master SHA-256"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-21",
+      "phase": 5,
+      "title": "H6ClusterDome Profile, display-rig.q42.yaml & OUT-07MultiFrustumCluster Warp/Blend",
+      "repos": ["mediaprophet/anvil", "mediaprophet/etalon", "mediaprophet/qualiaDB"],
+      "depends_on": ["WP-SOTA-17"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["seam_2x2", "pass_trace_reachability"],
+      "required_aovs": ["beauty"],
+      "acceptance_criteria": [
+        "AnvilHwProfile::H6ClusterDome and OutputAdaptationMode::Out07MultiFrustumCluster support asymmetric off-axis frustums, spherical dome sectors, projector warp meshes, soft-edge photometric blend + black-level lift, per-display 3D color LUTs, and 5-10% overscan guard-band",
+        "Cluster-safe shading enforces world-space reflections/GI/volumetrics and Conductor-locked exposure/LUT"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-22",
+      "phase": 5,
+      "title": "Conductor/Render-Node PTP Sync Protocol, 100x4K Dome Seam Gate & H6-Master Spectral EXR Export",
+      "repos": ["mediaprophet/qualiaDB", "mediaprophet/etalon", "mediaprophet/synth", "mediaprophet/webizen-browser"],
+      "depends_on": ["WP-SOTA-21"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["seam_2x2", "seam_4x4_dome", "dryrun_100_frustum_topology"],
+      "required_aovs": ["beauty", "indirect", "shadow"],
+      "acceptance_criteria": [
+        "Conductor broadcasts deterministic sim_tick_ns, camera pose, and panoramic exposure over LAN/QDNF with PTP + swap-group barrier hooks",
+        "2x2 and 4x4 simulated multi-frustum dome seam probes pass <1 LSB boundary discontinuity across luminance, shadows, water waves, clouds, and reflections",
+        "Distributed offline spectral path-tracing (STU-10 + OUT-02/OUT-07 + OUT-05 Harding <3Hz + .qac 64-256ch Ambisonics/WFS) exports 16K-32K Dome Master & 100x4K tiled EXR/CMAF from the exact same Master authored on a phone"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    }
+  ]
+}
