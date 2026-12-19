@@ -69,7 +69,7 @@
       "title": "Fix Texture Dropping Across Chained .10d Morphisms & Multi-Part Material Collapse",
       "repos": ["mediaprophet/hypermedia-production", "mediaprophet/synth"],
       "depends_on": [],
-      "status": "IN_PROGRESS",
+      "status": "ACCEPTED",
       "redirect_count": 0,
       "required_probes": ["hmc_texture_integrity", "multi_part_material_preservation"],
       "required_aovs": ["beauty", "albedo", "normal", "orm"],
@@ -80,7 +80,13 @@
         "wave_optics_and_npr_render/hybrid.rs admits textured materials instead of returning an external-texture error",
         "synth preview auto-loads sibling .hmc textures by default"
       ],
-      "evidence": [],
+      "evidence": [
+        "hypermedia-production@0.0.41.6:ae8e1dbdf46c372594f6fe2d0e7667a19bd94846",
+        "synth@0.0.41.6:62c1302150f11f2e2ec44ad1ba5caca4d74c66ba",
+        "asset-production-vibe: 48/48 tests + gpu-vbd-contact feature check passing",
+        "synth: 19/19 production + native_preview tests + --bin synth check passing",
+        "Independent Adversarial QA Reviewer: VERDICT PASS (0 redirects)"
+      ],
       "escalation_log": []
     },
     {
@@ -132,7 +138,7 @@
       "title": "Re-Author & Visually Verify cotter-bend-river Reference Environment Proof",
       "repos": ["intenteco/cotter-bend-river", "mediaprophet/synth"],
       "depends_on": ["WP-SOTA-02", "WP-SOTA-03", "WP-SOTA-04"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["hmc_texture_integrity", "zero_fallback_enforcement"],
       "required_aovs": ["beauty", "albedo", "normal", "orm", "ao", "shadow"],
