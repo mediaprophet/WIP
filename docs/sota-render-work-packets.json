@@ -185,7 +185,7 @@
       "title": "Wire 4-Cascade CSM (2048-4096) + PCSS Soft Shadows + Local Shadow Atlas",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-06"],
-      "status": "IN_PROGRESS",
+      "status": "ACCEPTED",
       "redirect_count": 0,
       "required_probes": ["shadow_grounding", "pass_trace_reachability"],
       "required_aovs": ["beauty", "shadow"],
@@ -194,7 +194,13 @@
         "Rotated Poisson PCSS variable penumbra and smooth cascade blending active on H2-H3; graceful downgrade to 2 cascades on H0-H1",
         "shadow_grounding probe verifies contact stability, zero peter-panning, and local spot/point shadow casting"
       ],
-      "evidence": [],
+      "evidence": [
+        "etalon@0.0.41.6:a49d4bfc484761a63f9546f0d4df2db194a93ebc",
+        "qualiaDB@0.0.41.6:8cc050cdd5e78dc1a25d71e2b619c98331e1c156",
+        "etalon-render: 704/704 tests passing (WGSL + SPIR-V + WebGL2 ES300 strictly <= 14 TUs via texture_depth_2d_array CSM + texture_depth_2d atlas)",
+        "qualia-core-db: 17/17 GPU pixel tests + 3/3 sota_optical_probes + Prism tests passing (sun_shadow_csm4 2048x4 + 437 PCSS penumbra px + 0.0965 umbra ratio; local_shadow_atlas 2048 spotlight shadow ratio 0.428)",
+        "Independent Adversarial QA Reviewer: VERDICT PASS (0 redirects; shadow_grounding.png, multi_light_cluster.png, shadow.png, beauty.png visually verified)"
+      ],
       "escalation_log": []
     },
     {
@@ -203,7 +209,7 @@
       "title": "Temporal Multi-Ring GTAO + Bent Normals + Screen-Space Contact Shadows",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-07"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["shadow_grounding", "gtao_crevice_probe"],
       "required_aovs": ["beauty", "ao", "shadow"],
