@@ -120,7 +120,7 @@
       "title": "Unify webizen-browser viewport-webizen-3d onto Canonical EtalonSceneGraph",
       "repos": ["mediaprophet/webizen-browser"],
       "depends_on": ["WP-SOTA-03"],
-      "status": "IN_PROGRESS",
+      "status": "ACCEPTED",
       "redirect_count": 0,
       "required_probes": ["mirror_sphere_ibl", "zero_fallback_enforcement"],
       "required_aovs": ["beauty", "albedo", "normal"],
@@ -129,7 +129,12 @@
         "decode_10d_mesh_world_space preserves MAT4/UV01 and binds real textures from .hmc",
         "Destructive strided triangle skipping (step_by) and <=28 placement cap are completely removed"
       ],
-      "evidence": [],
+      "evidence": [
+        "webizen-browser@dual-stack-native-v1:f1e519424552fbc774b92bcbc6922ceeb19add2d",
+        "viewport-webizen-3d: 6/6 unit + headless llvmpipe Vulkan tests passing (ibl_convolve_dispatches=6, active_tonemap=agx, water_draws=1, sun_shadow_draws=8, 51 instances in 4 GPU draws, strided_decimations=0)",
+        "webizen-browser workspace: 11/11 crates cargo check clean with zero warnings",
+        "Independent Adversarial QA Reviewer: VERDICT PASS (0 redirects; beauty, albedo, normal PNGs visually verified)"
+      ],
       "escalation_log": []
     },
     {
@@ -156,7 +161,7 @@
       "title": "Wire Clustered Multi-Light (cluster_light.wgsl) + LTC Area Lights into PortalGpu",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-03"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["pass_trace_reachability", "multi_light_cluster_probe"],
       "required_aovs": ["beauty", "indirect"],
