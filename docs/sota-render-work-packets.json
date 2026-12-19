@@ -263,8 +263,8 @@
       "title": "Wire MeshSlabArenaGpu, 2-Phase HZB Indirect Culling & GPU Biome Scatter",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-09"],
-      "status": "IN_PROGRESS",
-      "redirect_count": 0,
+      "status": "ACCEPTED",
+      "redirect_count": 1,
       "required_probes": ["pass_trace_reachability", "hzb_indirect_cull_probe"],
       "required_aovs": ["beauty", "lod_heatmap", "shadow"],
       "acceptance_criteria": [
@@ -272,7 +272,13 @@
         "Deterministic GPU biome scatter dispatches foliage_lod.wgsl (grass/ground-cover), instanced rocks/debris, alpha-tested leaf-card trees with hierarchical wind, Band 2 impostor_parallax.rs, and far-horizon sggx_microflake.wgsl",
         "Outdoor biome render visually passes silhouette, density, and ground-cover richness QA"
       ],
-      "evidence": [],
+      "evidence": [
+        "etalon@0.0.41.6:9c123513426132456927a768a1160c5fef9340bc",
+        "qualiaDB@0.0.41.6:2971aa8e70aed2f65ec91a6f2332612f0c06c20b",
+        "etalon-render: 711/711 tests passing (WGSL + SPIR-V + WebGL2 ES300 <= 14 TUs & 0 SSBOs + Mesa llvmpipe divergent-LOD HZB GPU test)",
+        "qualia-core-db: 20/20 GPU/slab tests + 3/3 sota_optical_probes + Prism tests passing (real pass.draw_indexed_indirect on BOTH hzb_indirect_cull [20 visible, 6 frustum-culled, 4 HZB-occluded, lod_counts=[4,4,5,7] via GPU counters_buf readback] and biome_foliage_grass [5897 GPU blades, 0 underwater, 0 cliff, max_ground_error=0.0181m via GPU readback])",
+        "Independent Adversarial QA Reviewer: VERDICT PASS after 1 redirect (replaced both decorative compute dispatches with authentic GPU-driven draw_indexed_indirect + GPU readback audit + visible Band 3 SGGX ridge crowns & enriched Band 2 impostors)"
+      ],
       "escalation_log": []
     },
     {
@@ -281,7 +287,7 @@
       "title": "GPU PGA Dual-Quaternion Skinning, Morph Targets & Full GLB Hierarchy Importer",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-10"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["gpu_skinning_parity_probe"],
       "required_aovs": ["beauty", "normal"],
