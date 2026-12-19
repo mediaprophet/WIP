@@ -1,7 +1,7 @@
 # Master Systems Plan: State-of-the-Art Scalable 3D Authoring, Rendering & Presentation
-**Phone (`H0`/`H1`) to 100 × 4K Fulldome & Auditorium Cluster (`H5`/`H6`) — Zero Master Degradation, Anti-Half-Done Governance & Cloud-Agent Execution**
+**Phone (`H0`/`H1`) to Multi-Screen, Multi-GPU & Networked Large-Format Rigs (`H5`/`H6`) — Zero Master Degradation, Anti-Half-Done Governance & Cloud-Agent Execution**
 
-- **Document Status:** Master Architecture & Cloud-Assignable Work Specification (v2.0)
+- **Document Status:** Master Architecture & Cloud-Assignable Work Specification (v2.1 — Generalized Multi-Display, Multi-GPU & Networked Cluster Topology)
 - **Date:** 19 December 2026 (`Australia/Sydney`)
 - **Companion Work-Packet Ledger:** [`docs/sota-render-work-packets.json`](sota-render-work-packets.json) (`WP-SOTA-01`..`WP-SOTA-22`)
 - **Target Ecosystem Branches:** `0.0.41.6` (`qualiaDB`, `etalon`, `hypermedia-production`, `synth`, `anvil`, `poet`, `webizen-website`), `dual-stack-native-v1` (`webizen-browser`), `wp5-aether-chrome-polish` (`Aether`), `main` (`WIP`, `ecopunk`, `cotter-bend-river`)
@@ -18,14 +18,14 @@
 
 ## 1. Non-Negotiable Systems Design Invariants
 
-1. **Master Immutability ("Phone Authors, Auditorium Presents"):**
+1. **Master Immutability ("Phone Authors, Any Display Rig Presents"):**
    - The canonical Master (`.hmc` bundle containing `.vibe` recipes, `.q42` semantic graph, `.10d` v2 lossless geometry/meshlet DAG, `.m64` strata, `.emf` spectral fields, procedural Material DAGs, tiled mip-pyramid textures, and `.qac` spatial audio) is **never** downsampled, decimated, or flattened to match the authoring device's GPU.
    - Hardware constraints (`H0`–`H6`) act strictly as **read-only runtime streaming & shader specialization views** over the immutable Master (or provenance-signed derived caches).
 2. **One Unified Scene Render Graph (`EtalonSceneGraph`):**
-   - `webizen-browser`, `QualiaPortal`, `Poet`, `Synth preview`, and headless cinema/dome cluster nodes all execute **one shared Etalon Scene Render Graph** parameterized by `(AnvilHwProfile, FidelityTier, OutputAdaptationMode)`.
+   - `webizen-browser`, `QualiaPortal`, `Poet`, `Synth preview`, multi-monitor/multi-GPU workstations, and networked large-format auditorium/wall/dome rigs all execute **one shared Etalon Scene Render Graph** parameterized by `(AnvilHwProfile, FidelityTier, OutputAdaptationMode, DisplayRigTopology)`.
    - Forked toy renderers (untextured `viewport-webizen-3d`, untextured `previs_gpu.rs`, texture-rejecting `hybrid.rs`) are unified onto `EtalonSceneGraph` or explicitly quarantined as `F0 Diagnostic` (never presented as beauty renders).
-3. **Deterministic World-Space First (Seam-Free Across 100 Displays):**
-   - Every time-varying visual effect (water waves, foliage wind, clouds, particles, caustics, animation) is a pure function of deterministic `(world_pos, sim_tick_ns)` — zero `SystemTime::now()`, zero unseeded RNG, zero per-screen auto-exposure drift.
+3. **Deterministic World-Space First (Seam-Free Across Arbitrary Displays, GPUs & Hosts):**
+   - Every time-varying visual effect (water waves, foliage wind, clouds, particles, caustics, animation, Halton/IGN jitter) is a pure function of deterministic `(world_pos, sim_tick_ns, frame_id)` — zero `SystemTime::now()`, zero unseeded RNG, zero per-screen/per-GPU auto-exposure drift across any $N \ge 1$ displays, $G \ge 1$ GPUs, and $K \ge 1$ networked systems.
 4. **Zero Silent Fallbacks Under Verification:**
    - Every renderer exposes `ETALON_STRICT_NO_FALLBACK=1`. Under strict mode, any `1x1` neutral texture substitution, unresolved `MAT4`/`MAT5` SHA-256 digest, ignored UV/material section, silent error swallow (`let _ =`), or unplanned tier downgrade **hard-fails the render** with exact diagnostic counts.
 5. **No Isolated "Done" Claims:**
@@ -33,7 +33,7 @@
 
 ---
 
-## 2. End-to-End Architecture: Phone (`H0`) to 100 × 4K Fulldome (`H6`)
+## 2. End-to-End Architecture: Phone (`H0`) to Arbitrary Multi-Display / Multi-GPU / Networked Rigs (`H6`)
 
 ```mermaid
 flowchart TD
@@ -44,9 +44,9 @@ flowchart TD
         M4["Kinematics, Ecology & Spatial Audio (SKL2/Morphs, Biome Scatter Rules, .qac Ambisonics/WFS)"]
     end
 
-    subgraph Specialize["2. Anvil Hardware & Rig Specializer (H0..H6) + Demand Streamer"]
-        S1["Anvil Device & Rig Probe (GPU Caps, VRAM, Ray Query, Display Rig Topology)"]
-        S2["Frustum & Screen-Error Streamer (Streams Only Visible Meshlets + SVT Mip Tiles)"]
+    subgraph Specialize["2. Anvil Hardware, Multi-GPU & Rig Specializer (H0..H6) + Demand Streamer"]
+        S1["Anvil Device & Rig Probe (Per-GPU Caps/VRAM/RAY_QUERY, G GPUs/Host, K Nodes, N Displays)"]
+        S2["Frustum & Screen-Error Streamer (Shared Host-RAM CAS -> Per-GPU Visible Meshlets + SVT Tiles)"]
     end
 
     subgraph Render["3. Single Canonical EtalonSceneGraph (Prism-Validated WGSL/WESL)"]
@@ -57,11 +57,11 @@ flowchart TD
         R5["Pass 5: Optical Camera & Output (CIE XYZ/Rec.2020 -> AgX/PQ -> TAA/MSAA -> OUT-01..07 + Harding < 3Hz)"]
     end
 
-    subgraph Venues["4. Presentation Venues (Zero Re-Authoring)"]
-        V1["Phone / Browser (H0-H1): 720p-1080p, 512px SVT mips, SH+Sky IBL, 2-CSM"]
-        V2["Desktop / Studio (H2-H4): 1440p-4K, 4K SVT, DDGI/RT, VSM/CSM4, Catmull-Rom TAA"]
-        V3["Live 100x4K Fulldome Cluster (H6-Live): Conductor + 25-50 Nodes, PTP Genlock, 5-10% Overscan, Edge-Blend Warp"]
-        V4["Mastered Cinema / Dome EXR (H6-Master): Spectral Path Tracing (STU-10) -> 16K-32K / 100x4K Tiles + 64-256ch QAC"]
+    subgraph Venues["4. Presentation Venues (Zero Re-Authoring, Arbitrary N Displays / G GPUs / K Hosts)"]
+        V1["Phone / Browser (H0-H1): 1 screen, 720p-1080p, 512px SVT mips, SH+Sky IBL, 2-CSM"]
+        V2["Desktop / Multi-Monitor / Multi-GPU Studio (H2-H6 Local): 1-6+ screens, 1-G GPUs, Zero-Net Fast Path"]
+        V3["Networked Multi-Host Walls, CAVEs & Domes (H6-Live): K Nodes x G GPUs -> Arbitrary N Displays, PTP/SoftPace Sync"]
+        V4["Distributed Mastered EXR / Audio (H6-Master): Spectral Path Tracing (STU-10) -> Arbitrary Resolution / N-Tile EXR + QAC"]
     end
 
     Master --> Specialize --> Render
@@ -83,14 +83,14 @@ flowchart TD
 - **Hierarchical Meshlet Cluster DAG (`.10d` `MSHL` v2):**
   - Partition high-res meshes into `64–128` triangle meshlets grouped into a bottom-up simplification DAG with locked boundary vertices (watertight transitions, zero cracks) and exact world-space geometric error `eps_world`.
   - At render time, each GPU computes projected pixel error `eps_px` per cluster group and selects the exact cut matching the tier budget (`<= 4 px` on `H0/H1`, `<= 1 px` on `H3`, `<= 0.5 px` on `H5/H6`).
-  - **Result for 100×4K Domes:** Each screen node streams *only* the meshlets intersecting its narrow frustum — allowing multi-billion-triangle worlds without exceeding any single GPU's VRAM.
+  - **Result for Multi-Display & Multi-GPU Rigs:** Each GPU / display frustum streams *only* the meshlets intersecting its narrow frustum — enabling everything from multi-monitor desktop workstations to multi-billion-triangle walls, CAVEs, or fulldomes without exceeding any single GPU's VRAM.
 
 ### 3.2 Surface & Optical Truth: `MAT5` BSDF + Procedural Material DAG + Sparse Virtual Texturing (SVT)
 - **`MAT5` Extended Material Record (backward-compatible superset of `MAT4`):**
   - Core PBR: Linear/Spectral Albedo, MikkTSpace Tangent Normal, Roughness, Metallic, Cavity AO, Emissive.
   - SOTA Optical Layers: **Clearcoat** (`weight`, `roughness`, `normal_scale`), **Subsurface Scattering BSSRDF** (`weight`, `radius_rgb`, `anisotropy`, `thickness_map`), **Sheen** (`color`, `roughness` for velvet/fabric/botanical fuzz), **Anisotropy** (`strength`, `rotation_map` for hair/brushed metal/feathers), **Transmission** (`weight`, `ior`, `attenuation_distance`, `thin_walled`), **Height / Displacement** (`height_map`, `scale`, `bias` for POM on `H2–H3` and displacement on `H4–H6`), plus **Detail Normal/Roughness tiling** at physical world scale (cm-level surface grain).
 - **Hybrid Procedural DAG + Tiled SVT Storage inside `.hmc`:**
-  - **Procedural Material DAGs** (`hypermedia-production` `surface_procedural_and_bake/material_dag.rs` — Perlin/Simplex/Worley/Voronoi/fBM/warp/erosion/curvature/cavity masks) are stored directly in the Master as compact declarative recipes. Any target device or render node can cook them at native texel density (`512²` on phone → `4K–16K` for dome hero close-ups).
+  - **Procedural Material DAGs** (`hypermedia-production` `surface_procedural_and_bake/material_dag.rs` — Perlin/Simplex/Worley/Voronoi/fBM/warp/erosion/curvature/cavity masks) are stored directly in the Master as compact declarative recipes. Any target device, GPU, or networked render node can cook them at native texel density (`512²` on phone → `4K–16K` for large-format hero close-ups).
   - **Authored / Scanned / Baked Maps** (high-to-low cage bakes from `surface-pbr-studio/src/bake.rs`, photogrammetry, or Colab `Hunyuan3D-2.1` PBR outputs) are stored inside `.hmc` under `textures/svt/<sha256>.ktx2` as **tiled mip-pyramids** (`KTX2` UASTC for fast GPU transcode to BC7/ASTC 4×4–8×8 on `H0–H4`, plus optional 16-bit lossless `OpenEXR` / `.emf` spectral layers for `H5–H6` mastering).
   - **GPU Feedback-Driven Streaming:** The fragment shader writes requested `(texture_id, tile_x, tile_y, mip)` into a compact feedback buffer; the streamer asynchronously pages only visible tiles into the physical GPU atlas.
 
@@ -104,64 +104,99 @@ flowchart TD
 
 ## 4. State-of-the-Art Rendering Pipeline & Complete `H0`–`H6` Degradation Matrix
 
-Extending `anvil/crates/anvil-gpu/src/specializer.rs` `AnvilHwProfile` (`H0`–`H5`) with **`H6ClusterDome`** (multi-node synchronized auditorium / 100×4K fulldome):
+Extending `anvil/crates/anvil-gpu/src/specializer.rs` `AnvilHwProfile` (`H0`–`H5`) with **`H6MultiDisplay`** (topology-agnostic multi-screen, multi-GPU, and networked multi-host presentation — from everyday 2–6 monitor desktops up to arbitrary large-format walls, CAVEs, auditoriums, and domes):
 
-| Pipeline Stage | `H0` WebGL2 / Entry Phone | `H1` Mobile WebGPU | `H2` Desktop iGPU (M-series / APU) | `H3` Discrete Desktop GPU | `H4` Workstation (`RAY_QUERY` / L4) | `H5` Cinema / 4K–8K (`A100`/`H100`) | `H6` 100×4K Fulldome / Auditorium Cluster |
+| Pipeline Stage | `H0` WebGL2 / Entry Phone | `H1` Mobile WebGPU | `H2` Desktop iGPU (M-series / APU) | `H3` Discrete Desktop GPU | `H4` Workstation (`RAY_QUERY` / L4) | `H5` Cinema / 4K–8K (`A100`/`H100`) | `H6` Multi-Display / Multi-GPU / Networked Rig (`H6MultiDisplay`) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Target Throughput** | 720p–1080p @ 30–60 fps | 1080p @ 60 fps | 1440p @ 60 fps | 4K @ 60 fps | 4K @ 60–120 fps | 4K–8K live / 16K+ offline | **100 × 4K (~829 MP/frame)** @ 60 fps live or mastered EXR |
-| **Geometry & Culling** | Static LOD2–3; CPU frustum cull | Meshlet DAG (`<= 4 px`); GPU indirect cull | Meshlet DAG (`<= 2 px`); 2-phase HZB cull | Meshlet DAG (`<= 1 px`); `MeshSlabArena` + HZB | Meshlets (`<= 0.75 px`); GPU micro-displacement | Meshlets (`<= 0.5 px`); full displacement | Narrow-frustum meshlet streaming per display (`<= 0.5 px`) |
-| **Skeletal & Morphs** | GPU 4-bone skinning (max 64 joints) | GPU PGA dual-quat skinning + morphs | GPU PGA skinning + morphs | GPU PGA skinning + morphs + cloth/XPBD | Full PGA + FEM soft-body + hair strands | Full multi-scale `L0`–`L6` rig & continuum | Deterministic `sim_tick_ns` GPU PGA skinning across all nodes |
-| **Textures & Materials** | KTX2 ASTC/ETC2 `<= 512²` mips; core PBR | SVT `<= 1K` tiles; PBR + alpha-mask + detail | SVT `<= 2K` tiles; `MAT5` core + POM + clearcoat/SSS | SVT `<= 4K` tiles; full `MAT5` + detail + triplanar | SVT `<= 8K`/UDIM; live DAG cook + full `MAT5` | SVT `<= 16K`/UDIM + 16-bit EXR + `.emf` spectral | Frustum-only 8K–16K SVT tiles + procedural DAG at dome texel density |
-| **Direct Lighting** | 1 sun + 4 local point/spot | Clustered Forward+ (32 lights/cell) | Clustered Forward+ (64 lights) + LTC area approx | Clustered / Deferred VisBuffer (256+ lights, LTC area) | Clustered + ReSTIR DI LightTree | Full ReSTIR DI / 4-lane Spectral LightTree | Deterministic world-space Clustered / ReSTIR DI |
-| **Shadows** | 1–2 CSM (`512²–1024²`), 4-tap rotated PCF | 3 CSM (`1024²`), 3×3 PCF + contact shadow | 4 CSM (`2048²`), rotated Poisson PCF + contact | **4 CSM (`2048²–4096²`) / VSM** + PCSS + local atlas | **Hardware RT Shadows (`RAY_QUERY`)** + VSM | Full RT soft area shadows (zero cascade seams) | **RT soft shadows or world-aligned VSM** (seam-free across tiles) |
-| **IBL & Reflections** | SH irradiance + `64²` sky cubemap | Prefiltered sky cubemap (`128²`) + GGX BRDF LUT | Dynamic sky/scene cubemap (`256²`) + half-res SSR | Local reflection probes + full-res SSR + planar water | **Hardware RT Reflections** + cubemap fallback | Multi-bounce RT spectral reflections | **World-space RT reflections + cubemap** (SSR disabled across seams!) |
-| **Global Illumination & AO** | Probe SH + baked AO map | SH probe grid + half-res 8-tap SSAO | **DDGI probe volume** (low-res) + half-res GTAO | **DDGI / Radiance Cascades** + temporal **GTAO + bent normals** | **RT Surfel GI / ReSTIR GI** + GTAO | Multi-bounce **Spectral Path-Traced GI (`STU-10`)** + SVGF | **World-space DDGI / RT Surfel GI** (live) or **Path-Traced GI** (mastered) |
+| **Target Throughput** | 720p–1080p @ 30–60 fps | 1080p @ 60 fps | 1440p @ 60 fps | 4K @ 60 fps | 4K @ 60–120 fps | 4K–8K live / 16K+ offline | **Arbitrary $N \ge 1$ displays across $G \ge 1$ GPUs/host & $K \ge 1$ hosts** (2–6 desktop screens to $N$-panel walls/domes) |
+| **Geometry & Culling** | Static LOD2–3; CPU frustum cull | Meshlet DAG (`<= 4 px`); GPU indirect cull | Meshlet DAG (`<= 2 px`); 2-phase HZB cull | Meshlet DAG (`<= 1 px`); `MeshSlabArena` + HZB | Meshlets (`<= 0.75 px`); GPU micro-displacement | Meshlets (`<= 0.5 px`); full displacement | Per-GPU frustum-culled meshlet streaming (`<= 0.5–1 px`) from shared host-RAM Master |
+| **Skeletal & Morphs** | GPU 4-bone skinning (max 64 joints) | GPU PGA dual-quat skinning + morphs | GPU PGA skinning + morphs | GPU PGA skinning + morphs + cloth/XPBD | Full PGA + FEM soft-body + hair strands | Full multi-scale `L0`–`L6` rig & continuum | Deterministic `(sim_tick_ns, frame_id)` GPU PGA skinning across all GPUs & hosts |
+| **Textures & Materials** | KTX2 ASTC/ETC2 `<= 512²` mips; core PBR | SVT `<= 1K` tiles; PBR + alpha-mask + detail | SVT `<= 2K` tiles; `MAT5` core + POM + clearcoat/SSS | SVT `<= 4K` tiles; full `MAT5` + detail + triplanar | SVT `<= 8K`/UDIM; live DAG cook + full `MAT5` | SVT `<= 16K`/UDIM + 16-bit EXR + `.emf` spectral | Frustum-only SVT tiles per GPU + procedural DAG cooked at each display's native texel density |
+| **Direct Lighting** | 1 sun + 4 local point/spot | Clustered Forward+ (32 lights/cell) | Clustered Forward+ (64 lights) + LTC area approx | Clustered / Deferred VisBuffer (256+ lights, LTC area) | Clustered + ReSTIR DI LightTree | Full ReSTIR DI / 4-lane Spectral LightTree | Deterministic world-space Clustered / ReSTIR DI (per-GPU capability-specialized) |
+| **Shadows** | 1–2 CSM (`512²–1024²`), 4-tap rotated PCF | 3 CSM (`1024²`), 3×3 PCF + contact shadow | 4 CSM (`2048²`), rotated Poisson PCF + contact | **4 CSM (`2048²–4096²`) / VSM** + PCSS + local atlas | **Hardware RT Shadows (`RAY_QUERY`)** + VSM | Full RT soft area shadows (zero cascade seams) | **RT soft shadows or world-aligned CSM/VSM** (seam-free across adjacent screens) |
+| **IBL & Reflections** | SH irradiance + `64²` sky cubemap | Prefiltered sky cubemap (`128²`) + GGX BRDF LUT | Dynamic sky/scene cubemap (`256²`) + half-res SSR | Local reflection probes + full-res SSR + planar water | **Hardware RT Reflections** + cubemap fallback | Multi-bounce RT spectral reflections | **World-space RT reflections + cubemap** (SSR disabled across multi-frustum seams) |
+| **Global Illumination & AO** | Probe SH + baked AO map | SH probe grid + half-res 8-tap SSAO | **DDGI probe volume** (low-res) + half-res GTAO | **DDGI / Radiance Cascades** + temporal **GTAO + bent normals** | **RT Surfel GI / ReSTIR GI** + GTAO | Multi-bounce **Spectral Path-Traced GI (`STU-10`)** + SVGF | **World-space DDGI / RT Surfel GI** (live, optional secondary-GPU offload) or **Path-Traced GI** (mastered) |
 | **Terrain & Biome Scatter** | 4-layer height-blend terrain; billboards | 4-layer splat + near grass + impostors | 8-layer height-blend + triplanar cliffs + GPU foliage | Full terrain splat + decals + GPU grass/rocks/trees + parallax impostors | + Micro-displacement + dense undergrowth | Full botanical organ hierarchy + SGGX horizon | Deterministically seeded `(world_cell_id)` GPU scatter per frustum |
-| **Atmosphere & Water** | Analytic aerial fog + simple wave water | Sky-synced aerial LUT + wave water + cubemap refl | Aerial LUT + height fog + refracted water | **Froxel volumetric fog** + god rays + full `water.wgsl` + SSR | High-res froxel fog + volumetric clouds + RT water | Full 4-lane `.emf` atmospheric & hydro-optics | World-raymarch volumetrics & clouds (zero screen-UV seams) |
-| **AA, Color & Output** | FXAA + AgX/PBR-Neutral + sRGB | MSAA 2× or TAA + AgX + bloom | **Catmull-Rom TAA** + AgX + bloom + auto-exp | TAA / MSAA 4× + AgX/ACES + physical bloom + DOF + motion blur + LUT | Temporal upsampling + optical camera + Rec.2020 PQ HDR | Full HDR10/PQ/EXR + `OUT-05` Harding `< 3 Hz` | **Conductor-locked exposure/LUT + 5–10% Overscan** + `OUT-02`/`OUT-07` warp & edge-blend |
+| **Atmosphere & Water** | Analytic aerial fog + simple wave water | Sky-synced aerial LUT + wave water + cubemap refl | Aerial LUT + height fog + refracted water | **Froxel volumetric fog** + god rays + full `water.wgsl` + SSR | High-res froxel fog + volumetric clouds + RT water | Full 4-lane `.emf` atmospheric & hydro-optics | World-raymarch volumetrics & clouds (zero screen-UV seams across displays) |
+| **AA, Color & Output** | FXAA + AgX/PBR-Neutral + sRGB | MSAA 2× or TAA + AgX + bloom | **Catmull-Rom TAA** + AgX + bloom + auto-exp | TAA / MSAA 4× + AgX/ACES + physical bloom + DOF + motion blur + LUT | Temporal upsampling + optical camera + Rec.2020 PQ HDR | Full HDR10/PQ/EXR + `OUT-05` Harding `< 3 Hz` | **Rig-locked hierarchical exposure/LUT + optional 5–10% Overscan** + `OUT-07` bezel/warp/edge-blend |
 
 ---
 
-## 5. Auditorium, Large-Format LED Wall & 100 × 4K Fulldome Cluster Architecture (`H6ClusterDome`)
+## 5. Topology-Agnostic Multi-Display, Multi-GPU & Networked Multi-Host Architecture (`H6MultiDisplay`)
 
-At **100 screens × 4K (`3840 × 2160`)**, total canvas resolution is **829.4 Megapixels per frame** (~50 GP/s at 60 fps). Achieving cinema-grade visual continuity requires dedicated cluster systems engineering:
+Most users will run **everyday multi-screen setups (2–6 displays on a single machine, with 1 or more GPUs)**; studios, installations, auditoriums, LED walls, CAVEs, and planetariums scale to **arbitrary $N$ displays across $K$ networked systems**, smaller or larger than 100×4K, with mixed display resolutions, aspect ratios, refresh rates, and heterogeneous GPUs. Never hardcode a fixed display count, resolution, or dome-only assumption.
+
+All configurations share one uniform 3-level hierarchy: **`Rig` → `Host Node (k = 1..K)` → `GPU Adapter (g = 1..G_k)` → `Display / Frustum (n = 1..N)`**.
 
 ```mermaid
 flowchart LR
-    C["Conductor Node (.q42 World State, Live Vibe/Poet Control, PTP Master Clock, Panoramic Auto-Exposure)"]
-    Store["Immutable .hmc Master Store (NVMe / RDMA / Local Replicas)"]
-
-    subgraph Cluster["Render Cluster (25-50 Multi-GPU Nodes, 2-4x 4K Outputs Each)"]
-        N1["Node 01: Frustums 01-04 (5-10% Overscan, Frustum Meshlets/SVT)"]
-        N2["Node 02: Frustums 05-08 (5-10% Overscan, Frustum Meshlets/SVT)"]
-        NK["Node K: Frustums 97-100 (5-10% Overscan, Frustum Meshlets/SVT)"]
+    subgraph Control["Control & Sync Plane (In-Process when K=1; QECP/QUIC LAN when K>1)"]
+        C["Rig Coordinator (.q42 World State, Live Vibe/Poet Control, Monotonic Clock, 2-Stage Exposure Lock)"]
     end
 
-    Warp["OUT-02 / OUT-07 Per-Screen Warp Mesh + Soft-Edge Photometric Blend + 3D Color Calib LUT"]
-    Sync["IEEE-1588 PTP Genlock + Hardware Swap-Group Barrier"]
-    Audio["Spatial Audio Host (.qac HOA / Wave Field Synthesis -> 64-256 Dome Speakers)"]
+    Store["Immutable .hmc Master (Shared Host-RAM mmap; P2P LAN QDNF/CAS Replicas when K>1)"]
 
-    C -->|"1 KB Deterministic Frame Packet (Pose, SimTickNs, ExposureEV, Sun)"| N1
-    C -->|"1 KB Frame Packet"| N2
-    C -->|"1 KB Frame Packet"| NK
-    Store -.->|"Frustum-Visible Meshlets & SVT Tiles Only"| N1
-    Store -.->|"Frustum-Visible Meshlets & SVT Tiles Only"| N2
-    Store -.->|"Frustum-Visible Meshlets & SVT Tiles Only"| NK
-    N1 & N2 & NK --> Warp --> Sync
+    subgraph H1["Host 1 (Fast Path: Standalone Multi-Screen / Multi-GPU Workstation)"]
+        G1A["GPU 0 (Adapter LUID/UUID): Frustums 1..a, Local GpuResidencyContext"]
+        G1B["GPU 1 (Optional 2nd GPU / iGPU): Frustums / Split Tiles / Async DDGI+SVT Offload"]
+        G1A <-->|"Timeline Semaphores + DMA-BUF/DXGI/P2P"| G1B
+    end
+
+    subgraph HK["Optional Hosts 2..K (Networked Display Nodes or Headless Tile/Bake Workers)"]
+        GKA["Node k, GPU 0..G_k: Local GpuResidencyContext, Frustum or Headless Tile Queue"]
+    end
+
+    Out["OUT-07MultiFrustumDisplay (Optional Bezel Compensation, Warp Mesh, Edge-Blend, Per-Display 3D LUT)"]
+    Sync["Sync Ladder: Local VSync/SwapGroup -> Hardware Genlock -> PTP (IEEE-1588) -> SoftPace LAN"]
+    Audio["Spatial Audio Host (.qac Stereo / 5.1 / Ambisonics / WFS -> Arbitrary Speaker Array)"]
+
+    C -->|"K=1: Zero-Copy In-Process | K>1: <=2 KiB FrameSyncPacket"| H1
+    C -->|"<=2 KiB FrameSyncPacket (QECP + CRY-02)"| HK
+    Store -.->|"Shared mmap (Zero Duplicate RAM)"| H1
+    Store -.->|"Content-Addressed Chunk Sync (QDNF/CAS)"| HK
+    H1 & HK --> Out --> Sync
     C --> Audio
 ```
 
-### 5.1 Declarative Display Rig Manifest (`display-rig.q42.yaml`)
-- Decouples venue geometry from scene assets:
-  - Per-display physical 3D pose, asymmetric off-axis frustum or spherical dome sector (`OUT-02` + new `OUT-07MultiFrustumCluster`), projector geometric warp mesh, soft-edge overlap alpha feathering + black-level lift mask, and per-display 3D color calibration LUT + transfer curve (`sRGB` / `DCI-P3` / `Rec.2020 ST-2084 PQ` / `HLG`).
-- One-click switching between single screen, curved LED volume, multi-projector planetarium dome, and 100-tile spherical dome — **zero edits to the creative Master**.
+### 5.1 Declarative Display Rig Manifest (`display-rig.q42.yaml`) — Zero Hardcoded Scale
+- Decouples physical display, GPU, and host topology from scene assets for **any $N \ge 1$ displays, $G \ge 1$ GPUs/host, and $K \ge 1$ hosts**:
+  - **Host & GPU inventory:** Declared or auto-probed hosts (`node_id`, QECP public key, LAN/RDMA endpoint), per-host GPU adapters (`pci_bus_id` / `luid` / `device_uuid`, `AnvilHwProfile`, VRAM budget, `MultiGpuStrategy`), and display-to-GPU wiring.
+  - **Per-display optical geometry:** Physical 3D pose & dimensions, bezel compensation (for flat/curved multi-monitor desks and LED walls), asymmetric off-axis frustums or spherical/cylindrical sectors (`OUT-02` + `OUT-07MultiFrustumDisplay`), optional projector geometric warp mesh & soft-edge photometric blend + black-level lift mask (disabled with zero cost on direct-view monitors!), and per-display 3D color calibration LUT + transfer curve (`sRGB` / `DCI-P3` / `Rec.2020 ST-2084 PQ` / `HLG`).
+  - **Zero-overhead common case ($K = 1, G = 1, N \in [2..6]$):** Bypasses all networking, serialization, warp meshes, and edge-blending; runs multi-frustum passes in one process against one shared `GpuResidencyContext`.
+  - One-click switching between single screen, 2–6 monitor desk rig, dual-GPU studio workstation, curved LED wall, CAVE, or arbitrary large-format dome — **zero edits to the creative Master**.
 
-### 5.2 Cluster-Safe Seam-Elimination Guarantees
-1. **Global Panoramic Exposure & Tone-Map Lock:** The Conductor renders a tiny `256×128` panoramic luminance pass (or reduces per-node luminance histograms over LAN) once per frame and broadcasts one unified `(exposure_ev, white_balance_rgb, bloom_threshold)` to all 100 screens. Per-screen auto-exposure is **forbidden** on `H6`.
-2. **World-Space Shading Over Screen-Space Shortcuts:** On `H6`, screen-space reflections (SSR) and screen-Y fog are **disabled** and replaced by **world-space RT reflections + cubemap**, **world-space DDGI / RT Surfel GI**, **RT shadows / shared VSM**, and **3D world-ray volumetric atmosphere/clouds**.
-3. **Overscan Guard-Band (5–10%):** Every frustum renders with 5–10% angular overscan so spatial post-passes (bloom, GTAO, DOF, TAA, warp resampling) sample true neighboring scene radiance across tile borders before cropping and soft-edge blending.
-4. **Deterministic Frame Lock:** All time-driven math uses integer `sim_tick_ns`; GPUs synchronize via IEEE-1588 PTP + hardware Genlock / Vulkan swap-group barriers so motion never tears between displays.
-5. **Dual Mode (`H6-Live` & `H6-Master`):** Supports both real-time interactive cluster playback (`H6-Live`) and distributed offline spectral path-traced mastering (`H6-Master` via `STU-10` + `OUT-02`/`OUT-07` + `OUT-05` Harding `< 3 Hz` compliance + `.qac` 64–256ch spatial audio).
+### 5.2 Multi-GPU Architecture & Implications ($G > 1$ GPUs per Host)
+Workstations and large-format render nodes frequently contain multiple GPUs — either homogeneous (dual/quad discrete GPUs) or heterogeneous (discrete RTX/RDNA GPU + integrated GPU driving auxiliary monitors). Etalon enforces strict multi-adapter correctness:
+1. **Shared Host-RAM Master, Per-Adapter `GpuResidencyContext`:**
+   - Etalon `Device`, `Queue`, `Buffer`, and `Texture` handles are strictly scoped to a single physical GPU adapter (`adapter_id` / LUID / UUID). A resource created on GPU A is **never** bound into a pass on GPU B.
+   - The immutable `.hmc` Master, meshlet CPU index, procedural Material DAGs, and SVT compressed tile cache are **memory-mapped once in shared host RAM** (zero CPU RAM duplication across GPUs). Each GPU maintains its own VRAM-local `GpuResidencyContext` (meshlet slab, SVT physical page atlas, IBL cubemap, DDGI probe grid, temporal history) driven by identical deterministic frame seeds.
+2. **Four Explicit `MultiGpuStrategy` Modes (Naive AFR Disallowed):**
+   - `PerDisplayAffinity` *(default)*: Each GPU renders the display frustum(s) physically wired to its scanout outputs for zero-copy local presentation.
+   - `CrossAdapterPresent`: When a lower-tier GPU (e.g., iGPU) drives a secondary monitor while a discrete GPU does the heavy rendering, the primary GPU renders that frustum and transfers the finished surface via explicit cross-adapter **DMA-BUF / DXGI shared handle / Vulkan external memory (`VK_KHR_external_memory`) / PCIe P2P copy** to the scanout GPU.
+   - `SplitFrameTile`: For ultra-high-resolution displays or multi-GPU speed scaling on fewer screens than GPUs, dynamically partitions a frustum into screen-space tiles weighted by each GPU's measured `ema_gpu_ms`, with guard-band overlap and borderless composite.
+   - `HeterogeneousOffload`: Dedicates the primary GPU to real-time presentation while secondary GPU(s) asynchronously compute **DDGI probe radiance updates, Procedural Material DAG cooking, KTX2/SVT tile transcode, XPBD/continuum simulation, or offline spectral path-tracing tiles**.
+   - **Why Naive AFR (Alternate-Frame Rendering) Is Rejected:** AFR breaks temporal state (Catmull-Rom TAA, temporal GTAO, DDGI convergence, motion vectors), duplicates full temporal history across GPUs, and adds multi-frame latency.
+3. **Cross-GPU Synchronization & Asymmetric Graceful Downgrade:**
+   - Intra-host cross-GPU ordering uses hardware **Timeline Semaphores (`VK_KHR_external_semaphore` / DX12 Shared Fences / Metal `MTLSharedEvent`)** so all GPUs finish and present coherently.
+   - Each GPU is independently probed by `Anvil` (`H1`–`H5`): a heterogeneous machine (e.g., `H4` discrete GPU + `H2` secondary GPU) can specialize per-GPU shader cost while locking **world-space lighting, global exposure, white balance, and simulation tick** so adjacent screens never diverge.
+
+### 5.3 Multi-System Networked Architecture & Implications ($K > 1$ Hosts)
+When scaling across multiple networked machines (LAN / 10–100 GbE / RDMA / QDNF) — whether driving distributed physical displays or pooling remote machines as headless render/compute nodes:
+1. **Strict Control-Plane vs. Data-Plane Separation:**
+   - **Control Plane (`<= 2 KiB/frame`):** The Rig Coordinator broadcasts a compact deterministic `FrameSyncPacket` (`frame_id`, `target_present_tai_ns`, `sim_tick_ns`, `rig_root_pga_motor`, `halton_jitter_idx`, `global_exposure_ev`, `global_sun_sky_state`, `scene_mutation_seq`, `qecp_session_mac`) over QUIC / UDP multicast. Display hosts render locally from the content-addressed Master — keeping sync traffic `< 1 Mbps/node` at 60–120 Hz whether $N = 2$ or $N = 200+$.
+   - **Data Plane (Content-Addressed P2P Chunk Sync & Optional Tile Return):** Immutable SHA-256 `.hmc`/`.10d`/`.q42`/SVT chunks replicate on demand or pre-warm via peer-to-peer LAN **QDNF / CAS mirror / NVMe-oF** (eliminating a single-host I/O bottleneck as $K$ grows). Only **headless render/compute offload nodes** (`HeadlessTilePool`) stream compressed tile payloads (16-bit EXR / BC7-ASTC SVT / DDGI irradiance updates) back to the presenting host.
+2. **Two-Stage Hierarchical Global Exposure & Tone-Map Lock:**
+   - **Stage 1 (Intra-Host):** Each GPU computes a `256-bin` luminance histogram (`1 KiB`) and reduces it locally into one host histogram.
+   - **Stage 2 (Inter-Host):** Each host sends its `1 KiB` histogram to the Coordinator, which reduces across all $K$ hosts into one unified `(exposure_ev, white_balance_rgb, bloom_threshold)` with smooth temporal EMA + `OUT-05` Harding `< 3 Hz` flash guard, broadcast for `frame_id + 1`. Per-screen/per-GPU auto-exposure is **forbidden** across linked displays.
+3. **Seam-Elimination & Clock-Sync Degradation Ladder:**
+   - **World-Space Shading Over Screen-Space Shortcuts:** Across multi-frustum boundaries, SSR and screen-Y fog are **disabled** and replaced by **world-space RT reflections + cubemap**, **world-space DDGI / RT Surfel GI**, **RT shadows / world-aligned CSM/VSM**, and **3D world-ray volumetric atmosphere/clouds**.
+   - **Optional Overscan Guard-Band (5–10%):** Enabled for warped/edge-blended or seamless-seam frustums so spatial post-passes (bloom, GTAO, DOF, TAA, warp resampling) sample true neighboring radiance before crop/blend.
+   - **Clock & Swap Sync Ladder:** Automatically picks the strongest available sync: Hardware Genlock (`Quadro Sync` / `FirePro S400` / `SMPTE ST 2059`) → **IEEE-1588 PTP (`ptp4l`) software swap barrier** → **LAN RTT-calibrated phase lock (`SoftPace`)** for commodity Ethernet multi-machine desks.
+4. **Failure Isolation, Straggler Handling & Post-Quantum Security:**
+   - **Configurable `ClusterSyncPolicy`:** `StrictGenlock` (wait up to `deadline_ms`, hold last frame cleanly on drop so displays never tear), `SoftPace` (interactive multi-machine studios where a lagging secondary box never stalls the primary workstation), and `HeadlessTilePool` (work-stealing tile queue that automatically reassigns tiles to surviving GPUs/hosts if a networked worker disconnects).
+   - **Mutual `QECP` (`Ed25519 + ML-DSA-87`) & `CRY-02` Security:** Every networked host authenticates mutually over encrypted QUIC / `CRY-02` PQ sessions; remote render nodes hold **read-only Master leases** and cannot mutate the creator's Sanctuary Master.
+   - **Dual Mode (`H6-Live` & `H6-Master`):** Supports both real-time interactive multi-screen/multi-GPU/networked playback (`H6-Live`) and distributed offline spectral path-traced mastering (`H6-Master` via `STU-10` + `OUT-02`/`OUT-07` + `OUT-05` Harding `< 3 Hz` compliance + `.qac` arbitrary-channel spatial audio).
+   - **Telemetry:** `ClusterSyncTelemetry` logs per-GPU frame time, cross-GPU copy latency, per-node RTT, clock skew (`us`), barrier waits, and reassigned tiles into `render_pass_trace.json`.
 
 ---
 
@@ -175,7 +210,7 @@ flowchart LR
 | :--- | :--- | :--- |
 | **1. Unwired "Island Modules"** (e.g., `ibl_cubemap.rs`, `cluster_light.wgsl`, `Csm4` written but never called by `PortalGpu`) | **Live-Graph Reachability Check (`G2`):** Automated static + runtime pass-trace manifest (`render_pass_trace.json`) emitted by `EtalonSceneGraph::render_frame` listing every GPU pass actually executed, bound texture/buffer IDs, and draw/dispatch counts. | **AUTO-FAIL** if the packet's claimed pass/shader does not appear with `dispatches > 0` or `draws > 0` in `render_pass_trace.json`. |
 | **2. Silent Fallback Masking** (e.g., `resolve_map` binding `1x1` neutral textures, `bloom.wgsl` reverting to `pbr_neutral_v1`, `let _ =` swallowing errors) | **Strict No-Fallback Mode (`ETALON_STRICT_NO_FALLBACK=1`, `G3`):** Telemetry counters (`neutral_texture_fallbacks`, `missing_sha256_digests`, `dropped_materials`, `strided_decimations`, `swallowed_gpu_errors`) must equal **0** on target profile renders. | **HARD ABORT** with exact asset/material/shader location; cannot pass QA. |
-| **3. Cargo-Cult Naming / Fake Physics** (e.g., 2D screen-Y fog named "SDFGI froxel", flat 2-color gradient called "IBL") | **Optical & Physical Differential Probes (`G3`):** Mandatory deterministic probe scenes: (a) **Mirror Sphere IBL Probe** (pixel variance & horizon/sun reflection check — fails on flat scalar probes); (b) **Cornell Color-Bleed GI Probe** (occluded white wall next to lit red wall must receive real red bounce luminance delta `> 0.04` linear); (c) **Shadow & Contact Grounding Probe** (occluded shadow luminance ratio + contact shadow continuity); (d) **2×2 Dome Seam Probe** (pixel delta along adjacent clipped frustum seams `< 1 LSB` in 8-bit / `< 0.002` linear). | **REJECT & ESCALATE** to Principal Architect if implementation uses a fake shortcut instead of the true physical algorithm. |
+| **3. Cargo-Cult Naming / Fake Physics** (e.g., 2D screen-Y fog named "SDFGI froxel", flat 2-color gradient called "IBL") | **Optical & Physical Differential Probes (`G3`):** Mandatory deterministic probe scenes: (a) **Mirror Sphere IBL Probe** (pixel variance & horizon/sun reflection check — fails on flat scalar probes); (b) **Cornell Color-Bleed GI Probe** (occluded white wall next to lit red wall must receive real red bounce luminance delta `> 0.04` linear); (c) **Shadow & Contact Grounding Probe** (occluded shadow luminance ratio + contact shadow continuity); (d) **2×2 Multi-Frustum Seam Probe** (pixel delta along adjacent clipped frustum seams `< 1 LSB` in 8-bit / `< 0.002` linear). | **REJECT & ESCALATE** to Principal Architect if implementation uses a fake shortcut instead of the true physical algorithm. |
 | **4. Uninspected "Compiles = Done" Visuals** | **Mandatory Multi-AOV Visual Evidence Bundle (`G4`):** Every visual packet must run a headless render (Mesa Vulkan `lavapipe` on CPU cloud VMs, or native GPU / Colab `A1`/`A2`) producing `beauty.png`, `albedo.png`, `normal.png`, `roughness_metallic.png`, `ao.png`, `shadow.png`, `indirect_gi.png`, and `lod_heatmap.png`, visually inspected via `view_file` by a **separate Verification Agent** (never self-approved by the author!). | **REDIRECT** with exact pixel/AOV defects and required shader/asset fixes. |
 | **5. Lossy Master Degradation** (e.g., `simplify` flattening 47 materials to 1, `skl2` dropping `textures`) | **Master Bit-Integrity & Provenance Gate (`G5`):** Inspects compiled `.hmc` / `.10d` binary headers: verifies every `MAT4`/`MAT5` non-zero texture digest exists in `.hmc`, `submesh_material_count >= authored_part_count`, `lod0_tri_count == master_tri_count`, and source `.vibe`/DAG files are intact. | **AUTO-FAIL** before PR/commit. |
 | **6. Scope Creep / Hidden Open Gaps** | **Machine-Readable Ledger ([`sota-render-work-packets.json`](sota-render-work-packets.json)):** Every packet tracks `status` (`OPEN` / `IN_PROGRESS` / `QA_REVIEW` / `REDIRECTED` / `ESCALATED` / `ACCEPTED`), `redirect_count`, `evidence_paths`, and `reviewer_verdict`. | No phase can close while any constituent packet is `< ACCEPTED`. |
@@ -205,7 +240,7 @@ flowchart TD
 1. **Repeated Failure (`redirect_count >= 2`):** A worker fails automated gates or visual QA twice on the same packet.
 2. **Passes Tests, Fails Visual SOTA Bar:** The QA Reviewer inspects rendered `beauty.png` + AOVs and sees flat/plastic shading, harsh shadow aliasing, noise/fireflies, blurry textures, seam discontinuities, or unnatural foliage despite green tests.
 3. **Shortcut / Fallback Proposal:** A worker attempts to mark a requirement "N/A", substitute a 2D heuristic for a 3D algorithm, or disable strict-mode checks to get a green build.
-4. **Cross-Repo Contract / ABI Change:** Any modification touching binary container layouts (`MAT5`, `MSHL` v2, `.hmc` SVT), Anvil `H0–H6` override constants, or the `H6` cluster wire protocol across multiple repositories.
+4. **Cross-Repo Contract / ABI Change:** Any modification touching binary container layouts (`MAT5`, `MSHL` v2, `.hmc` SVT), Anvil `H0–H6` override constants, multi-GPU residency contracts, or the `H6MultiDisplay` networked sync wire protocol across multiple repositories.
 
 When escalated, the **Principal Architect** must:
 - Inspect the rendered PNGs/AOVs + shader/Rust code directly (never rely on worker summaries),
@@ -242,13 +277,13 @@ Every packet is sized for **1–2 focused cloud sessions**, has disjoint file ow
 - **`WP-SOTA-17` (`anvil`, `etalon`, `qualiaDB`):** End-to-end `anvil-gpu` `H0–H5` specializer wiring + automated side-by-side same-Master visual parity suite (`H0` vs `H1` vs `H3` vs `H4/H5`).
 
 ### Phase 4 — Live Artist Look-Dev, Permissive-Commons Material Library & Mobile-to-Burst Workflow
-- **`WP-SOTA-18` (`poet`, `webizen-browser`, `Aether`, `synth`):** Live zero-rebuild Look-Dev Studio & 1-click `H0`/`H1`/`H3`/`H5`/`OUT-02 Fulldome` tier preview emulator.
+- **`WP-SOTA-18` (`poet`, `webizen-browser`, `Aether`, `synth`):** Live zero-rebuild Look-Dev Studio & 1-click `H0`/`H1`/`H3`/`H5`/`H6MultiDisplay` (multi-monitor & dome) tier preview emulator.
 - **`WP-SOTA-19` (`ecopunk`, `synth`, `hypermedia-production`):** Starter Permissive-Commons library of 30+ procedural DAG + tiled 2K–4K KTX2 + `.emf` spectral materials verified under strict mode.
 - **`WP-SOTA-20` (`synth`, `qualiaDB`, `anvil`):** Read-only Phone (`H0`/`H1`) → QDNF peer / Colab `A1`/`A2` burst render & high-res bake offload returning QECP-signed derived caches referencing the untouched Master SHA-256.
 
-### Phase 5 — Auditorium, Large-Format LED Wall & 100 × 4K Fulldome Cluster (`H6ClusterDome`)
-- **`WP-SOTA-21` (`anvil`, `etalon`, `qualiaDB`):** `AnvilHwProfile::H6ClusterDome`, `display-rig.q42.yaml`, and `OutputAdaptationMode::Out07MultiFrustumCluster` (asymmetric off-axis frustums, spherical dome sectors, projector warp mesh, soft-edge photometric blend + black-level lift, per-display 3D color LUT, 5–10% overscan guard-band, cluster-safe shading enforcement).
-- **`WP-SOTA-22` (`qualiaDB`, `etalon`, `synth`, `webizen-browser`):** Conductor/Render-Node PTP Genlock & swap-group sync protocol, panoramic exposure broadcast, 2×2 & 4×4 simulated multi-frustum seam gate (`< 1 LSB`), 100-frustum dry-run benchmark, and distributed `H6-Master` spectral path-traced (`STU-10`) `16K–32K` / `100 × 4K` tiled EXR + `.qac` 64–256ch Ambisonics/WFS dome export.
+### Phase 5 — Topology-Agnostic Multi-Display, Multi-GPU & Networked Multi-Host Rigs (`H6MultiDisplay`)
+- **`WP-SOTA-21` (`anvil`, `etalon`, `qualiaDB`):** `AnvilHwProfile::H6MultiDisplay`, declarative `display-rig.q42.yaml` (`Rig → K Hosts → G GPUs → N Displays` with zero hardcoded scale limits), per-adapter `GpuResidencyContext` over shared host-RAM Master, `MultiGpuStrategy` (`PerDisplayAffinity`, `CrossAdapterPresent` DMA-BUF/DXGI/external-memory, `SplitFrameTile`, `HeterogeneousOffload`; naive AFR disallowed), hardware timeline-semaphore cross-GPU sync, and `OutputAdaptationMode::Out07MultiFrustumDisplay` (zero-overhead single-host multi-monitor fast path, bezel compensation, asymmetric off-axis frustums, optional spherical/cylindrical warp mesh, soft-edge photometric blend + black-level lift, per-display 3D color LUT, optional 5–10% overscan guard-band, and seam-safe world-space shading).
+- **`WP-SOTA-22` (`qualiaDB`, `etalon`, `synth`, `webizen-browser`):** Multi-GPU & Networked Multi-Host Coordinator/Node sync protocol (in-process zero-copy fast path for $K=1$; `<= 2 KiB` `FrameSyncPacket` over mutual-`QECP`/`CRY-02` QUIC/UDP multicast + P2P LAN QDNF/CAS Master chunk sync for $K>1$), two-stage hierarchical global exposure reduction (GPU → Host → Coordinator), sync degradation ladder (Local SwapGroup → Hardware Genlock → IEEE-1588 PTP → `SoftPace` LAN) + `HeadlessTilePool` work-stealing fault tolerance, `2×2` & `4×4` multi-frustum seam gate (`< 1 LSB`), arbitrary topology scaling benchmarks (`N = 1, 2, 3, 6, 16, 100+` displays across `1..G` GPUs & `1..K` hosts), and distributed `H6-Master` spectral path-traced (`STU-10` + `OUT-02`/`OUT-07` + `OUT-05` Harding `< 3 Hz` + `.qac` arbitrary-channel spatial audio) EXR/CMAF export.
 
 ---
 

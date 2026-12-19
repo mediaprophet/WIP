@@ -311,7 +311,7 @@
       "title": "MAT5 Extended Optical BSDF Layers & World-Scale Micro-Detail Maps",
       "repos": ["mediaprophet/qualiaDB", "mediaprophet/etalon", "mediaprophet/hypermedia-production"],
       "depends_on": ["WP-SOTA-10"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["mat5_optical_layers_probe"],
       "required_aovs": ["beauty", "albedo", "normal", "orm"],
@@ -415,7 +415,7 @@
     {
       "id": "WP-SOTA-18",
       "phase": 4,
-      "title": "Live Hot-Reloaded Look-Dev Studio & H0-H5/Fulldome Tier Emulator in Poet & Webizen Browser",
+      "title": "Live Hot-Reloaded Look-Dev Studio & H0-H6/Multi-Display Tier Emulator in Poet & Webizen Browser",
       "repos": ["mediaprophet/poet", "mediaprophet/webizen-browser", "mediaprophet/Aether", "mediaprophet/synth"],
       "depends_on": ["WP-SOTA-17"],
       "status": "OPEN",
@@ -424,7 +424,7 @@
       "required_aovs": ["beauty"],
       "acceptance_criteria": [
         "Interactive sliders/inspectors update sun/sky, exposure/AgX/ACES/LUT, Material DAG parameters, scatter density, and camera lens live with zero Rust/WASM rebuilds",
-        "One-click viewport emulator switches between H0 Phone, H1 Mobile, H3 Desktop, H5 Cinema, and OUT-02 Fulldome preview"
+        "One-click viewport emulator switches between H0 Phone, H1 Mobile, H3 Desktop, H5 Cinema, and H6MultiDisplay (multi-monitor / wall / dome) preview"
       ],
       "evidence": [],
       "escalation_log": []
@@ -466,16 +466,17 @@
     {
       "id": "WP-SOTA-21",
       "phase": 5,
-      "title": "H6ClusterDome Profile, display-rig.q42.yaml & OUT-07MultiFrustumCluster Warp/Blend",
+      "title": "H6MultiDisplay Profile, display-rig.q42.yaml, Multi-GPU Residency/Scheduling & OUT-07MultiFrustumDisplay",
       "repos": ["mediaprophet/anvil", "mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-17"],
       "status": "OPEN",
       "redirect_count": 0,
-      "required_probes": ["seam_2x2", "pass_trace_reachability"],
+      "required_probes": ["seam_2x2", "multi_gpu_residency_and_strategy", "pass_trace_reachability"],
       "required_aovs": ["beauty"],
       "acceptance_criteria": [
-        "AnvilHwProfile::H6ClusterDome and OutputAdaptationMode::Out07MultiFrustumCluster support asymmetric off-axis frustums, spherical dome sectors, projector warp meshes, soft-edge photometric blend + black-level lift, per-display 3D color LUTs, and 5-10% overscan guard-band",
-        "Cluster-safe shading enforces world-space reflections/GI/volumetrics and Conductor-locked exposure/LUT"
+        "AnvilHwProfile::H6MultiDisplay, DisplayRigTopology (Rig -> K Hosts -> G GPUs -> N Displays, zero hardcoded display/GPU/host limits), and display-rig.q42.yaml support single-host multi-monitor fast path (K=1, G>=1, N=2..6+) as well as arbitrary large-format walls, CAVEs, and domes",
+        "Per-adapter GpuResidencyContext shares one host-RAM mmap Master across G GPUs with strict adapter-scoped VRAM handles and explicit MultiGpuStrategy (PerDisplayAffinity, CrossAdapterPresent via DMA-BUF/DXGI/external-memory, SplitFrameTile weighted by ema_gpu_ms, HeterogeneousOffload for async DDGI/DAG/SVT/path-trace; naive AFR explicitly disallowed) synchronized via timeline semaphores",
+        "OutputAdaptationMode::Out07MultiFrustumDisplay supports bezel compensation, asymmetric off-axis frustums, optional spherical/cylindrical warp mesh + soft-edge photometric blend + black-level lift (zero-cost bypass on direct-view monitors), per-display 3D color LUTs, optional 5-10% overscan guard-band, and seam-safe world-space shading with rig-locked exposure"
       ],
       "evidence": [],
       "escalation_log": []
@@ -483,17 +484,18 @@
     {
       "id": "WP-SOTA-22",
       "phase": 5,
-      "title": "Conductor/Render-Node PTP Sync Protocol, 100x4K Dome Seam Gate & H6-Master Spectral EXR Export",
+      "title": "Multi-GPU & Networked Multi-Host Sync Protocol, Seam Gate, Arbitrary Topology Scaling & H6-Master Export",
       "repos": ["mediaprophet/qualiaDB", "mediaprophet/etalon", "mediaprophet/synth", "mediaprophet/webizen-browser"],
       "depends_on": ["WP-SOTA-21"],
       "status": "OPEN",
       "redirect_count": 0,
-      "required_probes": ["seam_2x2", "seam_4x4_dome", "dryrun_100_frustum_topology"],
+      "required_probes": ["seam_2x2", "seam_4x4_multidisplay", "multi_gpu_and_networked_topology_scaling"],
       "required_aovs": ["beauty", "indirect", "shadow"],
       "acceptance_criteria": [
-        "Conductor broadcasts deterministic sim_tick_ns, camera pose, and panoramic exposure over LAN/QDNF with PTP + swap-group barrier hooks",
-        "2x2 and 4x4 simulated multi-frustum dome seam probes pass <1 LSB boundary discontinuity across luminance, shadows, water waves, clouds, and reflections",
-        "Distributed offline spectral path-tracing (STU-10 + OUT-02/OUT-07 + OUT-05 Harding <3Hz + .qac 64-256ch Ambisonics/WFS) exports 16K-32K Dome Master & 100x4K tiled EXR/CMAF from the exact same Master authored on a phone"
+        "Zero-network in-process fast path for K=1 hosts; for K>1 networked hosts, Coordinator broadcasts <=2 KiB deterministic FrameSyncPacket over mutual-QECP/CRY-02 QUIC/UDP multicast while immutable Master chunks replicate peer-to-peer via LAN QDNF/CAS",
+        "Two-stage hierarchical exposure reduction (GPU -> Host -> Coordinator) + clock/swap sync ladder (Local SwapGroup -> Hardware Genlock -> IEEE-1588 PTP -> SoftPace LAN) + fault-isolated ClusterSyncPolicy (StrictGenlock, SoftPace, work-stealing HeadlessTilePool) with ClusterSyncTelemetry in render_pass_trace.json",
+        "2x2 and 4x4 simulated multi-frustum seam probes pass <1 LSB boundary discontinuity across luminance, shadows, water waves, clouds, and reflections, and topology scaling harness validates arbitrary N displays x G GPUs x K hosts (e.g. 1, 2, 3, 6, 16, 100+ frustums) with zero hardcoded caps",
+        "Distributed offline spectral path-tracing (STU-10 + OUT-02/OUT-07 + OUT-05 Harding <3Hz + .qac arbitrary-channel Ambisonics/WFS) exports arbitrary-resolution / N-tile EXR & CMAF masters from the exact same Master authored on a phone"
       ],
       "evidence": [],
       "escalation_log": []
