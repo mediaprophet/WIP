@@ -287,7 +287,7 @@
       "title": "GPU PGA Dual-Quaternion Skinning, Morph Targets & Full GLB Hierarchy Importer",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-10"],
-      "status": "IN_PROGRESS",
+      "status": "ACCEPTED",
       "redirect_count": 0,
       "required_probes": ["gpu_skinning_parity_probe"],
       "required_aovs": ["beauty", "normal"],
@@ -296,7 +296,13 @@
         "glb.rs preserves full node hierarchies, skeletons, animation clips, morph targets, and multi-UV sets",
         "Animated character/fauna round-trip from GLB -> .10d -> GPU render matches CPU reference within <1e-3 world error"
       ],
-      "evidence": [],
+      "evidence": [
+        "etalon@0.0.41.6:6f044f5c1215e1966c3b3d6677b9f0c5aa1ee7b5",
+        "qualiaDB@0.0.41.6:284ba931ee205819bec408d5bc31700b12e6a53b",
+        "etalon-render: 711/711 tests passing (WGSL + SPIR-V + WebGL2 ES300 <= 14 TUs & 4176B <= 16 KiB SkinningPaletteUniform UBO, 0 new SSBOs)",
+        "qualia-core-db: 56/56 GLB/GPU/slab/zero-alloc tests + 3/3 sota_optical_probes + Prism tests passing (vertex_buffer_reuploads=0, max_position_error=4.92e-7, max_normal_error=2.63e-7, glb_nodes=4, glb_joints=3, glb_animations=1, glb_morph_targets=2, glb_uv1_preserved=true)",
+        "Independent Adversarial QA Reviewer: VERDICT PASS (0 redirects; skinning_rest_beauty, skinning_posed_beauty, skinning_posed_normal, skinning_posed_shadow visually verified)"
+      ],
       "escalation_log": []
     },
     {
