@@ -1,0 +1,3293 @@
+{
+  "schema": "qualia.synth.upgrade-assets.summary/v1",
+  "root": "/home/antigravity/mediaprophet/ecopunk/assets",
+  "dry_run": false,
+  "total_discovered": 217,
+  "up_to_date_count": 26,
+  "needs_upgrade_count": 190,
+  "upgraded_count": 190,
+  "excluded_count": 0,
+  "failed_count": 1,
+  "entries": [
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-1-archetype-0-state-0.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "0d38d28891aa6a9963a54647a971482c37d2c897768b500216a54c95d7e3d2fb",
+      "post_sha256_hex": "39476c6b09463e22512b185bcd8414831a3fbcc2f12cd0b9c1467d9b6d1087e7",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-1-archetype-0-state-0.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-2-archetype-0-state-0.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ff04f4a78ee7406764f37d54eaa85655c7092bd0b4fb36c7a3076c4263b80780",
+      "post_sha256_hex": "ef506e43ad73a99bf9a471557f73c55bcee8a2d5196ca58c7462ae0a0734a56e",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-2-archetype-0-state-0.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-2-archetype-0-state-1.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ffe8cc7bf26b08c255ab59d5d7aa2c83c0a055542f88db408a0e43dbd846c7c0",
+      "post_sha256_hex": "6f4710e515a94215c2905e0fd736f3799a68838a16138bcd2fac836ea56c9e1f",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-2-archetype-0-state-1.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-2-archetype-0-state-2.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "b1d5bb42d23ad1e8a408c283a9323ea767d27aae38cd46f1d7c617283fa95013",
+      "post_sha256_hex": "e175e98873ce106b9aa00130cce7601cdfe71e6101ae9e37dea999eb5b1d77f8",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-2-archetype-0-state-2.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-3-archetype-0-state-0.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "f5c494edbd44b2e326d1114871a5a01c44896697f746d56da2a596bb01bc9943",
+      "post_sha256_hex": "78fff66a4bcf4eedd981e7b2e271672db5abddc6ba5a35c9c7c50b9dbb8251b5",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-3-archetype-0-state-0.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:9"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-3-archetype-0-state-1.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "91daa7689514d8e26aedaf6287d511258861bc51412089af5fd35c5c002fd73c",
+      "post_sha256_hex": "efc4e83a3f7867d493b4994d33bf23079112f61c8b6a81642a47197585c5c438",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-3-archetype-0-state-1.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:9"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-3-archetype-0-state-2.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "2229269ffc288cc3c8cf5111c33e5586fc52e0db5e548472fedd047c79521eb3",
+      "post_sha256_hex": "9b147be0a3883853f2240a34973aaff7e59cfcd92638854f18e896e4d04ae4de",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-3-archetype-0-state-2.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:9"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-4-archetype-0-state-0.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "5c12c214052e22544482fa2d1eb566830d1d6901ff5911e90c08dd93dd96a1da",
+      "post_sha256_hex": "885da60ee5b9f0c6e67b61531d592ea2fd11e296c4fa1e0a2ab13e141ea94811",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-4-archetype-0-state-0.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:8"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-4-archetype-0-state-1.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ace382eb9867eb130edb775c96adf902ca70f103b20f7885d3bd0fd1397c2df0",
+      "post_sha256_hex": "343480eb51e19af1fcb5951533495ffbb9b8935eadc8e7455c62e5748de4905d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-4-archetype-0-state-1.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:8"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-4-archetype-0-state-2.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "b4c8da0467d1597e090113f9f2fd69883232de8a2afc5f91bbb745c39fac5983",
+      "post_sha256_hex": "a3deb849e4eb1fa8c235b48b602ccb4efd65c8c10671804b0f826b68fe042c3a",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-4-archetype-0-state-2.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:8"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-5-archetype-0-state-0.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "b6c87c5404265dec8bad22bf71d5c920bf99dc7b489baee8dc474526f0f2180a",
+      "post_sha256_hex": "33d04e9bada498994d23c45df4e73c5ee7e3f5586bbcfb8017ade7aa30e1ca0c",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-5-archetype-0-state-0.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-5-archetype-0-state-1.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "33246cb0946957b020228cb575c1aab6a99f8aff5a2175a6aa23fc7b79643e17",
+      "post_sha256_hex": "201463eb6775a85c2f4727886fdde57c7e39ee99b8179f13dcd5842e0487105e",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-5-archetype-0-state-1.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-5-archetype-0-state-2.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "2e1fbc2c66ec8cc1c7dd9c41174dc136acccdb2ca2dea135f08d76d76ea4e98d",
+      "post_sha256_hex": "02debec255b3fc1ff53071e38cba0f511ee0e4ab1f9eae7d2a07ad04665e9e7b",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-5-archetype-0-state-2.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-5-archetype-1-state-0.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "d6c7da32a00283c95f104fc923ed8d4eddc12be0601aaaaad57bbdaba79538fb",
+      "post_sha256_hex": "ed1ff96488975373590bcfce8c3f1d9abfc46750b011981aea29931c35d3be1e",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-5-archetype-1-state-0.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-5-archetype-1-state-1.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "62139813e1472baecf0dfdd9fdcfdfcc1ce2053f7c973cf1191a766a98e08dcd",
+      "post_sha256_hex": "ae5c9c714ce216f1e0ffb854a0c7b34e190c1fb4040c28c8b5d57f06047c6cbd",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-5-archetype-1-state-1.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-5-archetype-1-state-2.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "7ff262e23dfa703eeecbb6b002dc8b10a791a2afecb0649274fbd4a94fdc3562",
+      "post_sha256_hex": "64545d224878be8e8ad83aa3162e1bdcbb87a3e4a47bdeadf0d959a7855ace36",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-5-archetype-1-state-2.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-5-archetype-2-state-0.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a4d143e1480dee0d495b41af054ba962a4c0ef80a32a6b53011b5f54d8b89453",
+      "post_sha256_hex": "30643653311e4a285f64bd0f70e5f396f11d45cc6f53c07434acabcbdd42b790",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-5-archetype-2-state-0.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-5-archetype-2-state-1.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a51ac68559fbe9508f760aff15380d70867c00c5dd682ecae7066c920978d7b1",
+      "post_sha256_hex": "df82d4fd984ee224e202fc9e066920751af37e2318aabf4dc442655de978cdef",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-5-archetype-2-state-1.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-5-archetype-2-state-2.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a8f7896cf001ba9a3192839999a1005268d9a7eb5b92c384b43fa33097fcd369",
+      "post_sha256_hex": "171ea4097d1c8f1c671e4ac5dfa2dbbdba644b9ae91ca632209c7f4e4a29b228",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-5-archetype-2-state-2.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-5-archetype-3-state-0.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "611cab7a7b26f6fc022365acb34056b010f0d40d0cce5b3843fd75533efd6a0c",
+      "post_sha256_hex": "00b9f3829c8291e96509f45d013bae44ef90f7b6d6bab0a20c788690de3bf89b",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-5-archetype-3-state-0.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-5-archetype-3-state-1.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "16d161ff5f0ebed45868ae3f8557d0a0642ad5cad7635b0f2a508b043d0523fb",
+      "post_sha256_hex": "e51e9699a1345e2260a3f586f11666047342f134e1b675352c832b6d98421009",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-5-archetype-3-state-1.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-5-archetype-3-state-2.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "bc03d4cd82a2551b773a32de42b3197c020ed4cf127e204052165374fc82b0a0",
+      "post_sha256_hex": "a2697bbd4e8a2107c56a8b1c9207cbf3b23328f26561c027e600957f4aece15e",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-5-archetype-3-state-2.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-5-archetype-4-state-0.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "6780a7810bb0cf0680baf61c6e39b070ea53ffcd10ce1ce6c80dccce02da1e13",
+      "post_sha256_hex": "8dc09902e63fcfee3cf32a6b487c94e669b0b74b11403d542256bbbd5fbd60cf",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-5-archetype-4-state-0.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-5-archetype-4-state-1.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "5fcb1790df3a36ae0ccbad25681be3ebdd51b835d1884e0f898c960eb842069a",
+      "post_sha256_hex": "9491c4dca544a4aac6c7fbf4f988d75528f0774bcb5290bb0f9fadd5e35bf290",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-5-archetype-4-state-1.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/lab/scale-5-archetype-4-state-2.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "f8238cab4b7f72e9ef42c8d097c933d7338fb8a3c445c4cd214a2c5db1eda026",
+      "post_sha256_hex": "00329a07c2633700deaf688be1f0ca2ff74217d21b3e33ea72f0ca116337fcd4",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/lab/scale-5-archetype-4-state-2.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sites/00-talbingo-scene.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "3d25f7cdb31d62d2c1a7a2cbfd914926641a28018a54430cf0898281024ca05f",
+      "post_sha256_hex": "36c01be514e4a9fd268b8f4e11562b1aeeaa68dd576d5762de88e18ce616ddf0",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/sites/00-talbingo-scene.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sites/00-talbingo-water.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ef99a41526a2ee603bcb3a37d22b29dbd39ceab2a871eb5ffa4b464dcaa64600",
+      "post_sha256_hex": "0670b65f04392c3b5ea9e7f4eb6162ead7c2d51e4545468b363ea615e7e50088",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/sites/00-talbingo-water.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sites/01-talbingo-scene.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "3d25f7cdb31d62d2c1a7a2cbfd914926641a28018a54430cf0898281024ca05f",
+      "post_sha256_hex": "e0854682d8becdd0df7809a5e40ef4f81ba4c504b1b6c0dac30568b9f7d4a300",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/sites/01-talbingo-scene.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sites/01-talbingo-water.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ef99a41526a2ee603bcb3a37d22b29dbd39ceab2a871eb5ffa4b464dcaa64600",
+      "post_sha256_hex": "3d277d0c949c367ad06e84faaa6f27f05c46f3a5b6c12879b7441fafa6c3d773",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/sites/01-talbingo-water.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sites/02-jounama_karst-scene.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a9e6452ab9c8ec83ae3fc65ff5471d6e75ac2fac7a91c81a59972bba2c89ed16",
+      "post_sha256_hex": "74ca28ca4f1a230cc88726da353b8d9fbf90db910b8a03aaf33323cf60b8ba83",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/sites/02-jounama_karst-scene.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sites/02-jounama_karst-water.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "88aa21b5ac0a8d24c6d146f6f2724f20530d017d673abc19348318456a1df2fc",
+      "post_sha256_hex": "ae3b62a39687b29b21c5eb9099664db764953657b853575b864c6ed76ecbffdb",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/sites/02-jounama_karst-water.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sites/03-yarrangobilly-scene.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "c81cd82e254de2bd3714014e3a566c31324880ffce57642949f7609145ddf502",
+      "post_sha256_hex": "1eb308b2d0f448df4acf66fe6ddb29464148b032daa2e93743546b25c3455902",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/sites/03-yarrangobilly-scene.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sites/03-yarrangobilly-water.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "29919719bbc0a72febbbe28aba00b59bb64b28f3a102f7990b7e50f063c540e7",
+      "post_sha256_hex": "17bd23ca41155b744cb05105c1c02e5be9610ccd140fdbf54b078c0c15217174",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/sites/03-yarrangobilly-water.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sites/04-yarrangobilly-scene.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "c81cd82e254de2bd3714014e3a566c31324880ffce57642949f7609145ddf502",
+      "post_sha256_hex": "e311c03e743c43f4f1d29d7e9bae7b08f5339699a868613a83d34b20d78bb85d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/sites/04-yarrangobilly-scene.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sites/04-yarrangobilly-water.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "29919719bbc0a72febbbe28aba00b59bb64b28f3a102f7990b7e50f063c540e7",
+      "post_sha256_hex": "b57842c8104b9935c74e86cb52fc2238be939ba81459553f4d3d32646da0e473",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/sites/04-yarrangobilly-water.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sites/05-three_mile_dam-scene.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "00631405f807bd1d1358b598c2296c337978ea4f453fd318f1ebf859ca766f92",
+      "post_sha256_hex": "37ddf8859ec0ed42ae76734b2c1b1fc0460704310ff9081f953e3761a5408093",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/sites/05-three_mile_dam-scene.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sites/05-three_mile_dam-water.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "592c30d6640940eb996e384ee40972a0fd19d6f8904bba22d4418291fe00b1ee",
+      "post_sha256_hex": "e0900f77bf89710af5ed109b8bfadaaf25151ef5d0a8f30a8aea2044c90ff939",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/sites/05-three_mile_dam-water.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sites/06-sydney_sandstone-scene.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "dca18cf6f56df2f3d89953749c98c27b3ef563dd6ea4a0c0b7fcffd94fa29eb7",
+      "post_sha256_hex": "a98bbd7a1c50fd0a2ac02beca08b592824d36c3f3aca8fd58c4ad4bd72fecec9",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/sites/06-sydney_sandstone-scene.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sites/06-sydney_sandstone-water.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "39fdb639a066559b25eebfd0ffc70ec418f6b1b29a1b92535ef74e1e5f6853b9",
+      "post_sha256_hex": "44e17b63297f7af091838a7c9668deaf2fd2eec7f3dab73b09ee13fb25e1b3e5",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/sites/06-sydney_sandstone-water.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sites/07-noosa_headland-scene.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "308b4f56ed3c44b3cb24f8084832c8b8654700fac2a204c3da27dc10b98827fb",
+      "post_sha256_hex": "2a3d0cc1f3c2be5d20e3a2df9ed63cb2dd724333b01fe79b4be6a84765396a89",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/sites/07-noosa_headland-scene.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sites/07-noosa_headland-water.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "e8ed3f06aa62a690b4debdc889ed494bc3f3244004c926bfac0c52c8007e326c",
+      "post_sha256_hex": "83a5ccbbfdaf414fc3aa9177e68790016a58a885ece166855172d68bfc8177ce",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/demo-rebuild-2026-10-29/sites/07-noosa_headland-water.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sources/vibe/ecopunk_biological_lab.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "9656dd84537450a17d57d204e10ed9cebbd4eb6799548b8dc522c83f13a64cf0",
+      "post_sha256_hex": "9656dd84537450a17d57d204e10ed9cebbd4eb6799548b8dc522c83f13a64cf0",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "demo-rebuild-2026-10-29/sources/vibe/ecopunk_continuum_drive.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "5f445ee14b2a9b4e105c4605ea538e3d08b695cacd23bef877ca2dea496f2277",
+      "post_sha256_hex": "5f445ee14b2a9b4e105c4605ea538e3d08b695cacd23bef877ca2dea496f2277",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/bark-study-surface.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "e47607da7b6e62153d2b64f8230b8429829c305990255a6561b9b818e4ca8689",
+      "post_sha256_hex": "93223da1a5fd4ef5202cc6ed0d3d911b600231fb891a65b084094f68147b5c7e",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/bark-study-surface.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:7"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/bark-study-weathering.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "30bde418a77edf2beafc859dba0fbe77cf733975eed43c1725857b78595422cb",
+      "post_sha256_hex": "ded3803c37989eeff28310208a3ccc6e25ec47c750b11dfc18e9bb2054e992ad",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/bark-study-weathering.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/canopy-scorched-tree-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ad503dc0003473df99fd1b247fe42cab5e7fa1fb12d325ada889c212cac8f442",
+      "post_sha256_hex": "b2348fcb9a8582bf4d88f86bfb34abc6fa09c7567ee12d5c5232eb719081289e",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/canopy-scorched-tree-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/canopy-scorched-tree-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "287d861108089a02aa466e902fd0ab9f48116e659a6721342eeb2b5cbbcb18a4",
+      "post_sha256_hex": "485b6fc83854164aa142fe52740db8b748f62febc9e26a3a43dbaf76200cbc59",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/canopy-scorched-tree-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/canopy-scorched-tree-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "5db8995b77e724fb17005f551520bcd946dfc0a47f87c0e042484caf9fdd1f6a",
+      "post_sha256_hex": "451af76a39b1c2acc18c8dca70122257eb35bf90cc0eb3bbe277198cac209605",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/canopy-scorched-tree-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/canopy-scorched-tree-far-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "dfd4e3f666db32e626a1c63f1d7fc7077d663f3a983037803a475c15d18aed80",
+      "post_sha256_hex": "bd671d790919eb4ec7d108cdc057d98bdc0a1000b273ef80364c660be89740ca",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/canopy-scorched-tree-far-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/canopy-scorched-tree-far-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "b58b6f7715dbd791d9d2f4d59660e3b27c67d860b1d6f0d1a8ad7e524874e999",
+      "post_sha256_hex": "2f93aa03e4b983c5677c24ee35ba4b8a3fd4840f51ae2a24303e7bafdca7446d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/canopy-scorched-tree-far-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/canopy-scorched-tree-far-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "903f5448a46a910486ad1c9810db9f071d2dc134dfb683f6f4fd800306b219d2",
+      "post_sha256_hex": "30a2066c583fcb203d83d24b54e6e11fb7d248b8ea4af9483f1c282ac351a47c",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/canopy-scorched-tree-far-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/canopy-scorched-tree-far-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "d1c9f9823cf7b5895e48b94713d6ec529a1e285770b7286a390c535fd0eb1aea",
+      "post_sha256_hex": "92f5314be2ed2f4900bb3193fb9f09e298cd7fd656d40c771be68025781fb0ae",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/canopy-scorched-tree-far-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/canopy-scorched-tree-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "fe6e1e104ce312dd8aeed2a4a903d2797a9669e34fa2c39c142eeb85771cb600",
+      "post_sha256_hex": "b5dcd793ef486a82be702bf11efac2447c5743a4ecd17c0695d1d9488081dc42",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/canopy-scorched-tree-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/canopy-scorched-tree-mid-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "799e58d30e3f8a4f0ff5c81048fab864a53e25e46be88448897c04c006e0b061",
+      "post_sha256_hex": "bb1f61dcccd7c4e767d287869e104375aec847da38a0c2e954dfe5c59fefb15a",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/canopy-scorched-tree-mid-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/canopy-scorched-tree-mid-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "f0e7b00738d31beea4983942cffa51d062590219f125d25580dc2c1a20313b9f",
+      "post_sha256_hex": "4b9b7b74f7c43f0281d1b2c9c6038296a9f3f9d94b06cb8c9230433bbb7f7e8f",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/canopy-scorched-tree-mid-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/canopy-scorched-tree-mid-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "e9ff0069ec76e699a45fc0282a2806f6d10aab44b092cdf49b297b82e992cd57",
+      "post_sha256_hex": "e6ac5c2e85ad9ed7b16bb5cac366946ac0bfe6e7fba490276656af1f6c644573",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/canopy-scorched-tree-mid-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/canopy-scorched-tree-mid-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "0d6d9b14cffd25aad63e8e20957c8343b8cfc8df5935a105e41bf7275becb823",
+      "post_sha256_hex": "e051f51fa9631b36d9ea75a48b3e08dc27a3ef99b4790dae25b4fb8846b51731",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/canopy-scorched-tree-mid-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "d6286acbebc90e1b93ea4b5f431250fc2056ebb6dcc44afe76c536243683028f",
+      "post_sha256_hex": "880519bbd8cc9b42da6738a5599dda3798b82428416d7da6f6319e5134b43c34",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "abfc74cb79cbc2898b59c196e1554e77d136827b25ce47b9d2cbaa26129a1e5c",
+      "post_sha256_hex": "97ca251e36a87f57884e43de07836ea5152b434144dd5cf344c334f24c691af2",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-epicormic-shoots.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "9e621d1e6299321df81ef761be8df34751b8712ffec3160b13bc077af9874416",
+      "post_sha256_hex": "527be9543e62d714d93803c3421cbcb2c85d9023d99b9c256c78b8f94e77a42e",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-epicormic-shoots.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "4eddac9f91aeb842cdbd0f0f129fe1fe0e59c5df22b9080c885112f587dfbad3",
+      "post_sha256_hex": "fb462d6a785c38b5600d3c751c6a206b8d10a8c700d9bc5529e432d56ddce413",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-far-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "edf5f1acf3e56a85cca113dbadb2916b7606faae4ed869b7ca600a1ad146846d",
+      "post_sha256_hex": "28724f063de7a09c9a4103a7e0c40bed53375425b5fc223045ee5cadaf5f44d0",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-far-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-far-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "3c0e3d85c6f2ab8d623422dadc61dfec3e865a5dd57e7baa0fe4a32c1525ebd0",
+      "post_sha256_hex": "6389eda626d4474ccb61e47580a0cfc46ccdd5cd77041ba7f5caa2bf64e90e2a",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-far-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-far-epicormic-shoots.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "5060ccdbbc7cf2a4310e1e15c522ec1623eb2e999ee17350a0f75ad0c1d3320d",
+      "post_sha256_hex": "dcdbcf2c06895ed1aaa60a1078d42b3a34e761d9baf10c6cf44dda056ee74102",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-far-epicormic-shoots.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-far-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "c7e722fdcf53e2a2d28b5d7ee2801460d37fad6c34ee708ef228c9b7e89f05e1",
+      "post_sha256_hex": "50de46a6289d1c82764577cd4efd3c7405d167a30e74f6748e5f83d3232f050a",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-far-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-far-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ee28791a239f61843dfa21b63f24809a5ef9794100104e2b13c9795732036660",
+      "post_sha256_hex": "3c2fa5152d48fb6bd895cdcc906f32b695449a4a3d8cf54e0b85563ce397eb95",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-far-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-far-lower-trunk-scorch.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "191f0b5510c32b6158d80ca188fc017e8a1a41d10a67a0752916bf3a7df969ca",
+      "post_sha256_hex": "b0dde14b6c157d33e742c3e511d19b997a5d8fa17f8d981055f91d2c5609a525",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-far-lower-trunk-scorch.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "db5fda973dc6da63e68d5ac60efdebc95dadb9c4e094aa6b61235c5c597b4946",
+      "post_sha256_hex": "78332920ecf5b8d25880cf86f0764e8dc39a82c2957a68399059ad8903f20528",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-lower-trunk-scorch.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "93721d11a11a070f6127d66e4e4a577d9b6925fb3c92101e02f1f059cb3aa95b",
+      "post_sha256_hex": "d987a21d221f0ecf17586bd342d03c26f7b6685a302a82df311159b84a33ca7d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-lower-trunk-scorch.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-mid-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "522266e0fba0252c51908dc1dc8c0c84117829aee687d860b51128aa5dd3a7a8",
+      "post_sha256_hex": "47469c41aa27f0ac7e7c1f269858d7e2dbba70d1601848efe01d13ce6c926eba",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-mid-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-mid-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "7c346a4d129761fea008689d650b5c4037b3b8cf520c32a4a18108c4fda6c3b3",
+      "post_sha256_hex": "e9e35003a9be0e19311565187fc6c5fdf707b232e1999db27f3507d86978ed02",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-mid-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-mid-epicormic-shoots.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ac048cfb59c780391073caf69801d0a394582c98bb391a5d79ac54750138a5b0",
+      "post_sha256_hex": "f614e78851ebe6db30e746add2f84b5e5363a9eeff420963cb36177c8ea2b83c",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-mid-epicormic-shoots.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-mid-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "d4b50073513a0934b03df921d80996a4c6f06665e3bd92d1c4aad76a22777c69",
+      "post_sha256_hex": "7af3dfcc88b09d5c2a1165729835dddb71fcd89bff1f0ccd8a2877fc04441a83",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-mid-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-mid-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "d25e3dd1e59b0ce847f7a5dfc73c5e24ebb44b1a9936fbc5697d77bc03b993be",
+      "post_sha256_hex": "c20e3412e92e7995b88460ba45d7f181dbe22ff6b379cf8b9a767f9ec2d5aa87",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-mid-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-mid-lower-trunk-scorch.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "1c8c73036f23d263173347aa8f8ef42a07a7e5e004018a15edc3ec85abd25a91",
+      "post_sha256_hex": "8cc259f47cce530afbcd6b70888dee8cedb8efebc495bc257b4da9e27a6f157d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/epicormic-regrowth-tree-mid-lower-trunk-scorch.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/flower-dissection.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "223e72faa9ac419567667364ddfd0315e90e21fad5d44a6a3fabf2ddd5326801",
+      "post_sha256_hex": "e7f721ad071a0ad6c45495c51f0eaafa020b95017dc7dc6569b7a76ada50edba",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/flower-dissection.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:9"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/flower-study-pedicel.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "509ab6fc774e2365f80a3651654129c2fd2cfac9e690a4f1b5e5d8549ccb4290",
+      "post_sha256_hex": "8cdd91e3e9dcf3f36aac6343b19bb8c332d5a4ed4ce15f121dde5ed3719f7d78",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/flower-study-pedicel.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/flower-study-receptacle.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "d3a499b254865155a6a47f7c7f390212a7c8a988175d2fe65aaa4be86a90d598",
+      "post_sha256_hex": "0da17202ebf4f4b73f146264fa4c3d61513c0aa8f436c10dc9ecf44e7dedaae3",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/flower-study-receptacle.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/flower-study-stamens.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "90f5dcf7cf9c08a2fc7ebacb2e2b0920729b79d3bfdcfc662d57ecc6a141d75f",
+      "post_sha256_hex": "3855b4875b76f74ccebdf0fe0895f9e5c37c98bc2a665dc9760f596e3895c25f",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/flower-study-stamens.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/ground-scorched-tree-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "b0f27ddcb90ca8b716c8531ee4537b452e7525f38024501a1537446749bee070",
+      "post_sha256_hex": "f6dc32e2380cc41c0069c7e9f60f8ef303df227276d54e92cb3b8f550434bc35",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/ground-scorched-tree-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/ground-scorched-tree-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "696f0008c0cea6f83bf82937ed0c02fa5696a640cd3c09956f71d34a188a9c28",
+      "post_sha256_hex": "beb3251e8a25fe446fa619d752e26f71ac32e0e3390f64cc6d6fa621faf27743",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/ground-scorched-tree-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/ground-scorched-tree-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ee7fd13fdd751966c9e5b7095c1d83f54e350f17a755dd47c841e3e515f6d5d4",
+      "post_sha256_hex": "e78c6fe8a46f0eb0bf9afea4ba0d9332ef660950be0e4972a5438e0c5b3d912d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/ground-scorched-tree-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/ground-scorched-tree-far-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ef4c6a7e9fafe8b50af13ef4ed172e4d3acf8c08ee10d5d42c6db48178bdc808",
+      "post_sha256_hex": "e1d4678989b360839d5ad869ad64db20dcf163ae68a7f92a72425d6530f7979b",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/ground-scorched-tree-far-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/ground-scorched-tree-far-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "fae4d45461b11ded9aa1d850569911a4b3cd639711bd072a7978ed50eaa219d3",
+      "post_sha256_hex": "08cb59fa180c60ef903d21740d418386760f6fad5818c0485cb22ea298b0fb0a",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/ground-scorched-tree-far-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/ground-scorched-tree-far-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "397d75b32aa77e125f9ccd404a813c3282373ba7c06d766944441bc99c834b6f",
+      "post_sha256_hex": "e7b4025b2230ee33bce0c58ee0d4ac347ba025bc6063a76214147bf2d37af224",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/ground-scorched-tree-far-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/ground-scorched-tree-far-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ea34dc6304f58b2e4116396d942c0144c1bd082adfb2c3ecb5382a12fd54e4bd",
+      "post_sha256_hex": "c2b178cda3f150e2b95f223c52414f1ad938e762f1f7242695baa78d363ca6bd",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/ground-scorched-tree-far-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/ground-scorched-tree-far-lower-trunk-scorch.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "8102dc68c7a487d67f758c03609873e08f688a000e201689d4b179f1160ce58f",
+      "post_sha256_hex": "50899a94c67546aaa8784a29fd02f957a1892e4611342c793a82c36c1cf0eaee",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/ground-scorched-tree-far-lower-trunk-scorch.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/ground-scorched-tree-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "50085f83f79e8984439c413a4b82f4fe14043d0bee3ea2f2927c83c696839e51",
+      "post_sha256_hex": "857d336cba412b06c3b6a6c340173cbe58d2fc4a638c5822e78e07394c4fec99",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/ground-scorched-tree-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/ground-scorched-tree-lower-trunk-scorch.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "c4998831fb5c2e2ba467c5e7af312110cfc185dc56f4c5b5e216ef541ce69e37",
+      "post_sha256_hex": "5675a55c9b6c37e29199c7e4c5c39c77191452510508322f197518070d07be61",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/ground-scorched-tree-lower-trunk-scorch.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/ground-scorched-tree-mid-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "93712c01b498f8f35b648099e5a0d5513868230965129e56cf0e837e28af6f4b",
+      "post_sha256_hex": "f0b156961ad16552cbdf63b2a8fdd5c615efa862e1b18e67b2a265c6e66f0561",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/ground-scorched-tree-mid-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/ground-scorched-tree-mid-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "2b3b0654f40704797b6ae96a5fc43c3a6d84987d34ca1dacfad9d765496c9f2a",
+      "post_sha256_hex": "007f27fd75424474ffa65d2817eb67536173e0e64ad07d48ee3ddd0253278e73",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/ground-scorched-tree-mid-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/ground-scorched-tree-mid-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "73481fdd5c45f1a1f07edc04b00c7b109f73a308d5488ee1f9691485e0755191",
+      "post_sha256_hex": "201634652cb25689836a183acdaaa809b2d75d7595d8a9b868ca2911e5ac29bc",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/ground-scorched-tree-mid-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/ground-scorched-tree-mid-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "5305a2885eed54e85f2d91881805240bd4a5a02923b360c4cf151a97f2db84e6",
+      "post_sha256_hex": "ead481f6f38d54c3075181020efbaeec43243d5192e355a212371bf46d009942",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/ground-scorched-tree-mid-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/ground-scorched-tree-mid-lower-trunk-scorch.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "23653564590e01b367258ff09f70693c399a168dcdb3d581cd6722d07571815c",
+      "post_sha256_hex": "b0c7701739f0b171f14e4006a381ff2db1e6589a3693755b528e481e1f2e6108",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/ground-scorched-tree-mid-lower-trunk-scorch.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/gumnut-dissection.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "223e72faa9ac419567667364ddfd0315e90e21fad5d44a6a3fabf2ddd5326801",
+      "post_sha256_hex": "419ff05bca5e5a3cc020593eeabdddd1961760e59e14f797ebcef21b4eddde5b",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/gumnut-dissection.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:9"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/gumnut-study-capsule.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "18e82ba80dd7cb38dd9b5fefa768fccf87540c7e47b9ffaa582e1cb46635cd66",
+      "post_sha256_hex": "33112378c1dbda38b42d96176bd7efe3ff2cfedb4828a24da6a9069acf1a0746",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/gumnut-study-capsule.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/gumnut-study-pedicel.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "144f40bd82213865250667a0c3ae7bb2426fb820f4f5f0918dafd7abfe038ec4",
+      "post_sha256_hex": "7867d1735fa8f06d0cafea1e18cfd824c009942c727b9fc836e45eeb66c44af3",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/gumnut-study-pedicel.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/gumnut-study-rim.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "2e1fbb7964b2d7517a04510233a40318030a2b4d179429aa5be99153a4b90f6a",
+      "post_sha256_hex": "8fe98da3033d9580a4e7ccbdb0aee7f1100eb4497681c2a9ce84337c2d0294b1",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/gumnut-study-rim.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/juvenile-tree-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ce32c8876a9065205d7a8e72edb5518816fbb8d2751b9c5cbfab63ac82b467a6",
+      "post_sha256_hex": "b22cd2988410a8ecbf5b326304ec7dd6ba55a029c24610af486ab3c67eb7651d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/juvenile-tree-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/juvenile-tree-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "dd1b5876d3d327b541c36c43a1c90a4d9d05d8d5a2c6d2cf74ce1653b827b69c",
+      "post_sha256_hex": "6023270cf3a133339106fa7b9d5ca89af8ebc5e887b0743b3b230d994f4cbcb8",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/juvenile-tree-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/juvenile-tree-cream-buds.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "6716763a959a3f9deb3ec59ee2b5cb2dbd69c9c2da5b8c3855cfc70a01618068",
+      "post_sha256_hex": "28cd0bf60fa70f2ceb7d9c0317a8b602bbee559dc11c7d858460c34babe7fb5d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/juvenile-tree-cream-buds.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/juvenile-tree-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ffbf36cdc3ae3942fef9c9f365124c2d1fa5677525891b8db91e80bbdd601cba",
+      "post_sha256_hex": "edf9eb7ed0c62012406a7d93dfa68c184468319d36e54414d6e53c0812a0483a",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/juvenile-tree-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/juvenile-tree-far-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "462473596059ece640c789c5c7103e0c2a9a5175ddae67851e29c4e52d0cee48",
+      "post_sha256_hex": "acb3bb6f24a53582128ad96ef6c39cf5eea9b88c08d466e1f0ccdb201a33b60d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/juvenile-tree-far-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/juvenile-tree-far-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ec0131c5a052bac58e2a948442a804cfb7b7b223332a674d3eba2b9cd2369f44",
+      "post_sha256_hex": "0ea05b9320f90fb1d3755d864daafa3e580f6eced28150a4d37c50716add5f04",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/juvenile-tree-far-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/juvenile-tree-far-cream-buds.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ae02391feed69d634ddbe70224b3fa1d792ed3e94b3c6d211ec861973ff663b6",
+      "post_sha256_hex": "77609bcf78fc66ccb7fbb7c98da35bfb272c611a5a225156b6ac77dc4136c1cb",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/juvenile-tree-far-cream-buds.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/juvenile-tree-far-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "116bbe0f95e5d4d65f83c8d228b404b421a0ca4d05f42be7b584d58b8c1ea834",
+      "post_sha256_hex": "d0b97fc688ec2e1fd6bf8c0431a2f3abf2ea82c23846e86333419365fb515b92",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/juvenile-tree-far-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/juvenile-tree-far-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "535c8d40427479514a3855511d5ff1521dfd3dcc8537443e09e585bb5fcf4e2b",
+      "post_sha256_hex": "80fffff05f58b279268b323a51f8f9d5cb3c04cbe7865df3eb99ac690e2ab4e8",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/juvenile-tree-far-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/juvenile-tree-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "fb3f60f9026a6f1f2e54716cbe5b03d481a2bf9c4e3b0d0c436531376475c8d1",
+      "post_sha256_hex": "bd0565ad93409b89adb0d6f0990fb4f84d065bd59b505952a1c193256c90243a",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/juvenile-tree-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/juvenile-tree-mid-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "f18ff1729780b2b6b955f03092ae2d3d0abb55dcd41d59c96e06bca80057f0f5",
+      "post_sha256_hex": "fc269b5c6497be7f87eea135077dddc442be451f60350d4b1883de1f34739406",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/juvenile-tree-mid-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/juvenile-tree-mid-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "e95acb33d8a338415aea0fd4b09ff0d3257c1ba1c28d205aa15ca3f95f59520d",
+      "post_sha256_hex": "d43a1e74a00b747d27906d61e250cf8c2b3e35de8afefa64d45baca766e6b02f",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/juvenile-tree-mid-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/juvenile-tree-mid-cream-buds.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "b727ada5e7f4bacd5e542f5edb22a4871b910b6911d6b447931169fe6cac6797",
+      "post_sha256_hex": "634d4566da26efc010f78b27c6942ac1dc0e7263a917446586344232d580e247",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/juvenile-tree-mid-cream-buds.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/juvenile-tree-mid-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "3c3cff2e5168c34a72ec68f885bbdee27951514cb8c9424dca27368979da09ad",
+      "post_sha256_hex": "46e0ab39188fc9ae96275c2c594f28bf5f40de40c663cfa689c6d3a8e40a8ecc",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/juvenile-tree-mid-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/juvenile-tree-mid-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "df867894cfa258399c6177970a0984afc4ee61452c1cc3e397cb5aa65f70fcbb",
+      "post_sha256_hex": "cec5a428ad59f2e8a1c7c44963f9f6455c2f8e3c06fc25a649823f64da34762c",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/juvenile-tree-mid-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/leaf-anatomy-cutaway.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a80fc176c3a9c9c17a728beb6f645df64c0ad08b9587fd69123055f81fe5577d",
+      "post_sha256_hex": "0905ad441c014c7ccb77547974b73c0bb510fafef2937efb526ecd215c90a7ec",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/leaf-anatomy-cutaway.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:10"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/leaf-study-blade.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a80fc176c3a9c9c17a728beb6f645df64c0ad08b9587fd69123055f81fe5577d",
+      "post_sha256_hex": "06a6f5e14d07112cecad42510cc43aaf9847e813df5daf84577cfdd5b99d6fbd",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/leaf-study-blade.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:10"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/leaf-study-midrib.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a80fc176c3a9c9c17a728beb6f645df64c0ad08b9587fd69123055f81fe5577d",
+      "post_sha256_hex": "93c6fae599c2fa579874f387a2ba6470aa2493b1412d9aea52f186006ec8f49c",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/leaf-study-midrib.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:10"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/mature-tree-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "605c60527c60d09e08ccbf5b898468ee086223cb0089eb78c8a5ad91b24901e8",
+      "post_sha256_hex": "cc9830f9762da3713ec383939350e9d647aa93be9e27372240d001c77f7fe41f",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/mature-tree-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/mature-tree-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "f51ccf4c6e433b3d1e76f370771614248949b06c85fc60b3c2104993d4815347",
+      "post_sha256_hex": "ca19afc568bf01056682ccdf76d4187c6d80be24a6f48b51187d8494f22ef814",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/mature-tree-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/mature-tree-cream-buds.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "acbbf0f4a12e339563ffaaf4573833d32c3cab2a13957dc93892ed3b93a94490",
+      "post_sha256_hex": "f38db0f195b34f10bd645bbd9c9739a33e6209c211908520ee66572f19beb34f",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/mature-tree-cream-buds.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/mature-tree-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "42cf93df5330075cd4b7d8694664f849ca3a402dd7592204ced0262365a6ef1d",
+      "post_sha256_hex": "e9d4e7bd2e2556dc27eda4dbb15f998bacdd662c68de3252efee9cac40a546a6",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/mature-tree-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/mature-tree-far-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "13251b1b0f5cca29084546bbb52ded4b09094eefaaba4b99a3616edf5443a2c5",
+      "post_sha256_hex": "50160f600f22186eb441146769af3926064e8380650257e6508a6e46214a342f",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/mature-tree-far-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/mature-tree-far-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "90ffef5d68ff06ddacb926354aeb1217fe179b47fe2cfbe7c3dfae1ae573f54d",
+      "post_sha256_hex": "0c1be1e28ebb98151f3fc0364f51aeee971f7e29abe9b05864eb1444fc12588d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/mature-tree-far-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/mature-tree-far-cream-buds.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a14482ea7ded0f5c689e64a66316a92e9dbdd1c5d848d50c6859fd4c07bc9801",
+      "post_sha256_hex": "35a36bcb30e4cce8f03a6ecb66d54035ed2d7f281740061a6b0b02bd50912e90",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/mature-tree-far-cream-buds.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/mature-tree-far-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "e858e23aa59c5f7c6fdfdbe61b12bcf66cc88d8b0579388433102403dc71a675",
+      "post_sha256_hex": "270a80c5889268a02286ba6035cda41b168918314f4f77511e2b64bb02abab8b",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/mature-tree-far-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/mature-tree-far-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "313016fd0cd5802e1886669622c8604d56fba5f5f14bc2b708a88a3f09c9d7d6",
+      "post_sha256_hex": "418df2dd5eff5234e9c47e1cd3ab288b9f0e26f067f72dfeb1d85d083f4c237a",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/mature-tree-far-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/mature-tree-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "b473075552822813fead014bef8ea0db4eddee15334673a788468ae44e73a334",
+      "post_sha256_hex": "0f4c8b62382e301b5451b85d625a5cfd89b3c95d24d29c4447578a6c0d8cc465",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/mature-tree-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/mature-tree-mid-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "b7e9df0499d5e0f96cf9935edd9d7703681066edbae4fa627e8587d9c85f0c87",
+      "post_sha256_hex": "6f08c14e64e87e38b5ab12400a67815a689b82c5e883e1c3908530ca108a0459",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/mature-tree-mid-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/mature-tree-mid-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "7d0f48497af0d69eab0a4dde39ccbef1af024a472242462ddaad3ae3e6aea3f6",
+      "post_sha256_hex": "ce13713fa4a5659c6e10900333ea8a4cecd87c648ce54e6f341821b8f26028d0",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/mature-tree-mid-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/mature-tree-mid-cream-buds.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ae1f3041c781c9cd5349cc19656fa53d6472746b7e963dd45f736e3c171632b7",
+      "post_sha256_hex": "97bad75fcd348014c39b1c44cd3aefed1461f0752a1afd645b9e23dbc34bc17a",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/mature-tree-mid-cream-buds.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/mature-tree-mid-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "b52dc3a7636285242ebef505b201653da3b7386305dbd5c4dabdd8f94fd54505",
+      "post_sha256_hex": "f1b055be927862d3337f66ef388da44bfe65a8c78ad8317db87c07a8f405d303",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/mature-tree-mid-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/mature-tree-mid-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "8d4f1ddf903ad7df685fd0721b6e25eda87ddad0fb094c0095d5478110c0c612",
+      "post_sha256_hex": "f4361c54b7e2ddbe01f09cea4399e822f653567e036023bb7a47a7a7d7df215d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/mature-tree-mid-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/multi-stem-tree-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "0bf6c55ca80538689de362bd7bdeb3e989bcae80ef8eb064d0d3351863616c94",
+      "post_sha256_hex": "de782b80a483262b052f8cfbd2a8a8de886f14afbbc9a8f90a734b235aa4636e",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/multi-stem-tree-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/multi-stem-tree-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "d7acfa0a3e59a86a9aa6fe9e7ecccc0ae01dbe0b95d889f9dda0d54c62f2b142",
+      "post_sha256_hex": "9055e8fb6f8ac0be6aafccf760637e56a91e56646d2ae9e317072a1a594f03cd",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/multi-stem-tree-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/multi-stem-tree-cream-buds.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "f50e4f5c2da4afb93ff619d95e701d477662caa39d5036ceb20d344af66dca5c",
+      "post_sha256_hex": "0bc009e70c97f81a2c601d3f2c2775defe76675317bc089f7a56e545a72a9ec1",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/multi-stem-tree-cream-buds.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/multi-stem-tree-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "504e8f0fe54a736ca64c87fb7f4d4eff259b46e6f28b88db384d7c470d354970",
+      "post_sha256_hex": "aa5445c33291caebadd13009e058e7821be2b896f7009b30ab1de36181e1bcf2",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/multi-stem-tree-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/multi-stem-tree-far-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "b8da3974c60f4e3ee1d16dcc4581d879e09b08734e994ec17cd2235304682359",
+      "post_sha256_hex": "da75413b8dcd59d988dfb7f0feb1bfca0e7a657965972695dece3bf5a5170951",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/multi-stem-tree-far-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/multi-stem-tree-far-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "f3abf2cff95454393af831a69a13abd91e3f1f12f950e78f1211dfd60c0c4a39",
+      "post_sha256_hex": "5201e9e59bab48f7bd6f5c19c72bfa7659f967cdca878bef7ee1e49d9827ac66",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/multi-stem-tree-far-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/multi-stem-tree-far-cream-buds.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "b916eacf18c3c0acaf501c138979a1466721dbd8b22f7e6bd9de711c789a7ea8",
+      "post_sha256_hex": "6353e261073a4cc724d7aa2e3f2668eb06ba044686880827c321f59bcf59bc6d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/multi-stem-tree-far-cream-buds.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/multi-stem-tree-far-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "4c43041c994cc8cbb52631a68ecdb31b90da2880fca9e629523ca0210aaebc0c",
+      "post_sha256_hex": "1202f8a6eb1474cab8f20c03e7e35e32e5b7550789b0a2bbf89bce849b06cec9",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/multi-stem-tree-far-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/multi-stem-tree-far-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "0483f6f958afde1c103478bb0df6de5617171987b337fd1c29f3d07dce3fdc87",
+      "post_sha256_hex": "eac14ca0079e614861995261d2b3dd3f997b66922c52c06d4b8d6f2ea1e75c0d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/multi-stem-tree-far-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/multi-stem-tree-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "4aab55b5c32812b63bbc62d34fb8fbc45415e841e25ea1964fd7a9fef1b6c66c",
+      "post_sha256_hex": "41626717043ffb9ae30562de50a6e41fb31a8b45c5dee4d8bdaa1b1ea5d50e55",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/multi-stem-tree-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/multi-stem-tree-mid-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "6be513edb5d80f99457da688a48330e426b70cc1a6f6d7a2e61332eff710c6cd",
+      "post_sha256_hex": "621160cb7185a44c8b71338400e19d5f69f2dee4e031ea4ca373d36f6996fbc3",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/multi-stem-tree-mid-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/multi-stem-tree-mid-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "5342e4947dda2d1a1efd1ce88e61d5757172591d89f5c5a20a3bcb8019918f55",
+      "post_sha256_hex": "219cc53112bd509dce692fbe439c91d5f34b4bb9cef2c5c883cd2f42c6b77ec7",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/multi-stem-tree-mid-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/multi-stem-tree-mid-cream-buds.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "af2b31dab6684359fcfaebb1ddcb9e0101481ca0a440f2d6291b332fe7ea5597",
+      "post_sha256_hex": "867a57707f19ff826d8245e4f8ccb1f0002a33a9e173c6c54715033713c6df84",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/multi-stem-tree-mid-cream-buds.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/multi-stem-tree-mid-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "347adf7381e4d1abe44869bcf34e59ad20dc1626cd78e15d19db65970dcf75bc",
+      "post_sha256_hex": "f1bb362c4aa5ada65deb2857130a00087b642f8da34c4568e5bde7fb496283dd",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/multi-stem-tree-mid-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/multi-stem-tree-mid-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "c5df2e42623d90020aaa9b957dc44ed5b6f77d4708d219a4fece076ae7998681",
+      "post_sha256_hex": "0b8dafde06922b046d40a9de8d80eaf81a79faf4a59d751d8b7cb23bd5a451cb",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/multi-stem-tree-mid-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/rocky-open-tree-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "bc12d79027c82ebbf0834f2d111ae011d811b3edf2577ffcb95cc03af6192210",
+      "post_sha256_hex": "e301b3ec4f9c13bbb211ee166663887e599eba00b42d82ae26a146035c8daeda",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/rocky-open-tree-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/rocky-open-tree-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "3140efeb4bfc9286c55f71ea87a001f87c1e350b58c2605c32af1fb32c90f140",
+      "post_sha256_hex": "3273ff500384df1121e887ab9f1231c25db7d54c07260fe53016d95c600c7fb0",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/rocky-open-tree-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/rocky-open-tree-cream-buds.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "25227162a732abf8683bdcf07da45783cee7367c165b1cb9d3c9b92e738e2c33",
+      "post_sha256_hex": "177bed5537fa803353849449e80f00e4f283786c2ee779ddeb752bf2dc338158",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/rocky-open-tree-cream-buds.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/rocky-open-tree-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "20027fc7a815bd58823a96a88f8d0dc178f484ce5fb53a202b4a17c58e048c20",
+      "post_sha256_hex": "19b9e4b55d1fe1ae0705bd86b26c8b0a9ad84f60c43a34a58c3bf0bc18a3c1b3",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/rocky-open-tree-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/rocky-open-tree-far-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "20254d48e0508ee8958813d8ff7a9b3e8df35e9b87d1dc9de29a9deda8cdaa4f",
+      "post_sha256_hex": "af8f1c55116708238d26aa243552c8c2933c4f722d4683836c547cf71daac706",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/rocky-open-tree-far-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/rocky-open-tree-far-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "bb3dcd45a95d777adf1d109a0969bd1a4d473739a29f84cbc4cb45bc6b9d4287",
+      "post_sha256_hex": "082202386cb0905f7a4ff8d9e3dfb21eaab90da992134175a83c41c76bba094e",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/rocky-open-tree-far-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/rocky-open-tree-far-cream-buds.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "39d23cb4b66901b6c9151583fd79dc82c4f7da419201ccf1aa526742685973e8",
+      "post_sha256_hex": "15e74702fd92dc82bb279f02b2007ea800a49fb0276d5eee3f03d758197d82af",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/rocky-open-tree-far-cream-buds.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/rocky-open-tree-far-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "7d7143f9147f769e3a8d105848f469485a1bfeb2322040e23b7528b43e68cc93",
+      "post_sha256_hex": "0588d0bfdd9078d06697bc8bae2b1fd4df8004bfdcdea4b4c051e30971adcaf4",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/rocky-open-tree-far-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/rocky-open-tree-far-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "3f663c01248878fec1a4835cbac2d14c2d0d0f77e1a312853552c5000f4ddda9",
+      "post_sha256_hex": "b8660f6e91f050a848de24c2dce0c72d7b6def2c76a567c74f041b8d2f3a7da9",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/rocky-open-tree-far-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/rocky-open-tree-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "76f37818cc5f874dddc59b13cf6b3b7f18e7ba31586cf2e13a7815efdf35af56",
+      "post_sha256_hex": "ac0e35d9bf565dba513c095b2c288f5986f2ee09d67e9072b8d22b4449ddd211",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/rocky-open-tree-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/rocky-open-tree-mid-branchwork.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "7c4162433c37bb994713c5af7a3c1bbed3b1ccd775892873e52ff726d68567e7",
+      "post_sha256_hex": "dd88cf231c9ab09458b965890188ac9f173b93b7fe19c3c723243e73383a09b4",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/rocky-open-tree-mid-branchwork.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/rocky-open-tree-mid-chalk-bark.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "48dd5446d317f4895c46a78553a975169d70bd6490a3eaf50235c1a72387c2df",
+      "post_sha256_hex": "2c2f576b6df078cec898e982aed3ddb98a4f7c690fd49ca0d9563a32b022c183",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/rocky-open-tree-mid-chalk-bark.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/rocky-open-tree-mid-cream-buds.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "24316f0796ac1b5ce315a6ef6b10af8e3138405c4f9d7cf6eb56aaebc56b5302",
+      "post_sha256_hex": "30812169107409980d56b97fc034bc8dcdf8a5164356ee7b2fbfef9569fb1727",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/rocky-open-tree-mid-cream-buds.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/rocky-open-tree-mid-falcate-foliage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "efd896d2d1e109aa1abb0a56084bd818891892600a7f83310a61753fcbc45b65",
+      "post_sha256_hex": "6ad8ab74173db8d626be489632d637138a11e3018aa17aabed4d99245487c76f",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/rocky-open-tree-mid-falcate-foliage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/rocky-open-tree-mid-irregular-canopy.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "f4211275e769bb12ada92189f39c5e2825233b221db0b11816b6322d3155009d",
+      "post_sha256_hex": "d5225c43dbc5867971a0479538185923cd8d89fd3106785c7eeaab018afa91e7",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/rocky-open-tree-mid-irregular-canopy.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/stem-anatomy-wedge.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "e47607da7b6e62153d2b64f8230b8429829c305990255a6561b9b818e4ca8689",
+      "post_sha256_hex": "cec4ee9e550727ae1e0ba8b76af5425a57728a2dc495105b69d782aa31f9aea9",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/stem-anatomy-wedge.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:7"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/10d/whole-organism-roots.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "61ad1b9e57e7397d8dd283972701bb731cc32193a8ba553726305b723aec6435",
+      "post_sha256_hex": "72f706181993a40e42849d1b2d3b3afefe47ac8801bf406c33f8d24c433f90c8",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/10d/whole-organism-roots.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:5"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/bark-study-surface.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "e47607da7b6e62153d2b64f8230b8429829c305990255a6561b9b818e4ca8689",
+      "post_sha256_hex": "ddce8155242f973441db000d44288564bb4a7a147ab60411e46d3dce41a5839d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/bark-study-surface.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:7"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/corymbia-aparrerinja.hmc",
+      "kind": "bundle_hmc",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "0ddab58c9799214f051306fe6fb3b4ccdb2cc7cfec00c767c784619cdf7b6f0c",
+      "post_sha256_hex": "2ae6c6c59ea5a5d1fc71059a7a4d79a57ce26fa05090bf18ff4b97b4de7775dc",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/corymbia-aparrerinja.hmc.qar",
+      "post_hmc_verified": true,
+      "transformations": [
+        "HMC-QBDL-PAGE-ALIGN-4096:1",
+        "HMC-EMBEDDED-10D-UPGRADE:38"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/flower-dissection.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "223e72faa9ac419567667364ddfd0315e90e21fad5d44a6a3fabf2ddd5326801",
+      "post_sha256_hex": "5543a0350f23c906633a5973e80e8dde33cddfe968e876dda383143b25b52fee",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/flower-dissection.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:9"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/gumnut-dissection.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "223e72faa9ac419567667364ddfd0315e90e21fad5d44a6a3fabf2ddd5326801",
+      "post_sha256_hex": "7abd954902dcadc5c16f8cd65a1c2d1af1cf138f9acadb576eea61b9b0c21bda",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/gumnut-dissection.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:9"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/leaf-anatomy-cutaway.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a80fc176c3a9c9c17a728beb6f645df64c0ad08b9587fd69123055f81fe5577d",
+      "post_sha256_hex": "60883582d4ae023f52b0bc30011f389e105409116371c474a6f5fff12e4a1d98",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/leaf-anatomy-cutaway.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:10"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/leaf-study-blade.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a80fc176c3a9c9c17a728beb6f645df64c0ad08b9587fd69123055f81fe5577d",
+      "post_sha256_hex": "fd6b298127b08cbf0fbcb4391c324128c1c783aad57244b2b9cb9c716fa9bc76",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/leaf-study-blade.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:10"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/leaf-study-midrib.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a80fc176c3a9c9c17a728beb6f645df64c0ad08b9587fd69123055f81fe5577d",
+      "post_sha256_hex": "ea8b69362d12d3ad6ec1b3e0a91c6e3e5430e2e9ab6803228066099bb9569fe7",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/leaf-study-midrib.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:10"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/stem-anatomy-wedge.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "e47607da7b6e62153d2b64f8230b8429829c305990255a6561b9b818e4ca8689",
+      "post_sha256_hex": "667bbb52bf3e3eb9b2e7d8355e68362f2c5924bcb81cd9a84df6bd9e1d6001c0",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/stem-anatomy-wedge.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:7"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "models/corymbia-aparrerinja/whole-organism-roots.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "61ad1b9e57e7397d8dd283972701bb731cc32193a8ba553726305b723aec6435",
+      "post_sha256_hex": "3a52f2dedc98402087829a3a806d6e0b78846d4b4d821ab085e638e914d47a5e",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/models/corymbia-aparrerinja/whole-organism-roots.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:5"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "packs/ecopunk-east-coast.hmc",
+      "kind": "bundle_hmc",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "3abe1c0722def2026980832c1cd47f53e47b042afcf24e7b92aba88eafcf7de3",
+      "post_sha256_hex": "edfd98ab1a6ac4d7fb2d1d34cea45fc8c6baf5b44c91cc245109603386b3a3b0",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/packs/ecopunk-east-coast.hmc.qar",
+      "post_hmc_verified": true,
+      "transformations": [
+        "HMC-QBDL-PAGE-ALIGN-4096:1",
+        "HMC-EMBEDDED-10D-UPGRADE:14"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "production-studies/eucalypt-spray-r1/authoring/spray.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "efb800ed44ef8dfd8d4333d62a3eb9656934ec41ef9b373f28c84ddcf7351299",
+      "post_sha256_hex": "efb800ed44ef8dfd8d4333d62a3eb9656934ec41ef9b373f28c84ddcf7351299",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "production-studies/eucalypt-spray-r1/eucalypt-spray.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "e5af9e12b7ac3e8ab6cbc40f5bc234793ae6a0424090040eb8501e951ef5fa62",
+      "post_sha256_hex": "b4b3f85c78936fa60e5bd8638cbd6ac9ab015a57b303d26efdcc0abfb9e9a90e",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/production-studies/eucalypt-spray-r1/eucalypt-spray.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:5"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "production-studies/eucalypt-spray-r1/revisions/2026-10-29/authoring/spray.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "efb800ed44ef8dfd8d4333d62a3eb9656934ec41ef9b373f28c84ddcf7351299",
+      "post_sha256_hex": "efb800ed44ef8dfd8d4333d62a3eb9656934ec41ef9b373f28c84ddcf7351299",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "production-studies/eucalypt-spray-r1/revisions/2026-10-29/eucalypt-spray.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "e5af9e12b7ac3e8ab6cbc40f5bc234793ae6a0424090040eb8501e951ef5fa62",
+      "post_sha256_hex": "e45601e14558c30a3d0829b6bc84e0a74afb3cdce6d70d3381420d0b14f8f80d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/production-studies/eucalypt-spray-r1/revisions/2026-10-29/eucalypt-spray.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:5"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "production-studies/eucalypt-spray-r1/revisions/2026-10-29/eucalypt-spray.hmc",
+      "kind": "bundle_hmc",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "270458f0145e40f654a179fbdd2292d620f0f7100a2187c2040dc8ecf21f9eb9",
+      "post_sha256_hex": "434733e1c697d91ff945825245583da323976fc936909b34f6a12fb9326ca7e7",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/production-studies/eucalypt-spray-r1/revisions/2026-10-29/eucalypt-spray.hmc.qar",
+      "post_hmc_verified": true,
+      "transformations": [
+        "HMC-QBDL-PAGE-ALIGN-4096:1",
+        "HMC-EMBEDDED-10D-UPGRADE:1",
+        "HMC-EMBEDDED-MANIFEST-UPGRADE:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "production-studies/swamp-wallaby-review-r1/authoring/swamp-wallaby-r3.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "ed5bda25aea131963211305bd009dfbb724e549128ba17a409db72798e9211bf",
+      "post_sha256_hex": "ed5bda25aea131963211305bd009dfbb724e549128ba17a409db72798e9211bf",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "production-studies/swamp-wallaby-review-r1/authoring/wallaby.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "c06f10bba5977b7bc8fd2ca5fd8932b95397f76127961dc11f390692d419d7c9",
+      "post_sha256_hex": "c06f10bba5977b7bc8fd2ca5fd8932b95397f76127961dc11f390692d419d7c9",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "production-studies/swamp-wallaby-review-r1/exports/swamp-wallaby-r1.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "8cba26da9ad9f078ba3ddfbc04d7bdc23dd01d6c4cb988b1d9839463483cf22d",
+      "post_sha256_hex": "656d07f13385461c123273d8094398341f99dca331613c77f502bd3ca2e9be85",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/production-studies/swamp-wallaby-review-r1/exports/swamp-wallaby-r1.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "production-studies/white-gum-review-r1/authoring/adult-detail.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "b89f4a6160c89c3148bc9d1f178f8011ae08d7c6b4149f5d3617464da964b3b8",
+      "post_sha256_hex": "b89f4a6160c89c3148bc9d1f178f8011ae08d7c6b4149f5d3617464da964b3b8",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "production-studies/white-gum-review-r1/authoring/model.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "475f54901638873aefad732c5f53bd03ec6993f8b514dab4e6b9b509d9d277c3",
+      "post_sha256_hex": "475f54901638873aefad732c5f53bd03ec6993f8b514dab4e6b9b509d9d277c3",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "production-studies/white-gum-review-r1/authoring/white-gum-r2.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "b3fbb953718829e4c0a385f0d1cdc769aa162876cf7c3e34d3bfc3fa739461da",
+      "post_sha256_hex": "b3fbb953718829e4c0a385f0d1cdc769aa162876cf7c3e34d3bfc3fa739461da",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/master.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "b7b9730250a8d707b0035090021719029737e79139be00842545b8c0348b4a81",
+      "post_sha256_hex": "b7b9730250a8d707b0035090021719029737e79139be00842545b8c0348b4a81",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/outputs/round1-film-001/master.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "0f63cbe24f604afe9357d9b9d098de78480a6cf6e895d4c298da54b076d4172c",
+      "post_sha256_hex": "0f63cbe24f604afe9357d9b9d098de78480a6cf6e895d4c298da54b076d4172c",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/outputs/round1-film-001/selected-preset.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "5317fb49df09ea71e477c8e3bb27bf30221f9e042d79167420c2ebed86ad0037",
+      "post_sha256_hex": "5317fb49df09ea71e477c8e3bb27bf30221f9e042d79167420c2ebed86ad0037",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/outputs/round1-film-002/master.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "bec8dab6f3ad34be86228a346080ab60afd16eb709979255a43247f05e58d05e",
+      "post_sha256_hex": "bec8dab6f3ad34be86228a346080ab60afd16eb709979255a43247f05e58d05e",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/outputs/round1-film-002/selected-preset.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "5317fb49df09ea71e477c8e3bb27bf30221f9e042d79167420c2ebed86ad0037",
+      "post_sha256_hex": "5317fb49df09ea71e477c8e3bb27bf30221f9e042d79167420c2ebed86ad0037",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/outputs/round1-film-003/master.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "f60e7cf53f92f222685be63f338a0ccb52d10e1f791133d42c2672b5b15f91d6",
+      "post_sha256_hex": "f60e7cf53f92f222685be63f338a0ccb52d10e1f791133d42c2672b5b15f91d6",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/outputs/round1-film-003/selected-preset.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "5317fb49df09ea71e477c8e3bb27bf30221f9e042d79167420c2ebed86ad0037",
+      "post_sha256_hex": "5317fb49df09ea71e477c8e3bb27bf30221f9e042d79167420c2ebed86ad0037",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/outputs/round1-film-004/master.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "f60e7cf53f92f222685be63f338a0ccb52d10e1f791133d42c2672b5b15f91d6",
+      "post_sha256_hex": "f60e7cf53f92f222685be63f338a0ccb52d10e1f791133d42c2672b5b15f91d6",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/outputs/round1-film-004/selected-preset.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "5317fb49df09ea71e477c8e3bb27bf30221f9e042d79167420c2ebed86ad0037",
+      "post_sha256_hex": "5317fb49df09ea71e477c8e3bb27bf30221f9e042d79167420c2ebed86ad0037",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/outputs/round1-film-005/master.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "b7b9730250a8d707b0035090021719029737e79139be00842545b8c0348b4a81",
+      "post_sha256_hex": "b7b9730250a8d707b0035090021719029737e79139be00842545b8c0348b4a81",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/outputs/round1-film-005/selected-preset.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "5317fb49df09ea71e477c8e3bb27bf30221f9e042d79167420c2ebed86ad0037",
+      "post_sha256_hex": "5317fb49df09ea71e477c8e3bb27bf30221f9e042d79167420c2ebed86ad0037",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/outputs/round1-film-006/accepted-source.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "ad1ac51e9c9c9e7aab805b9e4b113b9e5da729cab58212b90abd952d4f3185b5",
+      "post_sha256_hex": "ad1ac51e9c9c9e7aab805b9e4b113b9e5da729cab58212b90abd952d4f3185b5",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/outputs/round1-film-006/growing-station.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "efe475f331decf3c68176432b76a56e28bf418ebd82d0af55682c8d816ef8bee",
+      "post_sha256_hex": "511884e3c9eb2fa26bcafb55c5055df3217d313c6b54f938148cb0fedd99f114",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/reference/community-grounds-growing-station/outputs/round1-film-006/growing-station.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:9"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/outputs/round1-film-006/hmc/growing-station.hmc",
+      "kind": "bundle_hmc",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "affe3988f75b7f05b2ab194a827d474776dbb665932ef6f33698e48c15303040",
+      "post_sha256_hex": "37028d363af3c7d4f94c2d2a7b50f841e8225ec8e04ebda7f80d26e31054f270",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/reference/community-grounds-growing-station/outputs/round1-film-006/hmc/growing-station.hmc.qar",
+      "post_hmc_verified": true,
+      "transformations": [
+        "HMC-QBDL-PAGE-ALIGN-4096:1",
+        "HMC-EMBEDDED-10D-UPGRADE:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/outputs/round1-film-006/master.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "b7b9730250a8d707b0035090021719029737e79139be00842545b8c0348b4a81",
+      "post_sha256_hex": "b7b9730250a8d707b0035090021719029737e79139be00842545b8c0348b4a81",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/outputs/round1-film-006/selected-preset.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "5317fb49df09ea71e477c8e3bb27bf30221f9e042d79167420c2ebed86ad0037",
+      "post_sha256_hex": "5317fb49df09ea71e477c8e3bb27bf30221f9e042d79167420c2ebed86ad0037",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/presets/cartoon.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "f8b786e7212c109f07f7da802ba11e64bdd091e52655bcd2748cb89a33d70af5",
+      "post_sha256_hex": "f8b786e7212c109f07f7da802ba11e64bdd091e52655bcd2748cb89a33d70af5",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/presets/film.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "5317fb49df09ea71e477c8e3bb27bf30221f9e042d79167420c2ebed86ad0037",
+      "post_sha256_hex": "5317fb49df09ea71e477c8e3bb27bf30221f9e042d79167420c2ebed86ad0037",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "reference/community-grounds-growing-station/presets/open_world_game.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "c227ff809824d13d86ebbe09fad02799390e6ae8783ff1137d69b69eb9fc919f",
+      "post_sha256_hex": "c227ff809824d13d86ebbe09fad02799390e6ae8783ff1137d69b69eb9fc919f",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "terrain/sector_jounama_karst.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "341103f3806234956132022b9db46878221f1a5755ed36629497a657fc73fc24",
+      "post_sha256_hex": "7a9cfbaac4298f8f00ee1c596780e1b58af1853ae52187ac3f77b0f43b57fbfe",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/terrain/sector_jounama_karst.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "terrain/sector_noosa_headland.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "652eb2b8f7cfc63c993f1c476bcd60bae5925007bb653ac863210c5964b996f7",
+      "post_sha256_hex": "7cc67d22a3b2efc676c0eb56b8468550a8f4d84419e6b9eb584bc11bd5b4408a",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/terrain/sector_noosa_headland.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "terrain/sector_sydney_sandstone.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "05e11d6eb383e8870ff807ea55334adfab98770190de657aae0d70ed61f51273",
+      "post_sha256_hex": "c968a71f8a730d09a27788ce2df76c77b842b3ef64b97e6cbc333ac42bcb7488",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/terrain/sector_sydney_sandstone.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "terrain/sector_talbingo.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "3013309de43197407126aabb862a8fdca0e8ca4466c5de87ab97391806ee5414",
+      "post_sha256_hex": "74585816acc48eb18181848e77089079124cb2559286c5c8a2d25108b9bd3456",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/terrain/sector_talbingo.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "terrain/sector_three_mile_dam.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "b1299fefce3e0a5cd5d729df70f0a47361b7d48a589c29b8ada15a1d6293b2f8",
+      "post_sha256_hex": "23a5698ffffa292c1f38181471aff558847e6092d0eecc3d425ea99f27bae2f0",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/terrain/sector_three_mile_dam.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "terrain/sector_yarrangobilly.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "1f73fc8979b8a139d6535f35a4df49e40e190740caf31b470c1b3851b1cf31ce",
+      "post_sha256_hex": "ff991799002c395fa2f5a1d66e94b1c270134b10dc0cb2cc8e8b065506e3b4e5",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/terrain/sector_yarrangobilly.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "terrain/talbingo_heightfield.10d",
+      "kind": "container10d",
+      "initial_state": "parse_error",
+      "outcome": "parse_error",
+      "pre_sha256_hex": "81a56ef1a358c84db3a34e66743b19fda5238d80e1d6520cb7bcc17e847320d6",
+      "post_sha256_hex": "81a56ef1a358c84db3a34e66743b19fda5238d80e1d6520cb7bcc17e847320d6",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": "invalid_10d_header: 10d undefined axis role at index 0: raw 251"
+    },
+    {
+      "rel_path": "terrain/vertebrate_anatomy_macropod.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "c11acd4af56d54aacbbf1bd5bea85d6ec1aa85516dc197e624cceb90cd64f9ce",
+      "post_sha256_hex": "f16ea3ab752c1a457dc4ae4b43b993c5bd90e1538cea0773e01aa9889f655281",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/terrain/vertebrate_anatomy_macropod.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "terrain/water_jounama_karst.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a3ea9c67ade1635c62fb62eb1fb30453d85950956310d54aa2fabb9cdcee247d",
+      "post_sha256_hex": "3ea42e9c741839b739d80e502506a8941fbab8b2fded61c8451740934048a9f6",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/terrain/water_jounama_karst.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "terrain/water_noosa_headland.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "1582c8ff69aea6d4592ae3e0bfbec7efd7e87c636eb0a746acc4272f9d474435",
+      "post_sha256_hex": "7ab5b30857b518efc527944f5ce67830269b3450c4b80d78a6c32cffed4c760f",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/terrain/water_noosa_headland.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "terrain/water_sydney_sandstone.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "aefc43aede3e514155c9c4f1de12bb23df45ebb2be6ae8972c7ab380b9531276",
+      "post_sha256_hex": "8f29f99803bf9606343086e52656335a8d73eaa1ca7878622076d3f4afab6f09",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/terrain/water_sydney_sandstone.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "terrain/water_talbingo.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "49ac388c5962347321778b117527dc8b0e6e0fe802412c16fc00b66f5d24ac9f",
+      "post_sha256_hex": "7671b8e65a1f254e26fbd941b603d7485fe9d6b73903a2e95938e4b63e4ae620",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/terrain/water_talbingo.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "terrain/water_three_mile_dam.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "8eb886dd1f5fae6c8ce10ec14527166b9846793f065c26cd879bfaff05d9e6f0",
+      "post_sha256_hex": "58ffcb794eeffd3b4a612af0cdc63916b2a3ae066ef10ecb8331633e7a582a07",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/terrain/water_three_mile_dam.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "terrain/water_yarrangobilly.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "27a12a9d5f31eaa907995fbbc2655e2a8631676c774b3fec9674b0ba063c1646",
+      "post_sha256_hex": "e2e6ca40ac5d2914e125010c14c1acc20fbfd7a75dd4c0ce8d4ddfdc206329f2",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/ecopunk-assets/terrain/water_yarrangobilly.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    }
+  ]
+}

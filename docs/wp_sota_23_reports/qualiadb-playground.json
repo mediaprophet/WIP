@@ -1,0 +1,1012 @@
+{
+  "schema": "qualia.synth.upgrade-assets.summary/v1",
+  "root": "/home/antigravity/mediaprophet/qualiaDB/docs/playground",
+  "dry_run": false,
+  "total_discovered": 67,
+  "up_to_date_count": 4,
+  "needs_upgrade_count": 63,
+  "upgraded_count": 63,
+  "excluded_count": 0,
+  "failed_count": 0,
+  "entries": [
+    {
+      "rel_path": "anatomy-female.hmc",
+      "kind": "bundle_hmc",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "f1ad04699740aa7829e299876eeac5377a7ead735cbbded4dc598470615b64fe",
+      "post_sha256_hex": "fafecade3cf73f5be21ab5e6ed2f99e9e1bd1f4aea9dc5a1429cfccec4867795",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-female.hmc.qar",
+      "post_hmc_verified": true,
+      "transformations": [
+        "HMC-QBDL-PAGE-ALIGN-4096:1",
+        "HMC-EMBEDDED-10D-UPGRADE:21"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-male.hmc",
+      "kind": "bundle_hmc",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "0f316d228e908c2ff6f728ef882c5beecf1d4beedc8308b1fa382a50cdf7b1ef",
+      "post_sha256_hex": "60e0b95ae1a28365e528ffe7b13e26334c6538809fa7416107850ac0e5948fd7",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-male.hmc.qar",
+      "post_hmc_verified": true,
+      "transformations": [
+        "HMC-QBDL-PAGE-ALIGN-4096:1",
+        "HMC-EMBEDDED-10D-UPGRADE:17"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/46xx-human-anatomy-spec.n3",
+      "kind": "ontology_n3",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "6f93d1a7ce87ced5cdb8d5b560c0ad83796ecf88882cb862cf0a7b5f523a157b",
+      "post_sha256_hex": "6f93d1a7ce87ced5cdb8d5b560c0ad83796ecf88882cb862cf0a7b5f523a157b",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/humancentrichealth-catalog.n3",
+      "kind": "ontology_n3",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "a8f5330df47b9d00791bbb9018288bb8b9bba0f6457a2138ba1e1b6ebc23c414",
+      "post_sha256_hex": "a8f5330df47b9d00791bbb9018288bb8b9bba0f6457a2138ba1e1b6ebc23c414",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/wellbeing-dyad-rules.n3",
+      "kind": "ontology_n3",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "8df21a13f509f338ab0363e1b6ea4a2957b3963f6409f6d669458dc065c4cf9c",
+      "post_sha256_hex": "8df21a13f509f338ab0363e1b6ea4a2957b3963f6409f6d669458dc065c4cf9c",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/wellbeing-dyad.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "fc1b5d8132e35ef6ff6c7c7b06c7827f6b2cabcfbec2024d89b6ee7f59d0d3ad",
+      "post_sha256_hex": "fc1b5d8132e35ef6ff6c7c7b06c7827f6b2cabcfbec2024d89b6ee7f59d0d3ad",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/aorta/aorta.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "8651c4935b23bee3f6898051ed7377742c7bb24fde189c53d389bd916aff6226",
+      "post_sha256_hex": "b4ed0fd5f7d0c7771be229ba7c643c14ed6bb1ad8ff937dacef11f95c837b764",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/aorta/aorta.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/bladder/bladder.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "41aef1cd277e3cb4dd65d6fca0fdb0a2afc9a5062e3fb06140cf55ac4b398d36",
+      "post_sha256_hex": "0036ada09ab2482dcebabebb486dc6aa0d1e44e063f6929a547aac3e5be3138e",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/bladder/bladder.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:2"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/brain/brain.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "07eb4c504db31c55f51087a564d3e2fc469030cb99df004086b34bbfcf5cc59f",
+      "post_sha256_hex": "42f37434c1b3f5a8634d9311062bb2f4d07b168dadeaad4af4dbb88047c38dbf",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/brain/brain.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:8"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/clavicle_left/clavicle_left.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "6d41dabc1ca46267c4f6d9cb1c35cb35c3b22e738800055d0a6a045f1a1e0aa3",
+      "post_sha256_hex": "1fa63c0800732f5560eb9fa3208902c05de24818a71cd8456bfa2084e6245680",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/clavicle_left/clavicle_left.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:3"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/clavicle_right/clavicle_right.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "2f35965d98494a5d838869287f7d7ca0757e4c9e352383551750bae56cf1d063",
+      "post_sha256_hex": "3eb407d1cded2b062e493c63deaa169e0c2e1271c23719796ce43b481a57fca5",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/clavicle_right/clavicle_right.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:3"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/cranium/cranium.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "81ac509fbc696316880a6228d0a4e6b04ababd40b7cca250e7309e296e66d938",
+      "post_sha256_hex": "c89860d1a8d47dcc99fa157adc684b7a57210515f3e9b07a4a38cc09df8764be",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/cranium/cranium.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:9"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/deltoid_left/deltoid_left.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "e55a3c279272fac40c7a559a158691c855b96b684645b4b2167ed37631227d2d",
+      "post_sha256_hex": "8b664b004d88cc3615674e44ec131f7d4c6d0cba7dee09582b5527b47afe819f",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/deltoid_left/deltoid_left.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:3"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/deltoid_right/deltoid_right.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a5fc887e2970cd729277c3bf36b2e74ac091a7931b9a1450edc6c8338a6dc896",
+      "post_sha256_hex": "f20da82ec57621999b4d69787b12b3ab6a21e1ec698cf8d2abf768aa37a2be6d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/deltoid_right/deltoid_right.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:3"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/diaphragm/diaphragm.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "22e1984f78978b085380bfc304618e67e53014a85abe2f9e20fdf57c385a0335",
+      "post_sha256_hex": "5d5adde84f691ebbb9c2640a0d333ce4e97b622aacafee229081d8871679b490",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/diaphragm/diaphragm.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:5"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/ear_left/ear_left.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "7f414445ad76ef41690aa8b9090e3a23601f26dd3f8526b2250aa9ee1c2c18e6",
+      "post_sha256_hex": "bd4ea528476e12541168eb346f26783867153ae6043b6eb19e4c88b376c24441",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/ear_left/ear_left.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:8"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/ear_right/ear_right.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "da1f0f565e7398fc18abd0a1549c50f8b89a3356a41564b625a1ad0a3263492c",
+      "post_sha256_hex": "d1853c85bee2123de00e7617411e82d115c0f0d0855af74755cf8f68d2fe0e2d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/ear_right/ear_right.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:8"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/esophagus/esophagus.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "4e6e1771e0d8c7a8c15f1300f2f449a9ab30a626441cccf81448fae9f9c9296e",
+      "post_sha256_hex": "4750b5ee6e3336b65de90a355e075b120106b8b253bcd3a81f9eb9329f390197",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/esophagus/esophagus.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:3"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/eye_left/eye_left.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "fb78b401d8acc7ff27612a7006efd0a1c0fbb325e5d603fa686ab0d2eb81fd54",
+      "post_sha256_hex": "6f3a87f7200fcde46a88728c4c9307885ec83ed2ce0a8679a967357763eed8a3",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/eye_left/eye_left.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:8"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/eye_right/eye_right.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "e677e4a3eec34600c6008e4bb69888c03a1023d89dbc0ffd687a9574f3f353ca",
+      "post_sha256_hex": "789f0ebd464764b0c368f2f46c6ffae97397afdd6746d72563c5f26d3b71849a",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/eye_right/eye_right.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:8"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/femur_left/femur_left.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "81c19d87eea0af4f876245a81ac0c57111d38b753ae740475f24a250980f623c",
+      "post_sha256_hex": "3d0439e1e597a6e16eb40be388545b99faa097434abf65bed1135df59eb55b35",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/femur_left/femur_left.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:7"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/femur_right/femur_right.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a9f3230bc22cc202043dce0332af259163ad2776a6ac19d992ea98dc394a5adc",
+      "post_sha256_hex": "1f74c369cd20a3d9c7aef6c88e96e1a11aac730af36de22707b9b6471409c7f2",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/femur_right/femur_right.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:7"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/fetus/fetus.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ae61a347a66e76eaf7784a9ddf3f834165ae5d269b4494170963ade7fef90f63",
+      "post_sha256_hex": "0d017fbe7a2950c0c3e5cc0e9e3c897ffd49da908b1ca3c81f031b0324713d8e",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/fetus/fetus.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/fibula_left/fibula_left.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "f0f0c9653c741cc175db76338a6a5cd284ccf8bf7f7ed8b9bfc798f07fd8fdf0",
+      "post_sha256_hex": "18a0b24cb3e5385ecba648a29cea0950e5fe5984bff932208a636a65becd4739",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/fibula_left/fibula_left.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:5"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/fibula_right/fibula_right.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "2e10f417c16f333214c53f0e38a01809af6e3d3a11eeace11f297fb70c3b684a",
+      "post_sha256_hex": "bc36780afe385d85db168fbf9941b1606e1be21a45082cb77adaee616f9a4d7b",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/fibula_right/fibula_right.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:5"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/gallbladder/gallbladder.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "f92d643ce6906b0f3d12193b747bb81439eb9e6edb04d629a9a850f14685d6fd",
+      "post_sha256_hex": "d4c469adbdbb8264ea8e60cc71a0168024ab58c865122e93742c4f2850ae1ee8",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/gallbladder/gallbladder.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:4"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/heart/heart.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "092779756bfa309d456f18e00ce26e0bec9af79252cf942932012edd374418a9",
+      "post_sha256_hex": "f52d18a0d0ace786cdfdbadf51fd5a999c7a0dee98801b8a294a872595f2bdd8",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/heart/heart.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:49"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/humerus_left/humerus_left.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "721f1f37c6dd33188b495db5d1391cb62279f137c40a7a8eef59a4bab301ce6b",
+      "post_sha256_hex": "63cb284a280d030bedcc5c3ef18d2289f248691510903d6a1fc6d2d869a17bdb",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/humerus_left/humerus_left.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/humerus_right/humerus_right.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "1bce204f39eb66bbdc7aec9e4b0903590f0329f651539d3de73b416106f88f63",
+      "post_sha256_hex": "aaab6fd7618bbed67fea88676b8caae0ff6296d5441f852e774a07e936b00259",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/humerus_right/humerus_right.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/kidney_left/kidney_left.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ea25ce3fb8b1bd19055862cc6a6c5259dbd1de82213d6e65e6a615d7de0fdce8",
+      "post_sha256_hex": "1078b0830f465c62ee59c29fa49d34e51baaf3a175a6c35a1724840871a5cb1d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/kidney_left/kidney_left.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:8"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/kidney_right/kidney_right.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "eb8bcba79deaeab28e4255dff638d9dcdf29052d4ad9566bcfb1e3511f15b5d4",
+      "post_sha256_hex": "3eebef3bf90a8f3e69ca5a414ad33d2646da0869aa53cbfb8800b2f78f4c7089",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/kidney_right/kidney_right.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:8"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/large_intestine/large_intestine.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "dfd5e9132d8f4b565a5946d3f50e83c7ba24136d6b0e059994380c94444742f7",
+      "post_sha256_hex": "241657a4629c03bf9740b029f547286497dfd463dfa47010f5b7c86e4dd64d7e",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/large_intestine/large_intestine.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:15"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/liver/liver.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "11b8fb145f3fd83103d756d2b667730c308531cb92f27a2ca73f678d1020a3aa",
+      "post_sha256_hex": "065567aba22c708622ab92c8929f77e8abb9fc2b18a4f1fd6bd4dd191443ead8",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/liver/liver.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:9"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/lung_left/lung_left.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "f9da4d4dc2b41b1a0f6e9396dd22d8bd21f97e27cbafb1e2c84f7ee4e09ac7d2",
+      "post_sha256_hex": "f37a680942f0a009709ea909cadd594146de5c01172b5d2155d4b833a829971e",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/lung_left/lung_left.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/lung_right/lung_right.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "c1b7291f625c20be53ffaddc9cba0c579b328b990263ab964d8545cdfe0cbdea",
+      "post_sha256_hex": "78e01c9fb53e84bca620db658fc8149d647592e4cac954ed6424e1ebf041ac53",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/lung_right/lung_right.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:7"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/ovary_left/ovary_left.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "3964fd3faedc30c28fb4b716bcf7512487784a340a0a62aac7f86b19847b3315",
+      "post_sha256_hex": "1ec76ef569ae05da8422fbabbf30213fa29dd44d096e0142a46dba54eda2c00e",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/ovary_left/ovary_left.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:3"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/ovary_right/ovary_right.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "37f80c6bb36697628aef36894415e32f5058b98cd491b55a0f2679488b19d1cc",
+      "post_sha256_hex": "3944e20bd99a9b2c700589e469b94e3a3668696fee8855c5fe78cf33c942e892",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/ovary_right/ovary_right.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:3"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/pancreas/pancreas.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "9ac13b28c262cafcb71e84594e6f8cc6ea62eaa72ae5eb12f86212cb1334af3a",
+      "post_sha256_hex": "094599f0419942b037e8976b0a6085eec04756affa945ba337ffd8ee24677eb6",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/pancreas/pancreas.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:4"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/pectoralis/pectoralis.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "956505194b5f2cacfc0a87fe42b60aeaa470dfb64a2354db0b5cac903ad768fc",
+      "post_sha256_hex": "3e6b0c02c4c93a28dcd5ec03d208af8e28729caa547d5dd4ed59269bb1d994d2",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/pectoralis/pectoralis.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:12"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/pelvis/pelvis.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "7218cc9cee29e01fc3c6606e658afe40d70cb305f67bc90201cb3464c69913bd",
+      "post_sha256_hex": "5a7fe58debf29c13a775ca3ef43e78780ff2659756d373b042dd72d52fa0985b",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/pelvis/pelvis.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:7"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/placenta/placenta.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "396eb0d8778744446e7a4f4bef52e9e693593c1e2fb31e6d43395a6e708dce3e",
+      "post_sha256_hex": "7b170fbd7e215e9a785e572c0806df4ab5e562e317ef8175306d7cdd2f3a050f",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/placenta/placenta.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:9"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/prostate/prostate.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "10f0cf70111bfa88e42b07b113964eba7be6a67422eb30f5d6b2f95d1138e604",
+      "post_sha256_hex": "2576c8b94bcaf5b1c6e343975e63632e11341d5c2256b4a60057abef234df8c4",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/prostate/prostate.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:3"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/pulmonary_trunk/pulmonary_trunk.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ef97daa8f2d0ec977762b889ba505765d0c711eb3a1b54c7c6c2b6c815a58ba9",
+      "post_sha256_hex": "feaebc1f1cbe855e28758eb64114f2385f1c00003d8eee18722c7a7d737b64f6",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/pulmonary_trunk/pulmonary_trunk.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:3"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/quadriceps_left/quadriceps_left.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ad024f92d7cf1417f705468ea87eddf28751741b3948af6a0647cdb6b2433b46",
+      "post_sha256_hex": "db7fca4d3e89d38ebc46f7d268cbea4171e870f7948bba12492e2101544df83f",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/quadriceps_left/quadriceps_left.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:4"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/quadriceps_right/quadriceps_right.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "82dfdd8f5bfe95b0d1b748b204db114d48bf177e195c3ece56d3abef82e2caf5",
+      "post_sha256_hex": "23facbc3b4951f9fe50139ecb53d191017c6249226adb5ae00d747c29e025f9d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/quadriceps_right/quadriceps_right.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:4"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/radius_left/radius_left.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "fcbb76bb091fc890bce9066a74d1f8db3fdb2965bece40565d1096207d1bd173",
+      "post_sha256_hex": "622699d75fe1c64d34bbdb589e715ce248c0706268304b714ca8677b29a3d0f5",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/radius_left/radius_left.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:4"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/radius_right/radius_right.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "3d43ee6b5ebde16bd6467b16b9b9c9b171380ef38b8cc0f702c35e0e006fe3db",
+      "post_sha256_hex": "0992206f1dfa973bb8c284853aafa4e21ce8054d1cf9a314f276bdb57b4329f5",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/radius_right/radius_right.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:4"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/ribcage/ribcage.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "5cafd0a12074607b9dcc8cca244cf0f10a6d4cb64d77183fee4517b42eab5750",
+      "post_sha256_hex": "b71aef785c252a8c4bb655d5118b09d8118506d25474759b6362071fd1156a44",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/ribcage/ribcage.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:15"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/scapula_left/scapula_left.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "142f69d13d61f3d81ec8106ce80c7f2fd3826e4258253d2fec31c0fb19e25269",
+      "post_sha256_hex": "4767f02ad37d6c45a79452591f713e6690ad53728b68212c0f6f759a399744ab",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/scapula_left/scapula_left.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:4"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/scapula_right/scapula_right.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "32fa2d3a00e5f1a6f3d39f05713cc2a2456eb9f24cde3352f633fefc65b958a3",
+      "post_sha256_hex": "dcc13129ee1bda2bc5daa62f4d8223c32a94d3c450f2832c66e6378d98431714",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/scapula_right/scapula_right.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:4"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/skin_torso/skin_torso.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "f56b94e4ce2158a0ab5abc5c7d8b1186fdc4c01c3ef226dbf9f66f7a5ae94680",
+      "post_sha256_hex": "13412c069aad77b2ef16d4a15d7de9d8bec7db9b29e341392e5f2cc38f37d8aa",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/skin_torso/skin_torso.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:4"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/small_intestine/small_intestine.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "db3e360be84c3ecddea1f7d46a1cf1588808a92587dfcc8de8f664b6cb44844d",
+      "post_sha256_hex": "b454bdd01c5ff6a57a1505040d560993de684ec0ee6d628580ded907b3827c10",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/small_intestine/small_intestine.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:4"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/spinal_cord/spinal_cord.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "5072bd7d3dc2fa4cacbf160dbd8b974a4a9f8259de475b71e00ae4e7e279f387",
+      "post_sha256_hex": "079a3b9451baa8dc1652748402d5c4253547eee21988c6b95d1660257c580d24",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/spinal_cord/spinal_cord.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:15"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/spine/spine.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "1a82c23db1b60e268dac6e91694ccecad17edbb199612b3d092abc64c72c7ff4",
+      "post_sha256_hex": "5fb96d118ea1dd2da265bf3b90b0069b4b4369e18d9cd4cff0686844dda750d1",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/spine/spine.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:5"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/spleen/spleen.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "53d3b2963cf4b328eac7ec54ad77a16b64588e8f41e35aa6ef81daf1f3afb641",
+      "post_sha256_hex": "5f64805a92d59050a3654c49f10e9bc41a98c263414f27b7851aaf3fa5af0895",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/spleen/spleen.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:5"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/stomach/stomach.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "7b0cd3d1e159adad9c0fc3798c2ea3ad62495440ac8af0b935dd9b7545a273e1",
+      "post_sha256_hex": "36684e4e821138ce8bd7e7e1b6520235b123741b2b910479c07721f51c963f57",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/stomach/stomach.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:4"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/testis_left/testis_left.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "aa9b6270c202915e279adb154fa5795a2f8c0604af87576637b5b3d24f020b8a",
+      "post_sha256_hex": "d09a4a28a090b30ccf1fd645d796ca86bf77bcc41f16805ce2318a5aecacceca",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/testis_left/testis_left.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:3"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/testis_right/testis_right.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a70bf9c769ef653f500101ecbc1f24ecd528f091d457874799885947919a5c12",
+      "post_sha256_hex": "0eae06cea0075bbabf4ce8e2a44b41ce09b4f5bcff10ddd58c4300003ed3af48",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/testis_right/testis_right.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:3"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/thyroid/thyroid.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "2a5f681312a655a1e4ab3f06b2621fec8c3323cc13388e4e0ec80d68b6f2a137",
+      "post_sha256_hex": "6f0e20f21941fa29e199519d385138af0ddbbd9a1c3367e2baaedf6b744303a5",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/thyroid/thyroid.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:3"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/tibia_left/tibia_left.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "9c20039611703ee0f43768a57966b031b18f0eb7d5916e58dc7ec2cc8681e204",
+      "post_sha256_hex": "2447368234f70a591c079538b1d6265c53b2072832c9da890740914ca7c73653",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/tibia_left/tibia_left.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:5"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/tibia_right/tibia_right.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "523f9ea65a00d82ca825591596141860ffd5443de244c384648ea044709b56a3",
+      "post_sha256_hex": "ef86767f315555ae24abaf9f73fce1e6463bd0483d98c9b7d338b26da38e85ee",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/tibia_right/tibia_right.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:5"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/tongue/tongue.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "61476fee4341d259b17668049880f89b3014fcc23321f689f5886ac33b1149c0",
+      "post_sha256_hex": "868691654bbe96da094b11b746141cdbbbe5cf8e44e7a88ba5a90c9fff059e1c",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/tongue/tongue.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:2"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/trachea/trachea.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "514a1b30d3e9df33314c5c0b0d7f4d809ba0de58a176a3d2706c5628425e74c9",
+      "post_sha256_hex": "d6a9f1307df306d59cc8d41c5daae14f0929879f37aa921d62d8c6697173e640",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/trachea/trachea.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:13"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/ulna_left/ulna_left.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "28839085df8539ef1d00a0b3974230e03cc0611202a4e89ea8e61262ab74f4cb",
+      "post_sha256_hex": "14c9d2c0d01e3506569a644d7b45ed667d9d5eba02e4d5769fc375c6583bef53",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/ulna_left/ulna_left.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:4"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/ulna_right/ulna_right.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "3e3aa88f1c999ffb8da19f3b29a4abd29dc5a7867f5d9615c8045188a6ef600e",
+      "post_sha256_hex": "a5cee61aef6a10bac522446a2a227895e8bfef0684f5fce7e4df8709572e4177",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/ulna_right/ulna_right.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:4"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/uterus/uterus.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "d4ccb4963f3e7fe0ee19be524668aa6b9c3b9ca6c4d48111686030505c692155",
+      "post_sha256_hex": "da07477f33496afe418e1b810a384195ea0eff8f509b324b4e3261f3b4982903",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/uterus/uterus.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:4"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "anatomy-studio/working/cad-leaves/vena_cava/vena_cava.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "b92a37a8f29e46ddaf3b36d34ceb305e2552dceef367b92c6a85bcf6d1871f82",
+      "post_sha256_hex": "1dbe2a289ba5019bc3cc06dd13dc5b669ac108fe6e24763e7bb036467fd5f734",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/qualiadb-playground/anatomy-studio/working/cad-leaves/vena_cava/vena_cava.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:2"
+      ],
+      "error": null
+    }
+  ]
+}

@@ -656,7 +656,7 @@
       "title": "Deterministic Ecosystem Asset Upgrader & Repo-Wide Legacy Asset Audit/Migration",
       "repos": ["mediaprophet/hypermedia-production", "mediaprophet/synth", "mediaprophet/qualiaDB", "mediaprophet/ecopunk", "intenteco/cotter-bend-river"],
       "depends_on": ["WP-SOTA-19", "WP-SOTA-20", "WP-SOTA-22"],
-      "status": "IN_PROGRESS",
+      "status": "ACCEPTED",
       "redirect_count": 0,
       "required_probes": ["asset_upgrader_roundtrip_and_provenance_probe", "repo_wide_asset_audit_gate"],
       "required_aovs": ["beauty"],
@@ -665,7 +665,15 @@
         "Preserves honest epistemic provenance: records prov:wasDerivedFrom + pre-upgrade SHA-256 (and optional .qar archival copy), never fabricates M2/M3 empirical citations or Matter-64 constants (tags uncalibrated legacy assets honestly as M0/M1 pending empirical calibration), and fails closed on corrupt inputs without mutating originals on error",
         "Runs an automated repo-wide audit & migration sweep across all mounted ecosystem repositories (identifying every legacy .10d, .hmc, .q42.yaml, .n3, and material/scene fixture), upgrades in-scope assets, and passes synth header-first verification + ETALON_STRICT_NO_FALLBACK=1 across upgraded outputs"
       ],
-      "evidence": [],
+      "evidence": [
+        "hypermedia-production@0.0.41.6:55dfe1e1f5826072fa39eddc9cda65acf7fc1a6f (asset-production-vibe/src/asset_upgrader/{mod,upgrade_10d,upgrade_hmc,upgrade_manifest,tests}.rs 2/2 PASS, 0 warnings; HOLO v2 + MAT5 parity, 4 KB QBDL v1 + qhmc:OntologicalIndex, manifest v1.9 + PC-PAYDOWN-1.0, .qar backups, fail-closed adversarial probes; QA VERDICT PASS)",
+        "synth@0.0.41.6:731c162752882a95e38b6463dfcd238e6d41f736 (src/upgrade_assets/{mod,discover,live_backend,tests}.rs 6/6 PASS, 0 warnings + synth upgrade-assets CLI subcommand + examples/*.vibe vocabulary hygiene)",
+        "ecopunk@main:4517d6d76c8c9d87c8d892a0b564b8c50d4a8a70 (3 .q42.yaml manifests upgraded w/ PC-PAYDOWN-1.0 + honest M1 + pre_upgrade_sha256 + 190/191 legacy .10d/.hmc assets under assets/ upgraded, 4/4 .hmc Chronicles verified, 1 corrupt legacy talbingo_heightfield.10d failed closed untouched, validate_hero_materials.py --self-test 100% PASS, 0 docs/qa fixtures touched)",
+        "qualiaDB@0.0.41.6:6251e90c3091d273074d9cd85df76e93aec2b09b (212 legacy .10d/.hmc assets in docs/assets-stream [149] and docs/playground [63] upgraded, 2/2 anatomy .hmc Chronicles verified, 0 Track A-D/ontology/crate/test files touched)",
+        "intenteco/cotter-bend-river@main:9c37cea6d98feb13f71e5d8af6178739462c944c (local-only commit due to HTTP 403 on intenteco remote: manifest.q42.yaml + 13/13 dist/ .10d/.hmc assets upgraded, 2/2 .hmc Chronicles verified)",
+        "WIP@main (docs/LEGACY-ASSET-AUDIT-INVENTORY.md + docs/wp_sota_23_reports/{ecopunk-assets,cotter-bend-river,qualiadb-assets-stream,qualiadb-playground}.json): 415/415 upgraded assets verified bit-for-bit on disk (407 .10d + 8 .hmc, 201/201 4 KB aligned entries, honest M0 tagging with 0 fabricated M2/M3 citations), 415/415 .qar cold backups verified against pre_sha256_hex, idempotent post-check 573/574 up_to_date & 0 needs_upgrade",
+        "Independent Adversarial QA Reviewer: QA VERDICT [WP-SOTA-23]: PASS"
+      ],
       "escalation_log": []
     }
   ]

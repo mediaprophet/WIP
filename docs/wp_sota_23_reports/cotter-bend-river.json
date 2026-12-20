@@ -1,0 +1,418 @@
+{
+  "schema": "qualia.synth.upgrade-assets.summary/v1",
+  "root": "/home/antigravity/intenteco/cotter-bend-river",
+  "dry_run": false,
+  "total_discovered": 29,
+  "up_to_date_count": 16,
+  "needs_upgrade_count": 13,
+  "upgraded_count": 13,
+  "excluded_count": 0,
+  "failed_count": 0,
+  "entries": [
+    {
+      "rel_path": "dist/cotter-bend-river-hero-bend.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ecc93d7181e40d6cec2e44a33205bd0136ace6b03768b3d27dbc033dfbca94b7",
+      "post_sha256_hex": "9398c2833ed94d00d32870d237aff66210041c7a36c44d733c7b86be8c36dee7",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/cotter-bend-river/dist/cotter-bend-river-hero-bend.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "dist/cotter-bend-river-pbr.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ecb965d5ef67c5f1adb86c38387ab62abc8124239f7b189a308747956dc2acdd",
+      "post_sha256_hex": "34f9e509da13a2d08a2f2bc627dccf660efb6e94745b9a3e9446c86126bf55de",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/cotter-bend-river/dist/cotter-bend-river-pbr.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:47"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "dist/cotter-bend-river.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "ecb965d5ef67c5f1adb86c38387ab62abc8124239f7b189a308747956dc2acdd",
+      "post_sha256_hex": "34f9e509da13a2d08a2f2bc627dccf660efb6e94745b9a3e9446c86126bf55de",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/cotter-bend-river/dist/cotter-bend-river.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:47"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "dist/cotter-bend-river.hmc",
+      "kind": "bundle_hmc",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "00c12b6e0ab6114dcfd7754312347e56ac6ecbf62bf8051f5e6e472f2293dfdf",
+      "post_sha256_hex": "79e8a68133af52993e841c6ba24995357c5b7c758e2ff566765931748ff9e1d0",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/cotter-bend-river/dist/cotter-bend-river.hmc.qar",
+      "post_hmc_verified": true,
+      "transformations": [
+        "HMC-QBDL-PAGE-ALIGN-4096:1",
+        "HMC-EMBEDDED-10D-UPGRADE:6"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "dist/lods/cotter-bend-river-lod0-a472b6161d43.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a472b6161d43b8b6b29c97ee026a04acce02a42f0722a7237c8d5d4bc02ed580",
+      "post_sha256_hex": "5db259903d643cb87265f4875d081a464e32df6403cd4f36bf0aed8fcab862a1",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/cotter-bend-river/dist/lods/cotter-bend-river-lod0-a472b6161d43.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "dist/lods/cotter-bend-river-lod0.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "a472b6161d43b8b6b29c97ee026a04acce02a42f0722a7237c8d5d4bc02ed580",
+      "post_sha256_hex": "5db259903d643cb87265f4875d081a464e32df6403cd4f36bf0aed8fcab862a1",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/cotter-bend-river/dist/lods/cotter-bend-river-lod0.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "dist/lods/cotter-bend-river-lod1-d19f322b1104.10d",
+      "kind": "container10d",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "d19f322b11045c1454125df7622041b23473f78b5c3413f3a5f64d237d0279ec",
+      "post_sha256_hex": "d19f322b11045c1454125df7622041b23473f78b5c3413f3a5f64d237d0279ec",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "dist/lods/cotter-bend-river-lod1.10d",
+      "kind": "container10d",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "d19f322b11045c1454125df7622041b23473f78b5c3413f3a5f64d237d0279ec",
+      "post_sha256_hex": "d19f322b11045c1454125df7622041b23473f78b5c3413f3a5f64d237d0279ec",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "dist/lods/cotter-bend-river-lod2-63001a085d6d.10d",
+      "kind": "container10d",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "63001a085d6d3573bfb6e4d31bb8e3be2fe1045301cf52658d5dd08e374b80fd",
+      "post_sha256_hex": "63001a085d6d3573bfb6e4d31bb8e3be2fe1045301cf52658d5dd08e374b80fd",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "dist/lods/cotter-bend-river-lod2.10d",
+      "kind": "container10d",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "63001a085d6d3573bfb6e4d31bb8e3be2fe1045301cf52658d5dd08e374b80fd",
+      "post_sha256_hex": "63001a085d6d3573bfb6e4d31bb8e3be2fe1045301cf52658d5dd08e374b80fd",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "dist/lods/lod0.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "cb277ede1a52353e902ca9164a75b0138f42322265f635c514676d8c86156114",
+      "post_sha256_hex": "2666e987f27da52c931279e742366ddded41d72e739ba68931181ef8b3a1403c",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/cotter-bend-river/dist/lods/lod0.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:47"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "dist/lods/lod1.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "978de08c333f2bc940e92bb00e7cbe686e8d08742198a440ccf7da6ab3fdda4a",
+      "post_sha256_hex": "7e33d002952a91701d97cba803c263251054ff89bf80de9fe9da58d47ef8054a",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/cotter-bend-river/dist/lods/lod1.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:47"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "dist/lods/lod2.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "8a27538108801a77f2f7b39056400c1f0b985599b3d679336a4f6e53e03c6bc5",
+      "post_sha256_hex": "662de5c453d379b4ea33a58dc68e3d24597d8c4086b0c01ebe26f9259fedf99d",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/cotter-bend-river/dist/lods/lod2.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:47"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "dist/variants/aa2993454a4e8728c7b7c5f974c6449379814e05d25b6ac885b16d2c3deec783.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "aa2993454a4e8728c7b7c5f974c6449379814e05d25b6ac885b16d2c3deec783",
+      "post_sha256_hex": "d479a5930e6fd53d4adae8ca5ed5eed35ac2148454e553c9d6d3cb4f12c850cc",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/cotter-bend-river/dist/variants/aa2993454a4e8728c7b7c5f974c6449379814e05d25b6ac885b16d2c3deec783.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "dist/variants/catchment-600m-water.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "77ecb761d87db501cfb311d0b73b8778add76835df6d840c6ffc4837bd8d0f7d",
+      "post_sha256_hex": "d5ed42d8efdb124d43e26aafe77322e5fc0bfd04d6d8851d9aefdedd9104ba1b",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/cotter-bend-river/dist/variants/catchment-600m-water.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-HOLO-V2-SEAL:1",
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "dist/variants/cotter-river-gis-f031820d7b10.10d",
+      "kind": "container10d",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "f031820d7b10837b6cb1459b27a194773666593ac1fe6b82490be8cd5a18f69f",
+      "post_sha256_hex": "6f6c547b3ba384f4b9d5b192078d715c92e001f385998a90a02dd85eaa34eaf4",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/cotter-bend-river/dist/variants/cotter-river-gis-f031820d7b10.10d.qar",
+      "post_hmc_verified": null,
+      "transformations": [
+        "10D-MAT5-PARITY:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "dist/variants/lush-woodland-water.hmc",
+      "kind": "bundle_hmc",
+      "initial_state": "needs_upgrade",
+      "outcome": "upgraded",
+      "pre_sha256_hex": "e950c61bfef737bd80088436889700a0a66ff02f4254057b8cb5f6078e42b284",
+      "post_sha256_hex": "3fa144f7e68caf15432e2675da6f205a478bfc182cdb472a038ed5543c0fdce2",
+      "assigned_maturity_tier": "M0",
+      "archive_backup_path": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/80ffdae1-8e64-435d-9692-cc5b132af524/scratch/wp_sota_23_qar_backups/cotter-bend-river/dist/variants/lush-woodland-water.hmc.qar",
+      "post_hmc_verified": true,
+      "transformations": [
+        "HMC-QBDL-PAGE-ALIGN-4096:1"
+      ],
+      "error": null
+    },
+    {
+      "rel_path": "manifest.q42.yaml",
+      "kind": "manifest_q42_yaml",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "4c6d2b94f781da7e964844be49ce1efec3d4fb266b787a6bdf3939040eeb950b",
+      "post_sha256_hex": "4c6d2b94f781da7e964844be49ce1efec3d4fb266b787a6bdf3939040eeb950b",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "ontology/boundary.n3",
+      "kind": "ontology_n3",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "ce1fe67c116d036143d25ae413594d3c523dd2880f932e3c3a5959091be60523",
+      "post_sha256_hex": "ce1fe67c116d036143d25ae413594d3c523dd2880f932e3c3a5959091be60523",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "ontology/custodianship-charter.n3",
+      "kind": "ontology_n3",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "a20e6b578cbe2e03b1461d0bb3a1684368e8e9adbf927a688bf7e14ead2c008f",
+      "post_sha256_hex": "a20e6b578cbe2e03b1461d0bb3a1684368e8e9adbf927a688bf7e14ead2c008f",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "ontology/hydrology.n3",
+      "kind": "ontology_n3",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "a33fe3d240e5a16a36836b8b63c2e157fc4ca4f1cb8c51d3fb8dbc99fd03448d",
+      "post_sha256_hex": "a33fe3d240e5a16a36836b8b63c2e157fc4ca4f1cb8c51d3fb8dbc99fd03448d",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "ontology/index.n3",
+      "kind": "ontology_n3",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "4ff91c6c89a5b084a73f208e9a37f49307f69d478aad5db9dff852787011bba0",
+      "post_sha256_hex": "4ff91c6c89a5b084a73f208e9a37f49307f69d478aad5db9dff852787011bba0",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "ontology/taxon.n3",
+      "kind": "ontology_n3",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "7732f76d58d5fdde4ed7bf7f3419c314b5bb3c2f10b50921aab4b971af9d31d9",
+      "post_sha256_hex": "7732f76d58d5fdde4ed7bf7f3419c314b5bb3c2f10b50921aab4b971af9d31d9",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "source/actuation.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "fa32686c44dc56d4d69c170d81e147a0ace1b754ed38ee318a2b9fe902e0bfa2",
+      "post_sha256_hex": "fa32686c44dc56d4d69c170d81e147a0ace1b754ed38ee318a2b9fe902e0bfa2",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "source/cotter-bend-river.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "a2aba8fe773a1cc01dea0d57d2b202ff119da06f7df3657b6d0f576ad12d3536",
+      "post_sha256_hex": "a2aba8fe773a1cc01dea0d57d2b202ff119da06f7df3657b6d0f576ad12d3536",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "source/cotter-river.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "a2aba8fe773a1cc01dea0d57d2b202ff119da06f7df3657b6d0f576ad12d3536",
+      "post_sha256_hex": "a2aba8fe773a1cc01dea0d57d2b202ff119da06f7df3657b6d0f576ad12d3536",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "source/subassemblies/river-cobble-shingle-bar.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "0ac476c49814599882c27444cf0f591c4e22d0b60c80be638eaa9d60ba81df32",
+      "post_sha256_hex": "0ac476c49814599882c27444cf0f591c4e22d0b60c80be638eaa9d60ba81df32",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "source/subassemblies/river-granite-boulder-cluster.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "6e04c83bb5f616b5e1efe4224bd5bcd9f22b156c1e5fe984acdf1986c50a86ca",
+      "post_sha256_hex": "6e04c83bb5f616b5e1efe4224bd5bcd9f22b156c1e5fe984acdf1986c50a86ca",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    },
+    {
+      "rel_path": "source/subassemblies/river-riffle-foam-rocks.vibe",
+      "kind": "vibe_script",
+      "initial_state": "up_to_date",
+      "outcome": "already_canonical",
+      "pre_sha256_hex": "c4fb665bec656457e97f7fc03dbbd1330a561e02f4f07ccdd953dd49893a29ba",
+      "post_sha256_hex": "c4fb665bec656457e97f7fc03dbbd1330a561e02f4f07ccdd953dd49893a29ba",
+      "assigned_maturity_tier": null,
+      "archive_backup_path": null,
+      "post_hmc_verified": null,
+      "transformations": [],
+      "error": null
+    }
+  ]
+}
