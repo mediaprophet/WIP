@@ -340,7 +340,7 @@
       "title": "Closed-Loop .emf <-> .m64 Radiative-Thermal Energy Conservation & Full-Spectrum Wave-State ABI",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB", "mediaprophet/hypermedia-production"],
       "depends_on": ["WP-SOTA-12"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["differential_solar_heating_black_vs_white", "pass_trace_reachability"],
       "required_aovs": ["beauty", "albedo", "indirect"],
@@ -389,7 +389,7 @@
       "title": "Header-Discoverable qhmc:OntologicalIndex, Multi-Scale Meronymy, Tier-0..4 Streaming & M0-M3 Maturity Gate",
       "repos": ["mediaprophet/qualiaDB", "mediaprophet/anvil", "mediaprophet/hypermedia-production", "mediaprophet/synth"],
       "depends_on": ["WP-SOTA-13"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["hmc_ontological_index_range_read", "hmc_maturity_gate_fail_closed"],
       "required_aovs": ["beauty"],
@@ -425,8 +425,8 @@
       "title": "Scalable GI & Reflections Ladder (DDGI + SSR on H2-H3; RAY_QUERY RT Reflections/Shadows/Surfel GI on H4-H5)",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-07", "WP-SOTA-10"],
-      "status": "REDIRECTED",
-      "redirect_count": 1,
+      "status": "ACCEPTED",
+      "redirect_count": 2,
       "required_probes": ["cornell_gi", "mirror_sphere_ibl", "pass_trace_reachability"],
       "required_aovs": ["beauty", "indirect"],
       "acceptance_criteria": [
@@ -434,9 +434,17 @@
         "Hardware RAY_QUERY RT reflections, RT soft shadows, and RT Surfel GI active on H4-H5",
         "cornell_gi probe passes occluded indirect color-bleed luminance delta > 0.04 linear"
       ],
-      "evidence": [],
+      "evidence": [
+        "etalon@0.0.41.6:6cd865f449171b261122cc8e4bffd2225c5143d5",
+        "qualiaDB@0.0.41.6:118ad1ad028e0ff48598d08780fe7150b93e3e51",
+        "etalon-render: 722 + 2 GPU tests passing (WGSL + SPIR-V + SPIR-V 1.4 rt_ray_query_gi + WebGL2 ES300 <= 14/14 TUs & <= 16 KiB UBOs via Band 0/1/2 packed DDGI+BRDF atlas; lock-free atomic RT surfel cache, single-tap metallic conductor IBL bounce, conservative sub_spec clamp)",
+        "qualia-core-db: 1/1 viewport_shader_prism_tests + 3/3 sota_optical_probes passing under ETALON_STRICT_NO_FALLBACK=1 (cornell_gi red bleed +0.1237, A/B green +0.1243, exterior blue leak 0.0022, 0 dark outliers; gi_reflections_ladder h3_ssr_floor_delta=0.0893, h5_offscreen_cyan_reflection_gain=0.2476, h5_surfel_occupied_buckets=764, h3_dark_ring_pixels=0, h5_dark_ring_pixels=0, h6_seam_safe_suppressed_ssr=true; EXPERIMENTAL_RAY_QUERY + acceleration-structure limits requested on device creation; 0 fallbacks)",
+        "Tier-3 Principal Graphics Architect (pro): ARCHITECT VERDICT APPROVE (Redirect #2); Independent Adversarial QA Reviewer: QA VERDICT PASS"
+      ],
       "escalation_log": [
-        "2026-12-20 Trigger #4 (Cross-Repo DDGI+BRDF Atlas ABI, BVH/SSR/RT Physics & Visual Audit) — Independent QA (REDIRECT) + Principal Graphics Architect (pro, ARCHITECT VERDICT REMEDIATE). Binding directive: (1) fix RtGiUniformGpu counts.z/w swap in gi_reflections_dispatch.rs:129 (RT_SURFEL_BUCKET_COUNT vs scene_light_count) & make surfel cache accumulation race-free with GPU bucket-spread verification; (2) eliminate DDGI probe-grid polka-dot blotching & dead-probe smudges (store probe validity alpha in ddgi_blend.wgsl, skip invalid probes in mesh.wgsl, fix Majercik backface weight dot*0.5+0.5, replace pow(0.0, 8/16) with explicit multiplies, increase warmup convergence, clear Bands 0/1 deterministically, root-cause & eliminate 2x2 black dot at (113..114, 111..112) in cornell_gi.png); (3) fix RT soft-shadow isolation (modulate direct sun only, not indirect/ambient/emissive), add local-light BVH shadow rays in rt_bvh_gi.wgsl, fix 0.45*ibl_fallback double-counted reflection energy & HZB cell-boundary stepping in ssr_hiz.wgsl; (4) wire RT_RAY_QUERY_GI_WGSL with scene_lights parity + BLAS/TLAS dispatch on EXPERIMENTAL_RAY_QUERY adapters (keeping rt_bvh_gi fallback on llvmpipe); (5) Band-2 BRDF LUT strict texel-center clamp, reuse f32_to_f16_bits, and trilinear multi-bounce in ddgi_trace.wgsl."
+        "2026-12-20 Trigger #4 (Cross-Repo DDGI+BRDF Atlas ABI, BVH/SSR/RT Physics & Visual Audit) — Independent QA (REDIRECT) + Principal Graphics Architect (pro, ARCHITECT VERDICT REMEDIATE). Binding directive: (1) fix RtGiUniformGpu counts.z/w swap in gi_reflections_dispatch.rs:129 (RT_SURFEL_BUCKET_COUNT vs scene_light_count) & make surfel cache accumulation race-free with GPU bucket-spread verification; (2) eliminate DDGI probe-grid polka-dot blotching & dead-probe smudges (store probe validity alpha in ddgi_blend.wgsl, skip invalid probes in mesh.wgsl, fix Majercik backface weight dot*0.5+0.5, replace pow(0.0, 8/16) with explicit multiplies, increase warmup convergence, clear Bands 0/1 deterministically, root-cause & eliminate 2x2 black dot at (113..114, 111..112) in cornell_gi.png); (3) fix RT soft-shadow isolation (modulate direct sun only, not indirect/ambient/emissive), add local-light BVH shadow rays in rt_bvh_gi.wgsl, fix 0.45*ibl_fallback double-counted reflection energy & HZB cell-boundary stepping in ssr_hiz.wgsl; (4) wire RT_RAY_QUERY_GI_WGSL with scene_lights parity + BLAS/TLAS dispatch on EXPERIMENTAL_RAY_QUERY adapters (keeping rt_bvh_gi fallback on llvmpipe); (5) Band-2 BRDF LUT strict texel-center clamp, reuse f32_to_f16_bits, and trilinear multi-bounce in ddgi_trace.wgsl.",
+        "2026-12-20 Redirect #1 Re-Audit — Independent QA: PASS; Principal Graphics Architect (pro): ARCHITECT VERDICT REDIRECT (2 surgical fixes): (1) eliminate 78 exact (0,0,0) pixels under chrome sphere in gi_h5_rt_surfel_beauty.png via conductor IBL bounce on metallic BVH hits + conservative sub_spec clamping (also mirrored in ssr_hiz.wgsl); (2) intersect etalon::Features::EXPERIMENTAL_RAY_QUERY (+ using_acceleration_structure_values) into required_features in native_device.rs and portal_gpu/constructors.rs so HwRayQueryGpu activates on RT-capable GPUs.",
+        "2026-12-20 Redirect #2 Re-Audit — Principal Graphics Architect (pro): ARCHITECT VERDICT APPROVE; Independent Adversarial QA Reviewer: QA VERDICT PASS."
       ]
     },
     {
