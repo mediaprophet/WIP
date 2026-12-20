@@ -340,8 +340,8 @@
       "title": "Tiled Sparse Virtual Texturing (SVT), KTX2/EXR Pyramids & Live Procedural Material DAG Cook",
       "repos": ["mediaprophet/qualiaDB", "mediaprophet/etalon", "mediaprophet/hypermedia-production", "mediaprophet/synth"],
       "depends_on": ["WP-SOTA-12"],
-      "status": "IN_PROGRESS",
-      "redirect_count": 0,
+      "status": "ACCEPTED",
+      "redirect_count": 2,
       "required_probes": ["svt_mip_feedback_probe", "hmc_texture_integrity"],
       "required_aovs": ["beauty", "albedo", "lod_heatmap"],
       "acceptance_criteria": [
@@ -349,8 +349,21 @@
         "GPU mip-feedback buffer streams only visible tiles bounded by Anvil VRAM tier (512 on H0 -> 16K on H5-H6)",
         "Procedural Material DAG recipes stored in Master can cook target-density tiles on demand without degrading the Master"
       ],
-      "evidence": [],
-      "escalation_log": []
+      "evidence": [
+        "etalon@0.0.41.6:d53f0c552cfefd6cab2ebceb2dde907bc06afd12",
+        "qualiaDB@0.0.41.6:b71531110bb1fc481ae22f832a10806c3c14e88c",
+        "hypermedia-production@0.0.41.6:5877062db496ec0173b556308ba823f1ea523f59",
+        "synth@0.0.41.6:5ea2bfb140e815fba40b3811db3d8538b7b77a01",
+        "etalon-render: 720 + 2 sota_visual_audit tests passing (WGSL + SPIR-V + WebGL2 ES300 <= 14/14 TUs & <= 16 KiB UBOs, true O(1) const-LOD textureLoad indirection -> 4px guttered physical page atlas, NPOT 384x128 & per-UDIM bounds/gutters, EXR 2.0 HALF overflow/flag/channel/chunk hardened)",
+        "qualia-core-db: 3/3 sota_optical_probes + 20 lib + 1 Prism tests passing (svt_mip_feedback draws=24, strict H0<H3<H5 scaling on immutable .hmc Master: H0 16 slots/min_mip 4/1.04 MiB -> H3 144 slots/min_mip 1/2.22 MiB -> H5 400 slots/min_mip 0/2.81 MiB, fg_cobalt_left==0, fg_cobalt_right==0, exr_16bit_half_max_abs_err=0.0, 0 fallbacks)",
+        "hypermedia-production & synth: 11+1 asset-production-vibe + 20+2 synth tests passing (O(tile^2) Material DAG cooker up to 16384^2/UDIM with 0px tile-seam delta, live cross-repo etalon_render KTX2/EXR wire-interop verified, Master .hmc SHA-256 100% immutable across H0/H3/H5, adversarial EXR/KTX2/DAG fail-closed tests)",
+        "Tier-3 Principal Graphics Architect (pro): ARCHITECT VERDICT APPROVE (etalon + qualiaDB Redirect #2); Independent Adversarial QA Reviewer: VERDICT PASS (hypermedia-production + synth)"
+      ],
+      "escalation_log": [
+        "2026-12-20 Trigger #4 (Cross-Repo SVT/EXR/GPU Mip-Feedback ABI & Visual Audit) — Principal Graphics Architect (pro): ARCHITECT VERDICT REMEDIATE. Binding directive: (1) eliminate dead-end physical_atlas_tex and dense 1024x1024 CPU display_rgba8 / full-texture upload_display_and_regen_mips; implement TRUE GPU Sparse Virtual Texturing via O(1) GPU indirection page-table (textureLoad on emissive_map slot when svt_enabled, 0 extra WebGL2 TUs, 14/14 preserved) + shared tier-scaled SvtPhysicalAtlas with 2-4px gutters on base_color_map slot + linear & sRGB color spaces + LodHeatmap driven by actual GPU indirection resident_mip; (2) replace StoneDagTileCooker's 4-tap sRGB point sample and EXR point-mip slicer with linear area/box filtering to eliminate mid-wall dark rectangular tile seams & far-wall orange smudges, and frame probe so H5 genuinely streams mip 0 and diverges from H3; (3) fix EXR checked_add overflow safety, reject DEEP/MULTIPART flags, enforce unique R/G/B/A channels & no duplicate chunks, add +-0/+-Inf/NaN/subnormal f16 tests; (4) reject supercompression/3D/array/dup KVD in parse_svt_ktx2_spec, remove double Ktx2Document::parse per tile, wire UDIM coordinates & NPOT tile indexing & per-draw uniform buffer offsets + mesh_instances in svt_feedback.wgsl.",
+        "2026-12-20 Redirect #1 Re-Audit — Principal Graphics Architect (pro): ARCHITECT VERDICT REMEDIATE (surgical Redirect #2). Core GPU indirection SVT, H0<H3<H5 progression, EXR/KTX2 hardening, and feedback ring verified passing; fix 4 targeted items: (1) root-cause & eliminate 2px-wide coarse_tail (mip=6) vertical fallback strip on right foreground UDIM 1002 wall (x=498..499, x=502..503); (2) fix left/top gutter clamp on partial NPOT edge tiles & NPOT indirection pyramid dims (use spec.tiles_at_mip ceil + 384x128 test); (3) enforce UDIM local-tile bounds & per-UDIM gutter clamping in svt_pyramid_slice.rs; (4) fail-closed guard against emissive_map aliasing when mat.emissive_texture != [0;32], rebind cleared slots in clear_svt_textures(), deduplicate register_source by digest, plus fwidth 1px heatmap outlines.",
+        "2026-12-20 Redirect #2 Re-Audit — Principal Graphics Architect (pro): ARCHITECT VERDICT APPROVE (etalon + qualiaDB). Independent Adversarial QA Reviewer: VERDICT PASS (hypermedia-production + synth after Redirect #1 KTX2 wire-interop & EXR/KTX2/DAG fail-closed hardening)."
+      ]
     },
     {
       "id": "WP-SOTA-14",
@@ -376,7 +389,7 @@
       "title": "Scalable GI & Reflections Ladder (DDGI + SSR on H2-H3; RAY_QUERY RT Reflections/Shadows/Surfel GI on H4-H5)",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-07", "WP-SOTA-10"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["cornell_gi", "mirror_sphere_ibl", "pass_trace_reachability"],
       "required_aovs": ["beauty", "indirect"],
