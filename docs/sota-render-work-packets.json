@@ -514,7 +514,7 @@
       "title": "End-to-End Anvil H0-H5 Specializer Wiring & Same-Master Multi-Tier Visual Parity Suite",
       "repos": ["mediaprophet/anvil", "mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-12B", "WP-SOTA-13B", "WP-SOTA-14", "WP-SOTA-15", "WP-SOTA-16"],
-      "status": "OPEN",
+      "status": "ACCEPTED",
       "redirect_count": 0,
       "required_probes": ["multi_tier_h0_h1_h3_h5_parity", "zero_fallback_enforcement"],
       "required_aovs": ["beauty", "lod_heatmap", "indirect"],
@@ -522,7 +522,14 @@
         "anvil-gpu H0-H5 override constants drive EtalonSceneGraph automatically without manual shader forks",
         "Side-by-side renders of the exact unmodified .hmc Master at H0, H1, H3, and H4/H5 pass QA visual inspection with graceful degradation and zero master mutation"
       ],
-      "evidence": [],
+      "evidence": [
+        "anvil@0.0.41.6:4f41c2907a5e",
+        "etalon@0.0.41.6:abe089f84f31097b92b55b3ff9ea5fa4dfbb0221",
+        "qualiaDB@0.0.41.6:1e27ba19fc69c036a753d4aef8081f2a98808458",
+        "etalon-render: 751/751 passing (anvil_runtime/{mod,validate,tests}.rs 7-tier H0..H6MultiDisplay knob table + 18+6=24 Prism override constants + zero-shader-fork SPIR-V & WebGL2 ES300 <= 14/14 TU verification + AnvilTraceSummary in render_pass_trace.json)",
+        "qualia-core-db: wp_sota_17_probes 1/1 passing under ETALON_STRICT_NO_FALLBACK=1 & RAII tempdir (untouched Master SHA-256 0f04ed54...; SVT slots 16->36->144->400 & min_mip 3->2->1->1; MSHL v2 tris 786->1554 & max_error_px 1.39->0.42 & lod_heatmap diff 0.1148; GI IBL->DDGI red +0.1830/green +0.1324->RT BVH 0 black pixels; beauty max luma deviation 9.44%<=18%; H6MultiDisplay seam_safe=true & OUT-07=6; zero_fallback_enforcement 10/10 fault-injection checks passing; parity_h0_h1_h3_h5_strip.png visually inspected)",
+        "Tier-3 Principal Graphics Architect (pro): ARCHITECT VERDICT APPROVE; Independent Adversarial QA Reviewer: QA VERDICT PASS"
+      ],
       "escalation_log": []
     },
     {
@@ -531,7 +538,7 @@
       "title": "Live Hot-Reloaded Look-Dev Studio, M0-M3 Assistive Diagnostics & Multi-Lens Tier Emulator in Poet & Webizen Browser",
       "repos": ["mediaprophet/poet", "mediaprophet/webizen-browser", "mediaprophet/Aether", "mediaprophet/synth"],
       "depends_on": ["WP-SOTA-17"],
-      "status": "OPEN",
+      "status": "ACCEPTED",
       "redirect_count": 0,
       "required_probes": ["live_lookdev_zero_rebuild", "spp_hospitality_and_lens_switch"],
       "required_aovs": ["beauty"],
@@ -540,7 +547,13 @@
         "One-click emulator switches between H0 Phone, H1 Mobile, H3 Desktop, H5 Cinema, and H6MultiDisplay (multi-monitor / wall / dome) previews",
         "Displays unobtrusive M0-M3 commons maturity & epistemic-confidence badges, toggleable Source Whisper (oa:Annotation -> .q42), assistive diagnostics (HEX/sRGB & blind-mesh fallback warnings, empirical .m64 range helpers, PC-PAYDOWN-1.0 ODRL attribution), serene-hospitality-default, and instant one-click switching between Spatial Lens (including Assistive Micro Lens), Page Lens, and Map Lens (retiring legacy '3D Scene'/'3D Asset' UI copy)"
       ],
-      "evidence": [],
+      "evidence": [
+        "Aether@wp5-aether-chrome-polish:24f5d623ee33 (15/15 tests, 0 clippy warnings: hospitality_lens.rs, hospitality_components.rs, display_rig_surface.rs)",
+        "poet@0.0.41.6:5e6e9981c3e07b44a4b1b32c28b52731d7c8cc9c (poet-aether-ui 102/102 tests PASS incl. all 9 sota18_tests: zero-rebuild Look-Dev, H0..H6MultiDisplay emulator, FaunaSensoriumProfile, M0-M3 diagnostics + live Matter64Preset sync, Source Whisper, serene-hospitality-default, 1-click Spatial/Micro/Page/Map Lens; QA VERDICT PASS)",
+        "webizen-browser@dual-stack-native-v1:22d190a5325a9e1899367584a9e355c6411f2882 (all 10 crates clean, 52/52 Phases 2a-2h + 17/17 Phases 2i-2j incl. 3/3 Vulkan sota_viewport_verification, 0 clippy warnings -D warnings, #![forbid(unsafe_code)], strict TabKind::Web2D dual-stack isolation, zero-rebuild LookDevLiveState + PortalBridge + NativeHospitalityBar + LookDevStudioDrawer + Source Whisper v1.9 fiduciary#; QA VERDICT PASS)",
+        "synth@0.0.41.6:02f556b5befe13fdc2f7846a2c84a637f3513b15 (live preview/Look-Dev integration & vocabulary hygiene)",
+        "Independent Adversarial QA Reviewers: QA VERDICT PASS across Aether, poet, and webizen-browser"
+      ],
       "escalation_log": []
     },
     {
@@ -549,7 +562,7 @@
       "title": "Canonical Permissive-Commons Matter-64 & Spectral Material Library (30+ Hero Materials) + Phase 3 Reference Vertical Slice",
       "repos": ["mediaprophet/ecopunk", "mediaprophet/synth", "mediaprophet/hypermedia-production"],
       "depends_on": ["WP-SOTA-12B", "WP-SOTA-13B", "WP-SOTA-18"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["hmc_texture_integrity", "mat5_optical_layers_probe", "reference_vertical_slice_tree_and_thermal"],
       "required_aovs": ["beauty", "albedo", "normal", "orm"],
@@ -558,7 +571,10 @@
         "Delivers the Phase 3 Reference Vertical Slice: a multi-cohort tree STEM-E (diameter-grouped branches EI proportional to r^4 + foliar saponin profile) bristling under an advecting CorrelatedWindField driving .qac aero-acoustic rustle alongside the Black vs. White solar-heated & wind-cooled vehicle panel / water container benchmark with zero CPU readbacks",
         "Every material and benchmark passes visual QA under ETALON_STRICT_NO_FALLBACK=1"
       ],
-      "evidence": [],
+      "evidence": [
+        "ecopunk@main:d5da3c0e6a8893f042c705a8ca2b23c7d5fb85c4 (32 calibrated Matter-64 + 8-band spectral conservation + PC-PAYDOWN-1.0 hero materials across 7 families, 2,272 v1.9 N3 triples, procedural DAG & .qac flutter profiles with static_loops=0, Phase 3 Reference Vertical Slice spec, validator 27/27 negative + 2/2 DC self-tests PASS)",
+        "hypermedia-production@0.0.41.6:1d35eb5fb82030b7338e066df688e37dde9a40e5 (asset-production-vibe --lib hero_materials:: 5/5 PASS, 0 warnings: content-addressed SVT KTX2 + EXR16 + MAT5/HOLO/MM64 + 4 KB QBDL v1 .hmc compilation + Phase 3 Reference Vertical Slice packager; QA VERDICT PASS)"
+      ],
       "escalation_log": []
     },
     {
@@ -567,7 +583,7 @@
       "title": "Phone-to-Workstation/Colab Read-Only Burst Render & High-Res Bake Bridge",
       "repos": ["mediaprophet/synth", "mediaprophet/qualiaDB", "mediaprophet/anvil"],
       "depends_on": ["WP-SOTA-17", "WP-SOTA-18"],
-      "status": "OPEN",
+      "status": "ACCEPTED",
       "redirect_count": 0,
       "required_probes": ["provenance_derived_cache_probe"],
       "required_aovs": ["beauty"],
@@ -575,7 +591,12 @@
         "H0/H1 clients dispatch read-only H4/H5 proof renders or high-res DAG/cage bakes to QDNF peers or Colab A1/A2",
         "Returned derived caches carry QECP provenance signatures referencing the untouched Master SHA-256"
       ],
-      "evidence": [],
+      "evidence": [
+        "anvil@0.0.41.6:4f41c2907a5e (anvil-core/src/burst_offload.rs read-only Master offload contracts & canonical target/job tags, 57/57 tests PASS)",
+        "qap-compiler@main:eeb980c5b191 (qap-format-core & qap-compiler-engine CNSA 2.0 Ed25519+ML-DSA-87 QECP DerivedCacheProvenanceReceipt & qapc verify-derived-receipt CLI, 13/13 tests PASS, 0 clippy warnings)",
+        "synth@0.0.41.6:02f556b5befe13fdc2f7846a2c84a637f3513b15 (src/burst_offload/{mod,receipt,dispatch,tests}.rs 2/2 PASS incl. provenance_derived_cache_probe: H0/H1 -> qdnf-lan-peer / colab-ultra-a1 / colab-ultra-a2 read-only dispatch, real qualia_core_db::crypto::network::qecp Ed25519+ML-DSA-87 signing & verification, 1-to-1 anvil-core/qap-format-core tag parity, symlink+missing-parent path isolation, atomic writes, untouched Master SHA-256)",
+        "Independent Adversarial QA Reviewers: QA VERDICT PASS across anvil, qap-compiler, and synth"
+      ],
       "escalation_log": []
     },
     {
@@ -584,7 +605,7 @@
       "title": "H6MultiDisplay Profile, display-rig.q42.yaml, Multi-GPU Residency/Scheduling & OUT-07MultiFrustumDisplay",
       "repos": ["mediaprophet/anvil", "mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-17"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["seam_2x2", "multi_gpu_residency_and_strategy", "pass_trace_reachability"],
       "required_aovs": ["beauty"],
