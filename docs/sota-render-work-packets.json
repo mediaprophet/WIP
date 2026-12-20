@@ -431,8 +431,8 @@
       "title": "Hierarchical Meshlet Cluster DAG (MSHL v2), GPU Screen-Error LOD & Addressable Structural Cohort Compute",
       "repos": ["mediaprophet/qualiaDB", "mediaprophet/etalon", "mediaprophet/hypermedia-production"],
       "depends_on": ["WP-SOTA-10", "WP-SOTA-13B"],
-      "status": "IN_PROGRESS",
-      "redirect_count": 0,
+      "status": "ACCEPTED",
+      "redirect_count": 1,
       "required_probes": ["meshlet_watertight_probe", "master_lod0_integrity", "cohort_euler_bernoulli_compute_probe"],
       "required_aovs": ["beauty", "lod_heatmap"],
       "acceptance_criteria": [
@@ -440,8 +440,19 @@
         "Binds GPU CohortDescriptor storage buffer (instance_offset, instance_count, diameter_min_m, diameter_max_m, matter_id, flexural_rigidity_ei proportional to r^4, structural_damping, flags) with WGSL @compute @workgroup_size(64) Euler-Bernoulli cohort deformation pass (zero Pivot Painter UV hacks, zero CPU vertex re-uploads)",
         "GPU screen-space error cut enforces <=4px (H0-H1), <=1px (H3), and <=0.5px (H5-H6) with zero boundary cracks; lod_heatmap.png confirms smooth continuous cluster transitions across camera distances"
       ],
-      "evidence": [],
-      "escalation_log": []
+      "evidence": [
+        "etalon@0.0.41.6:498c962b184f3b3ccb87a5420d947d6c05e9e609",
+        "qualiaDB@0.0.41.6:6af8708931cbdbf70eabb2b105b7bc5eaf688dc7",
+        "hypermedia-production@0.0.41.6:46bdc3922d55393e61de249f2f0a38aa0ed3a467",
+        "etalon-render: 733 + 2 sota_visual_audit + 5/5 post-split meshlet_dag tests passing (directory-backed meshlet_dag/{mod,cohort,cluster,tests}.rs <500L/file, frozen 32B CohortDescriptor align 16, cohort_deform.wgsl Rodrigues cross-section rotation + synchronized slope clamp + arrayLength guards, meshlet_cut.wgsl watertight screen-error cut, WebGL2 ES300 <=14/14 TUs & <=16 KiB UBOs preserved)",
+        "qualia-core-db: 4/4 container_10d::meshlet_dag_v2 + cluster_dag_section + viewport_shader_prism_tests + 3/3 sota_optical_probes passing under ETALON_STRICT_NO_FALLBACK=1 (H0 16 clusters/1536 tris/3.747px/0 cracks, H3 24/2304/0.706px/0 cracks, H5 32/3072/0.0px/0 cracks, master_lod0_exact_match=true, master_sha256_preserved=true, EI ratio 16.0, deflection ratio 15.999978, max analytical err 2.458e-7m, cpu_vertex_reuploads=0, cohort_deform_dispatches=12, 0 fallbacks; visual inspection of meshlet_lod_beauty.png, meshlet_lod_heatmap.png, cohort_euler_bernoulli_beauty.png)",
+        "hypermedia-production: compile_10d_pbr_meshlet.rs MSHL v2 + cohort_id emission",
+        "Tier-3 Principal Graphics Architect (pro): ARCHITECT VERDICT APPROVE; Independent Adversarial QA Reviewer: QA VERDICT PASS"
+      ],
+      "escalation_log": [
+        "2026-12-20 Pre-Audit (etalon) — Principal Graphics Architect (pro) identified 5 shader/ABI items in flight (cross-section Rodrigues rotation, synchronized slope/displacement saturation + safe_normalize3, arrayLength bounds guards, proj_scale<=0 fail-safe + monotonicity validator, non-INDIRECT_FIRST_INSTANCE fallback + per-member offset assertions). All 5 fixed before final review -> ARCHITECT VERDICT APPROVE.",
+        "2026-12-20 QA Round 1 -> Round 2 — Independent QA requested splitting meshlet_dag.rs (726L -> 4 files <500L) and tightening MshlV2Dag::validate() strict error monotonicity, sibling self-error/parent-sphere match, and panic-free legacy v1 checked slicing. Resolved and verified -> QA VERDICT PASS."
+      ]
     },
     {
       "id": "WP-SOTA-15",
@@ -477,7 +488,7 @@
       "title": "Catmull-Rom TAA, Correlated Wind Multi-Physics, Fauna/Cross-Spectrum Observer Lenses & Optical Post-Stack",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-08", "WP-SOTA-12B", "WP-SOTA-14", "WP-SOTA-15"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["taa_subpixel_convergence", "volumetric_aerial_sync", "correlated_wind_six_coupling_probe", "fauna_sensorium_lens_probe"],
       "required_aovs": ["beauty", "indirect"],
