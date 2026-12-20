@@ -595,6 +595,24 @@
       ],
       "evidence": [],
       "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-23",
+      "phase": 6,
+      "title": "Deterministic Ecosystem Asset Upgrader & Repo-Wide Legacy Asset Audit/Migration",
+      "repos": ["mediaprophet/hypermedia-production", "mediaprophet/synth", "mediaprophet/qualiaDB", "mediaprophet/ecopunk", "intenteco/cotter-bend-river"],
+      "depends_on": ["WP-SOTA-19", "WP-SOTA-20", "WP-SOTA-22"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["asset_upgrader_roundtrip_and_provenance_probe", "repo_wide_asset_audit_gate"],
+      "required_aovs": ["beauty"],
+      "acceptance_criteria": [
+        "Reusable, deterministic, fail-closed upgrader library & CLI ('synth upgrade-assets') migrates legacy .10d (pre-HOLO 0x0306, MAT1-MAT4, pre-MM64, MSHL v1 -> HOLO 10D v2 + MAT5 + MM64 + MSHL v2 with lossless LOD0 & cohort_id), legacy .hmc (ZIP or flags==0 unaligned -> 4 KB page-aligned QBDL v1 + header-discoverable qhmc:OntologicalIndex + WavebandCoverageDescriptor + content-addressed SVT KTX2/EXR16 keys), and legacy .q42.yaml/.n3 manifests (v1.9 namespaces, parcel_key, PC-PAYDOWN-1.0 ODRL, CharacterizedForm/STEM-E nomenclature)",
+        "Preserves honest epistemic provenance: records prov:wasDerivedFrom + pre-upgrade SHA-256 (and optional .qar archival copy), never fabricates M2/M3 empirical citations or Matter-64 constants (tags uncalibrated legacy assets honestly as M0/M1 pending empirical calibration), and fails closed on corrupt inputs without mutating originals on error",
+        "Runs an automated repo-wide audit & migration sweep across all mounted ecosystem repositories (identifying every legacy .10d, .hmc, .q42.yaml, .n3, and material/scene fixture), upgrades in-scope assets, and passes synth header-first verification + ETALON_STRICT_NO_FALLBACK=1 across upgraded outputs"
+      ],
+      "evidence": [],
+      "escalation_log": []
     }
   ]
 }
