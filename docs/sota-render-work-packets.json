@@ -562,7 +562,7 @@
       "title": "Canonical Permissive-Commons Matter-64 & Spectral Material Library (30+ Hero Materials) + Phase 3 Reference Vertical Slice",
       "repos": ["mediaprophet/ecopunk", "mediaprophet/synth", "mediaprophet/hypermedia-production"],
       "depends_on": ["WP-SOTA-12B", "WP-SOTA-13B", "WP-SOTA-18"],
-      "status": "IN_PROGRESS",
+      "status": "ACCEPTED",
       "redirect_count": 0,
       "required_probes": ["hmc_texture_integrity", "mat5_optical_layers_probe", "reference_vertical_slice_tree_and_thermal"],
       "required_aovs": ["beauty", "albedo", "normal", "orm"],
@@ -573,7 +573,9 @@
       ],
       "evidence": [
         "ecopunk@main:d5da3c0e6a8893f042c705a8ca2b23c7d5fb85c4 (32 calibrated Matter-64 + 8-band spectral conservation + PC-PAYDOWN-1.0 hero materials across 7 families, 2,272 v1.9 N3 triples, procedural DAG & .qac flutter profiles with static_loops=0, Phase 3 Reference Vertical Slice spec, validator 27/27 negative + 2/2 DC self-tests PASS)",
-        "hypermedia-production@0.0.41.6:1d35eb5fb82030b7338e066df688e37dde9a40e5 (asset-production-vibe --lib hero_materials:: 5/5 PASS, 0 warnings: content-addressed SVT KTX2 + EXR16 + MAT5/HOLO/MM64 + 4 KB QBDL v1 .hmc compilation + Phase 3 Reference Vertical Slice packager; QA VERDICT PASS)"
+        "hypermedia-production@0.0.41.6:1d35eb5fb82030b7338e066df688e37dde9a40e5 (asset-production-vibe --lib hero_materials:: 5/5 PASS, 0 warnings: content-addressed SVT KTX2 + EXR16 + MAT5/HOLO/MM64 + 4 KB QBDL v1 .hmc compilation + Phase 3 Reference Vertical Slice packager; QA VERDICT PASS)",
+        "qualiaDB@0.0.41.6:59b0d8923dc9b81b2697379d7921c6014500b97a (wp_sota_19_vertical_slice PASS under ETALON_STRICT_NO_FALLBACK=1 & RAII tempdir: 5-cohort Eucalyptus STEM-E EI~r^4 + 60-cluster MSHL v2 DAG + live wind_field_pass + cohort_deform 26 dispatches / cpu_vertex_reuploads=0 + 64B FlutterEnergyBuffer calm 0.0 -> windy 0.1814 J -> qac_rms 0.4259 / static_wind_audio_loops=0 + thermal_emf_solve 360 dispatches: Black +28.63K vs White +1.84K [15.56x], Black water +10.25K, wind convective cooling 14.47K, water IOR 1.333 preserved, encoder_count=1, ReadbackStagingPool=61440B<=64KiB / 0 post-warmup allocs, 0 fallbacks; vertical_slice_{calm,windy,thermal_lwir}.png visually inspected)",
+        "Tier-3 Principal Graphics Architect (pro): ARCHITECT VERDICT [WP-SOTA-19]: APPROVE; Independent Adversarial QA Reviewer: QA VERDICT [WP-SOTA-19]: PASS"
       ],
       "escalation_log": []
     },
@@ -605,7 +607,7 @@
       "title": "H6MultiDisplay Profile, display-rig.q42.yaml, Multi-GPU Residency/Scheduling & OUT-07MultiFrustumDisplay",
       "repos": ["mediaprophet/anvil", "mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-17"],
-      "status": "IN_PROGRESS",
+      "status": "ACCEPTED",
       "redirect_count": 0,
       "required_probes": ["seam_2x2", "multi_gpu_residency_and_strategy", "pass_trace_reachability"],
       "required_aovs": ["beauty"],
@@ -614,7 +616,12 @@
         "Per-adapter GpuResidencyContext shares one host-RAM mmap Master across G GPUs with strict adapter-scoped VRAM handles and explicit MultiGpuStrategy (PerDisplayAffinity, CrossAdapterPresent via DMA-BUF/DXGI/external-memory, SplitFrameTile weighted by ema_gpu_ms, HeterogeneousOffload for async DDGI/DAG/SVT/path-trace; naive AFR explicitly disallowed) synchronized via timeline semaphores",
         "OutputAdaptationMode::Out07MultiFrustumDisplay supports bezel compensation, asymmetric off-axis frustums, optional spherical/cylindrical warp mesh + soft-edge photometric blend + black-level lift (zero-cost bypass on direct-view monitors), per-display 3D color LUTs, optional 5-10% overscan guard-band, and seam-safe world-space shading with rig-locked exposure"
       ],
-      "evidence": [],
+      "evidence": [
+        "anvil@0.0.41.6:4f41c2907a5e (display_rig.rs, topology.rs, yaml.rs, anvil-gpu Out07MultiFrustumDisplay, zero hardcoded K/G/N caps, NaiveAfrDisallowed, 57/57 tests PASS)",
+        "etalon@0.0.41.6:bb96a82f047e3dfd17b3271f62b12fb9976e329f (756/756 passing: OutputAdaptationMode::Out07MultiFrustumDisplay=6, output_adaptation_out07.{rs,wgsl} 160B align-16 MultiFrustumUniforms + OffAxisFrustum + direct-view bypass + warp/blend/black-lift + 3D LUT + post-LUT OUT-05 Harding + 4/14 WebGL2 TUs; engine-level seam-safety in sky.wgsl, bloom, rt_bvh_gi.wgsl, mesh.wgsl PCSS)",
+        "qualiaDB@0.0.41.6:59b0d8923dc9b81b2697379d7921c6014500b97a (render/gpu/multi_gpu/ + PortalGpu::set_off_axis_frustum + wp_sota_21_22_probes PASS under ETALON_STRICT_NO_FALLBACK=1: seam_2x2 max_seam_delta_linear=0.0 & max_seam_delta_u8=0 across all 4 internal edges, CrossAdapterHandleLeak blocked, NaiveAfrDisallowed, SplitFrameTile [2880, 960]=3840px, simulated_cross_adapter=true explicitly flagged, master_sha256_preserved=true, OUT-07=6, 0 fallbacks; seam_2x2_stitched.png visually inspected)",
+        "Tier-3 Principal Graphics Architect (pro): ARCHITECT VERDICT [WP-SOTA-21+22]: APPROVE; Independent Adversarial QA Reviewer: QA VERDICT [WP-SOTA-21+22]: PASS"
+      ],
       "escalation_log": []
     },
     {
@@ -623,7 +630,7 @@
       "title": "Multi-GPU & Networked Multi-Host Sync Protocol, Seam Gate, Arbitrary Topology Scaling & H6-Master Export",
       "repos": ["mediaprophet/qualiaDB", "mediaprophet/etalon", "mediaprophet/synth", "mediaprophet/webizen-browser"],
       "depends_on": ["WP-SOTA-21"],
-      "status": "OPEN",
+      "status": "ACCEPTED",
       "redirect_count": 0,
       "required_probes": ["seam_2x2", "seam_4x4_multidisplay", "multi_gpu_and_networked_topology_scaling"],
       "required_aovs": ["beauty", "indirect", "shadow"],
@@ -633,7 +640,14 @@
         "2x2 and 4x4 simulated multi-frustum seam probes pass <1 LSB boundary discontinuity across luminance, shadows, water waves, clouds, and reflections, and topology scaling harness validates arbitrary N displays x G GPUs x K hosts (e.g. 1, 2, 3, 6, 16, 100+ frustums) with zero hardcoded caps",
         "Distributed offline spectral path-tracing (STU-10 + OUT-02/OUT-07 + OUT-05 Harding <3Hz + .qac arbitrary-channel Ambisonics/WFS) exports arbitrary-resolution / N-tile EXR & CMAF masters from the exact same Master authored on a phone"
       ],
-      "evidence": [],
+      "evidence": [
+        "anvil@0.0.41.6:4f41c2907a5e (cluster_sync.rs 134B QFSP + CRC32C, K=1 zero-net fast path, Kahan 2-stage exposure, HeadlessTilePool, <1 LSB seam gate)",
+        "etalon@0.0.41.6:bb96a82f047e3dfd17b3271f62b12fb9976e329f (cluster_sync telemetry in RenderPassTrace + engine-level world-space multi-display seam invariance)",
+        "qualiaDB@0.0.41.6:59b0d8923dc9b81b2697379d7921c6014500b97a (render/gpu/cluster_sync/ + wp_sota_21_22_probes PASS under ETALON_STRICT_NO_FALLBACK=1: seam_4x4_multidisplay max_seam_delta_linear=0.0 & max_seam_delta_u8=0 across all 24 internal edges on beauty, indirect, and shadow AOVs; 134B QFSP CRC32C + HKDF/HMAC-SHA384 QECP auth; K=1 0B fast path vs K>1 134B; N=[1,2,3,6,16,100,128] zero caps; 100% tile dropout reassignment 28/28; Kahan permutation delta 0.0 EV; cluster_sync mirrored in render_pass_trace.json; seam_4x4_{beauty,indirect,shadow}.png visually inspected)",
+        "synth@0.0.41.6:02f556b5befe13fdc2f7846a2c84a637f3513b15 (src/h6_master_export/ 9/9 PASS, 0 warnings: arbitrary 1..256+ tile EXR HALF export & <1 LSB seam gate, ITU-R BT.1702 OUT-05 Harding <3.0 Hz opposing-transition gate & dt-scaled attenuation, CMAF fMP4 manifest, exact ACN/SN3D HOA & WFS .qac spatial audio exporter with 0 static loops, bit-exact Master SHA-256 immutability)",
+        "webizen-browser@dual-stack-native-v1:22d190a5325a9e1899367584a9e355c6411f2882 (unbounded H6MultiDisplay DisplayRigSummary UI & viewport seam-safe mode)",
+        "Tier-3 Principal Graphics Architect (pro): ARCHITECT VERDICT [WP-SOTA-21+22]: APPROVE; Independent Adversarial QA Reviewer: QA VERDICT [WP-SOTA-21+22]: PASS"
+      ],
       "escalation_log": []
     },
     {
@@ -642,7 +656,7 @@
       "title": "Deterministic Ecosystem Asset Upgrader & Repo-Wide Legacy Asset Audit/Migration",
       "repos": ["mediaprophet/hypermedia-production", "mediaprophet/synth", "mediaprophet/qualiaDB", "mediaprophet/ecopunk", "intenteco/cotter-bend-river"],
       "depends_on": ["WP-SOTA-19", "WP-SOTA-20", "WP-SOTA-22"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["asset_upgrader_roundtrip_and_provenance_probe", "repo_wide_asset_audit_gate"],
       "required_aovs": ["beauty"],
