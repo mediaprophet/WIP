@@ -488,7 +488,7 @@
       "title": "Catmull-Rom TAA, Correlated Wind Multi-Physics, Fauna/Cross-Spectrum Observer Lenses & Optical Post-Stack",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-08", "WP-SOTA-12B", "WP-SOTA-14", "WP-SOTA-15"],
-      "status": "IN_PROGRESS",
+      "status": "ACCEPTED",
       "redirect_count": 0,
       "required_probes": ["taa_subpixel_convergence", "volumetric_aerial_sync", "correlated_wind_six_coupling_probe", "fauna_sensorium_lens_probe"],
       "required_aovs": ["beauty", "indirect"],
@@ -497,8 +497,16 @@
         "Replaces isolated two-sine BiomeWindUniform sway (biome_grass.wgsl) and sin(time) wiggle (mesh.wgsl) with unified GPU CorrelatedWindField (FluidPressureField u(x,t), P(x,t)) steerable by compact InstructiveDirectionEnvelope uniforms (VibeScript aura/pulse ABI) driving all 6 couplings: (1) phase-lagged cohort aero-mechanics (EI proportional to r^4), (2) forced convective cooling H=h_c(u)*(T_s-T_a) verified on the Black vs. White probe + free thermal buoyancy plumes, (3) evaporative/stomatal latent flux LE, (4) particulate/pollen/smoke advection, (5) GPU-reduced foliar flutter kinetic energy driving .qac aero-acoustic synthesis (no static wind loops), and (6) capillary water Fresnel sun-glint in water.wgsl",
         "Exposes selectable FaunaSensoriumProfile (pollinator/avian UV 300-400 nm, thermal LWIR, Stokes polarization, geomagnetic inclination) and AssistiveCrossSpectrumLens observer passes in output_transform.wgsl / OUT-01..06, and enforces bounded command encoder + persistent staging buffer pools"
       ],
-      "evidence": [],
-      "escalation_log": []
+      "evidence": [
+        "etalon@0.0.41.6:1f89213dcfcbfdec0ee6a367f770eb8734b142f6",
+        "qualiaDB@0.0.41.6:085edf1cd5032e3674846cc9b77c641184f30f07",
+        "etalon-render: 747/747 passing (WGSL + SPIR-V + WebGL2 ES300 <= 14/14 TUs & <= 16 KiB UBOs: mesh.wgsl 13 tex +0 bindings, biome_grass 7/14, water 5/14 with Snell refraction + Cox-Munk glint, refraction_glass 4/14, post_optics 5/14, output_adaptation_out01_06 4/14, temporal_resolve 6/14; frozen ABIs for AtmosphereUniform 96B, ThermalEnvUniform 112B, ObserverLensUniform 64B, FluidPressureField 48B, InstructiveDirectionEnvelope 64B, FlutterEnergyReadbackGpu 64B, PostOpticsUniform 96B, AutoExposureUniform 48B)",
+        "qualia-core-db: wp_sota_16_probes 1/1 + sota_optical_probes regression 2/2 passing under ETALON_STRICT_NO_FALLBACK=1 (0 fallbacks, encoder_count_per_frame=1<=2, persistent 3-slot ReadbackStagingPool=61440B<=64KiB with 0 post-warmup allocs): TAA HF RMSE drop 65.05%, CIE XYZ drift 0.049%, CAS +13.77% (p99 overshoot 0.014), disocclusion 0.0124; live GPU 160x90x64 froxel sun-shaft contrast 2.015x, horizon Delta E=0.0383, MAT5 ior=1.5 glass shift 12.0px, OUT-05 Harding 10Hz->0.0Hz, 16B GPU auto-exposure scale 0.9637; 6-coupling wind EI 16.0x + phase lag 0.0778m, h_c 4.22x + Black cooling 5.80K + buoyancy 1.37 vs 0.50 m/s, LE_dry(6)=714.4 > LE_humid=566.9 > LE_dry(0)=603.7, downwind drift 5.33m, 64B FlutterEnergyBuffer KE->qac_rms 0.00657 with 0 static loops, Cox-Munk roughness +0.123; Observer Lenses min pairwise L1=0.2095, UV 2.18x, LWIR 4.63x, Stokes DoLP 20.25x, Okabe-Ito L1=0.2984; all 15 PNGs directly inspected",
+        "Tier-3 Principal Graphics Architect (pro): ARCHITECT VERDICT APPROVE; Independent Adversarial QA Reviewer: QA VERDICT PASS"
+      ],
+      "escalation_log": [
+        "2026-12-20 Pre-Audit (etalon) — Principal Graphics Architect (pro) identified 6 shader/physics items in flight (CIE XYZ->sRGB conversion in Lens Modes 1/4/5, lens/LUT coverage across OUT-02..06 without double exposure/LUT, cohort_deform wind speed units / pure flutter KE / cohort_id<16, HDR CAS compression & unjittered TAA centering, ThermalEnvUniform::validate() bounds, and water.wgsl underwater refraction + 2 parity notes). All resolved before final submission -> ARCHITECT VERDICT APPROVE + QA VERDICT PASS."
+      ]
     },
     {
       "id": "WP-SOTA-17",
