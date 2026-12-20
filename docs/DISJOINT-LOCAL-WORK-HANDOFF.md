@@ -1,7 +1,7 @@
 # Collision-Free Local-Agent Handoff & Parallel Execution Contract
 
 - **Date:** 20 December 2026 (`Australia/Sydney`)
-- **Cloud Session Scope:** `WP-SOTA-01`..`WP-SOTA-13` (`ACCEPTED` & pushed), `WP-SOTA-15` (Redirect #1 in final wrap-up), followed by `WP-SOTA-12B` → `WP-SOTA-13B` → `WP-SOTA-14` → `WP-SOTA-16`..`WP-SOTA-22`.
+- **Cloud Session Scope:** `WP-SOTA-01`..`WP-SOTA-13` and `WP-SOTA-15` (`ACCEPTED` & pushed — `14 / 24` packets complete); `WP-SOTA-12B` and `WP-SOTA-13B` actively in progress right now, followed by `WP-SOTA-14` → `WP-SOTA-16`..`WP-SOTA-22`.
 - **Canonical Companion Specs:**
   - Reconciliation Bridge & Frozen ABIs: [`docs/V1.9-V1.3-RECONCILIATION-BRIDGE.md`](V1.9-V1.3-RECONCILIATION-BRIDGE.md)
   - Master Plan (v2.2): [`docs/SOTA-SCALABLE-3D-RENDERING-MASTER-PLAN.md`](SOTA-SCALABLE-3D-RENDERING-MASTER-PLAN.md)
@@ -13,19 +13,19 @@
 
 ## 1. Exact Post-Reconciliation Git Baseline Table
 
-All pushed SHAs verified on 20 December 2026 (`Australia/Sydney`) right after closing `WP-SOTA-13` (`ACCEPTED`) and committing the v1.9/v1.3 reconciliation updates:
+All pushed SHAs verified on 20 December 2026 (`Australia/Sydney`) right after closing `WP-SOTA-15` (`ACCEPTED`) and launching `WP-SOTA-12B` & `WP-SOTA-13B`:
 
 | Repository | Active Branch | Pushed HEAD SHA | Local-Only / Unpushed State |
 | :--- | :--- | :--- | :--- |
-| `mediaprophet/qualiaDB` | `0.0.41.6` | `b71531110bb1` | Cloud worker actively finishing `WP-SOTA-15` Redirect #1 (19 modified/new files in `src/render/gpu/portal_gpu/gi_*` & `tests/sota_optical_probes*`; will push on Architect `APPROVE`) |
-| `mediaprophet/etalon` | `0.0.41.6` | `d53f0c552cfe` | Cloud worker actively finishing `WP-SOTA-15` Redirect #1 (15 modified/new files in `crates/etalon-render/src/{lighting,shaders,bloom}`; will push on Architect `APPROVE`) |
-| `mediaprophet/hypermedia-production` | `0.0.41.6` | `5877062db496` | Clean (0 dirty, pushed) |
-| `mediaprophet/synth` | `0.0.41.6` | `5ea2bfb140e8` | Clean (0 dirty, pushed) |
-| `mediaprophet/anvil` | `0.0.41.6` | `1280ad7640b8` | Clean (0 dirty, pushed) |
+| `mediaprophet/qualiaDB` | `0.0.41.6` | `118ad1ad028e` | Cloud worker actively implementing `WP-SOTA-12B` in `src/render/gpu/**`, `src/container_10d/**`, `tests/sota_optical_probes*` |
+| `mediaprophet/etalon` | `0.0.41.6` | `6cd865f44917` | Cloud worker actively implementing `WP-SOTA-12B` in `crates/etalon-render/**` |
+| `mediaprophet/hypermedia-production` | `0.0.41.6` | `5877062db496` | Clean (queued for `WP-SOTA-12B` & `WP-SOTA-13B`) |
+| `mediaprophet/synth` | `0.0.41.6` | `5ea2bfb140e8` | Clean (queued for `WP-SOTA-13B`) |
+| `mediaprophet/anvil` | `0.0.41.6` | `1280ad7640b8` | Cloud worker actively implementing `WP-SOTA-13B` Phase 1 in `crates/anvil-core/src/hmc_streaming.rs` & `crates/anvil-gpu/**` |
 | `mediaprophet/poet` | `0.0.41.6` | `f35737286403` | Clean (0 dirty, pushed) |
 | `mediaprophet/webizen-browser` | `dual-stack-native-v1` | `f1e519424552` | Clean (0 dirty, pushed) |
 | `mediaprophet/Aether` | `wp5-aether-chrome-polish` | `9ae142cb5131` | Clean (0 dirty, pushed) |
-| `mediaprophet/WIP` | `main` | *(this commit, parent `a1c2cef05f78`)* | Pushed with `docs/specs/*`, `V1.9-V1.3-RECONCILIATION-BRIDGE.md`, `DISJOINT-LOCAL-WORK-HANDOFF.md`, updated `sota-render-work-packets.json` & Master Plan v2.2 |
+| `mediaprophet/WIP` | `main` | *(this commit, parent `9f6ffa7`)* | Pushed with `WP-SOTA-15` `ACCEPTED`, `docs/specs/*`, `V1.9-V1.3-RECONCILIATION-BRIDGE.md`, `DISJOINT-LOCAL-WORK-HANDOFF.md`, updated `sota-render-work-packets.json` & Master Plan v2.2 |
 | `mediaprophet/vibe-script` | `main` | `f47d53169269` | Clean (0 dirty, pushed) |
 | `mediaprophet/ecopunk` | `main` | `b2592e10cd04` | Clean (0 dirty, pushed) |
 | `mediaprophet/license` | `main` | `650e53f2cae2` | Clean (0 dirty, pushed) |
@@ -44,18 +44,18 @@ All pushed SHAs verified on 20 December 2026 (`Australia/Sydney`) right after cl
 
 ## 2. Cloud-Agent Locked / Hot-File Ownership Map (**DO NOT TOUCH**)
 
-To guarantee zero merge conflicts while the cloud agent executes `WP-SOTA-15` (closing now), `WP-SOTA-12B`, `WP-SOTA-13B`, and `WP-SOTA-14`..`WP-SOTA-22`, the local agent **MUST NOT edit** the following hot zones:
+To guarantee zero merge conflicts while the cloud agent executes `WP-SOTA-12B`, `WP-SOTA-13B`, and `WP-SOTA-14`..`WP-SOTA-22`, the local/peer agent **MUST NOT edit** the following hot zones:
 
 | Repository | Locked Cloud-Agent Paths (DO NOT TOUCH) | Active Packets |
 | :--- | :--- | :--- |
-| `mediaprophet/etalon` | `crates/etalon-render/**` (all WGSL shaders, `lighting/`, `materials/`, `texture_codec/`, `bloom/`, `mesh_slab/`, `indirect_cull/`, `terrain/`, `output_adaptation/`), root `Cargo.toml` / `Cargo.lock` | `WP-SOTA-15`, `12B`, `14`, `16`, `17`, `21`, `22` |
-| `mediaprophet/qualiaDB` | `crates/qualia-core-db/src/render/**`, `crates/qualia-core-db/src/container_10d/**`, `crates/qualia-core-db/src/bundle/**`, `crates/qualia-semantic-library/src/container/**`, `crates/qualia-core-db/tests/sota_optical_probes*`, root `Cargo.toml` / `Cargo.lock` | `WP-SOTA-15`, `12B`, `13B`, `14`, `16`, `17`, `20`, `21`, `22` |
+| `mediaprophet/etalon` | `crates/etalon-render/**` (all WGSL shaders, `lighting/`, `materials/`, `spectral/`, `texture_codec/`, `bloom/`, `mesh_slab/`, `indirect_cull/`, `terrain/`, `output_adaptation/`), root `Cargo.toml` / `Cargo.lock` | `WP-SOTA-12B`, `14`, `16`, `17`, `21`, `22` |
+| `mediaprophet/qualiaDB` | `crates/qualia-core-db/src/render/**`, `crates/qualia-core-db/src/container_10d/**`, `crates/qualia-core-db/src/bundle/**`, `crates/qualia-semantic-library/src/container/**`, `crates/qualia-core-db/tests/sota_optical_probes*`, root `Cargo.toml` / `Cargo.lock` | `WP-SOTA-12B`, `13B`, `14`, `16`, `17`, `20`, `21`, `22` |
 | `mediaprophet/hypermedia-production` | `crates/asset-production/**`, `crates/asset-production-vibe/src/manifold_ops/**`, `crates/asset-production-vibe/src/surface_procedural_and_bake/**` | `WP-SOTA-12B`, `13B`, `14`, `19` |
 | `mediaprophet/synth` | `src/production/**`, `src/model_validation.rs`, `src/cli.rs` | `WP-SOTA-13B`, `18`, `19`, `20`, `22` |
-| `mediaprophet/anvil` | `crates/anvil-gpu/**` (hardware specializer `H0–H6`, `H6MultiDisplay`, `display-rig.q42.yaml`, `Tier-0..4` streaming hooks) | `WP-SOTA-13B`, `17`, `20`, `21` |
+| `mediaprophet/anvil` | `crates/anvil-core/src/hmc_streaming.rs`, `crates/anvil-gpu/**` (hardware specializer `H0–H6`, `H6MultiDisplay`, `display-rig.q42.yaml`, `Tier-0..4` streaming hooks) | `WP-SOTA-13B`, `17`, `20`, `21` |
 | `mediaprophet/ecopunk` | Material library & Phase 3 Reference Vertical Slice assets | `WP-SOTA-19` |
 | `mediaprophet/poet`, `mediaprophet/webizen-browser`, `mediaprophet/Aether` | Look-Dev Studio / 3D viewport / Spatial Lens UI integration (safe to read; coordinate before editing `viewport-webizen-3d` or `poet-aether-ui` stage panels) | `WP-SOTA-18`, `22` |
-| `mediaprophet/WIP` | `docs/sota-render-work-packets.json` (cloud ledger owner; read-only for local agent) | Ledger tracking |
+| `mediaprophet/WIP` | `docs/sota-render-work-packets.json` (cloud ledger owner; read-only for local/peer agent) | Ledger tracking |
 
 *(Exception for `qualiaDB/Cargo.toml`: If a local track needs no new workspace crate dependencies, do not touch root `Cargo.toml`/`Cargo.lock` — cloud updates `etalon` git `rev` pins frequently on `0.0.41.6`.)*
 
@@ -137,9 +137,10 @@ Both Cloud (`WP-SOTA-12B..22`) and Local (Tracks A–D) compile against the exac
 
 ## 5. Cloud Agent Next Step
 
-- **`WP-SOTA-13`** is **100% `ACCEPTED` and pushed** across all 5 repos (`etalon@d53f0c552cfe`, `qualiaDB@b71531110bb1`, `hypermedia-production@5877062db496`, `synth@5ea2bfb140e8`, `WIP@main`).
-- **`WP-SOTA-15`** (3D DDGI + Hi-Z SSR + RT GI — orthogonal to `MSHL` v2) is currently finishing **Redirect #1**; once it passes Principal Architect + Independent Adversarial QA re-audit and pushes cleanly to `etalon` & `qualiaDB`, the Cloud Agent will **immediately proceed in strict dependency order**:
+- **`WP-SOTA-01`..`13` and `WP-SOTA-15`** are **100% `ACCEPTED` and pushed** (`14 / 24` packets complete: `etalon@6cd865f44917`, `qualiaDB@118ad1ad028e`, `hypermedia-production@5877062db496`, `synth@5ea2bfb140e8`, `WIP@main`).
+- **Actively executing now in parallel:**
   1. **`WP-SOTA-12B`** (Closed-Loop `.emf` ↔ `.m64` Radiative-Thermal Conservation + Differential Black vs. White Solar-Heating Probe)
-  2. **`WP-SOTA-13B`** (Header-Discoverable `qhmc:OntologicalIndex`, Multi-Scale Meronymy, `Tier-0..4` Chunk Table, Full-Spectrum `WavebandCoverageDescriptor`, `M0–M3` Fail-Closed Gate, deprecating ZIP `.hmc` writer)
+  2. **`WP-SOTA-13B`** (Phase 1 active in `anvil`, Phase 2 next in `qualiaDB/src/bundle`, `qualia-semantic-library/src/container`, `hypermedia-production`, `synth`: Header-Discoverable `qhmc:OntologicalIndex`, Multi-Scale Meronymy, `Tier-0..4` Chunk Table, Full-Spectrum `WavebandCoverageDescriptor`, `M0–M3` Fail-Closed Gate, deprecating ZIP `.hmc` writer)
+- **Next queued in strict dependency order:**
   3. **`WP-SOTA-14`** (`MSHL` v2 Watertight Meshlet Cluster DAG + `cohort_id: u32` + GPU `CohortDescriptor` $EI \propto r^4$ compute pass — **strictly gated until `WP-SOTA-13B` lands**)
   4. **`WP-SOTA-16`..`WP-SOTA-22`** (Correlated Wind 6-coupling multi-physics, `FaunaSensoriumProfile`, `Anvil` parity, Poet/Webizen multi-lens Look-Dev, 30+ Matter-64 materials + Phase 3 Reference Vertical Slice, `H6MultiDisplay` multi-GPU/networked rigs).
