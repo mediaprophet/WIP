@@ -335,6 +335,24 @@
       ]
     },
     {
+      "id": "WP-SOTA-12B",
+      "phase": 3,
+      "title": "Closed-Loop .emf <-> .m64 Radiative-Thermal Energy Conservation & Full-Spectrum Wave-State ABI",
+      "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB", "mediaprophet/hypermedia-production"],
+      "depends_on": ["WP-SOTA-12"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["differential_solar_heating_black_vs_white", "pass_trace_reachability"],
+      "required_aovs": ["beauty", "albedo", "indirect"],
+      "acceptance_criteria": [
+        "#[repr(C, align(64))] Matter64Record (rho, E, G, nu, moisture_turgor_ratio, thermal_capacity c_p, thermal_conductivity k, yield_strength, biochemical_marker_id, dielectric_permittivity, acoustic_velocity_shear/bulk, damping_loss_factor, porosity, temperature_k, thermal_emissivity_lwir) and #[repr(C, align(16))] EmfWaveState (8 arbitrary-interval wavebands NOT clamped to 380-780 nm, Stokes [f32; 4], absorbed_power_w_m2, solar_band_absorptance, thermal_lwir_emissivity) bind cleanly to MAT5/.m64 with 100% backward compatibility for MAT4/MAT5",
+        "GPU surface/volume kernels enforce spectral conservation rho(lambda) + tau(lambda) + alpha(lambda) = 1: absorbed radiative flux P_abs = integral alpha(lambda)*E_inc(lambda) dlambda accumulates into GPU .m64 thermal energy (delta-Q -> delta-T) and drives Kirchhoff/Planck LWIR thermal re-emission eps(lambda,T)=alpha(lambda,T) rather than discarding absorbed flux",
+        "Mandatory Differential Solar-Heating Probe (Black vs. White Water Container / Vehicle Panel under 1,000 W/m^2 solar irradiance; carbon-black alpha_solar~=0.95 vs titanium-white alpha_solar~=0.18, eps_lwir~=0.93-0.95) passes: emergent dark vs. bright reflection AND substantially faster .m64 delta-T heating, thermal conduction into contained fluid/interior, and stronger LWIR .emf emission on the black container"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
       "id": "WP-SOTA-13",
       "phase": 3,
       "title": "Tiled Sparse Virtual Texturing (SVT), KTX2/EXR Pyramids & Live Procedural Material DAG Cook",
@@ -366,19 +384,37 @@
       ]
     },
     {
-      "id": "WP-SOTA-14",
+      "id": "WP-SOTA-13B",
       "phase": 3,
-      "title": "Hierarchical Meshlet Cluster DAG (MSHL v2) & GPU Screen-Error LOD Selector",
-      "repos": ["mediaprophet/qualiaDB", "mediaprophet/etalon", "mediaprophet/hypermedia-production"],
-      "depends_on": ["WP-SOTA-10"],
+      "title": "Header-Discoverable qhmc:OntologicalIndex, Multi-Scale Meronymy, Tier-0..4 Streaming & M0-M3 Maturity Gate",
+      "repos": ["mediaprophet/qualiaDB", "mediaprophet/anvil", "mediaprophet/hypermedia-production", "mediaprophet/synth"],
+      "depends_on": ["WP-SOTA-13"],
       "status": "OPEN",
       "redirect_count": 0,
-      "required_probes": ["meshlet_watertight_probe", "master_lod0_integrity"],
+      "required_probes": ["hmc_ontological_index_range_read", "hmc_maturity_gate_fail_closed"],
+      "required_aovs": ["beauty"],
+      "acceptance_criteria": [
+        "Header-discoverable qhmc:OntologicalIndex (manifest/ontological_index.cborld) inside canonical QBDL v1 (BUNDLE_FLAG_PAGE_ALIGN_4096) / CborLdManifest parses via byte-range read without loading full .hmc payloads into RAM (legacy ZIP .hmc writer in qualia-semantic-library deprecated)",
+        "Encodes multi-scale meronymy (hasStructuralPart, hostsMicroOrganism, hasCellularSample) + [scale_min_m, scale_max_m] for Assistive Micro Lens uplift (10^2 m -> 10^-3 m -> 10^-6 m), 5-tier (Tier-0..4) 4 KB chunk offset table, StructuralCohortSelector directory, and full-spectrum .emf + .qac (infrasound/audible/ultrasound/seismic) WavebandCoverageDescriptor + qrel:transducesWaveBetween (superseding 3-band AcousticAnchors while keeping read compatibility)",
+        "Enforces mandatory M0-M3 CommonsMaturityTier with fail-closed rejection of probabilistic AI self-attestation for M2/M3 or M2/M3 relying on legacy HEX/sRGB fallbacks"
+      ],
+      "evidence": [],
+      "escalation_log": []
+    },
+    {
+      "id": "WP-SOTA-14",
+      "phase": 3,
+      "title": "Hierarchical Meshlet Cluster DAG (MSHL v2), GPU Screen-Error LOD & Addressable Structural Cohort Compute",
+      "repos": ["mediaprophet/qualiaDB", "mediaprophet/etalon", "mediaprophet/hypermedia-production"],
+      "depends_on": ["WP-SOTA-10", "WP-SOTA-13B"],
+      "status": "OPEN",
+      "redirect_count": 0,
+      "required_probes": ["meshlet_watertight_probe", "master_lod0_integrity", "cohort_euler_bernoulli_compute_probe"],
       "required_aovs": ["beauty", "lod_heatmap"],
       "acceptance_criteria": [
-        "Watertight 64-128 tri meshlet cluster DAG compiler writes MSHL v2 into .10d while preserving lossless LOD0",
-        "GPU screen-space error cut enforces <=4px (H0-H1), <=1px (H3), and <=0.5px (H5-H6) with zero boundary cracks",
-        "lod_heatmap.png confirms smooth continuous cluster transitions across camera distances"
+        "Watertight 64-128 tri meshlet cluster DAG compiler writes MSHL v2 into .10d while preserving lossless LOD0 AND per-meshlet cohort_id: u32 linked to qhmc:StructuralCohortSelector",
+        "Binds GPU CohortDescriptor storage buffer (instance_offset, instance_count, diameter_min_m, diameter_max_m, matter_id, flexural_rigidity_ei proportional to r^4, structural_damping, flags) with WGSL @compute @workgroup_size(64) Euler-Bernoulli cohort deformation pass (zero Pivot Painter UV hacks, zero CPU vertex re-uploads)",
+        "GPU screen-space error cut enforces <=4px (H0-H1), <=1px (H3), and <=0.5px (H5-H6) with zero boundary cracks; lod_heatmap.png confirms smooth continuous cluster transitions across camera distances"
       ],
       "evidence": [],
       "escalation_log": []
@@ -389,8 +425,8 @@
       "title": "Scalable GI & Reflections Ladder (DDGI + SSR on H2-H3; RAY_QUERY RT Reflections/Shadows/Surfel GI on H4-H5)",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
       "depends_on": ["WP-SOTA-07", "WP-SOTA-10"],
-      "status": "IN_PROGRESS",
-      "redirect_count": 0,
+      "status": "REDIRECTED",
+      "redirect_count": 1,
       "required_probes": ["cornell_gi", "mirror_sphere_ibl", "pass_trace_reachability"],
       "required_aovs": ["beauty", "indirect"],
       "acceptance_criteria": [
@@ -399,22 +435,24 @@
         "cornell_gi probe passes occluded indirect color-bleed luminance delta > 0.04 linear"
       ],
       "evidence": [],
-      "escalation_log": []
+      "escalation_log": [
+        "2026-12-20 Trigger #4 (Cross-Repo DDGI+BRDF Atlas ABI, BVH/SSR/RT Physics & Visual Audit) — Independent QA (REDIRECT) + Principal Graphics Architect (pro, ARCHITECT VERDICT REMEDIATE). Binding directive: (1) fix RtGiUniformGpu counts.z/w swap in gi_reflections_dispatch.rs:129 (RT_SURFEL_BUCKET_COUNT vs scene_light_count) & make surfel cache accumulation race-free with GPU bucket-spread verification; (2) eliminate DDGI probe-grid polka-dot blotching & dead-probe smudges (store probe validity alpha in ddgi_blend.wgsl, skip invalid probes in mesh.wgsl, fix Majercik backface weight dot*0.5+0.5, replace pow(0.0, 8/16) with explicit multiplies, increase warmup convergence, clear Bands 0/1 deterministically, root-cause & eliminate 2x2 black dot at (113..114, 111..112) in cornell_gi.png); (3) fix RT soft-shadow isolation (modulate direct sun only, not indirect/ambient/emissive), add local-light BVH shadow rays in rt_bvh_gi.wgsl, fix 0.45*ibl_fallback double-counted reflection energy & HZB cell-boundary stepping in ssr_hiz.wgsl; (4) wire RT_RAY_QUERY_GI_WGSL with scene_lights parity + BLAS/TLAS dispatch on EXPERIMENTAL_RAY_QUERY adapters (keeping rt_bvh_gi fallback on llvmpipe); (5) Band-2 BRDF LUT strict texel-center clamp, reuse f32_to_f16_bits, and trilinear multi-bounce in ddgi_trace.wgsl."
+      ]
     },
     {
       "id": "WP-SOTA-16",
       "phase": 3,
-      "title": "Catmull-Rom TAA, MSAA, Froxel Volumetric Fog, Aerial LUT & Optical Camera Post-Stack",
+      "title": "Catmull-Rom TAA, Correlated Wind Multi-Physics, Fauna/Cross-Spectrum Observer Lenses & Optical Post-Stack",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB"],
-      "depends_on": ["WP-SOTA-08", "WP-SOTA-15"],
+      "depends_on": ["WP-SOTA-08", "WP-SOTA-12B", "WP-SOTA-14", "WP-SOTA-15"],
       "status": "OPEN",
       "redirect_count": 0,
-      "required_probes": ["taa_subpixel_convergence", "volumetric_aerial_sync"],
+      "required_probes": ["taa_subpixel_convergence", "volumetric_aerial_sync", "correlated_wind_six_coupling_probe", "fauna_sensorium_lens_probe"],
       "required_aovs": ["beauty", "indirect"],
       "acceptance_criteria": [
-        "temporal_resolve.wgsl upgraded from nearest textureLoad to sub-pixel jittered Catmull-Rom bicubic reprojection + variance clamp + CAS sharpening, plus MSAA 4x option",
-        "Sky-synced aerial-perspective LUT + froxel volumetric fog & shadowed light shafts + refracted/reflected water",
-        "Physical DOF, motion blur, auto-exposure histogram, 3D LUT color grading, and OUT-05 Harding <3Hz safety pass wired"
+        "temporal_resolve.wgsl upgraded from nearest textureLoad to sub-pixel jittered Catmull-Rom bicubic reprojection + variance clamp + CAS sharpening, plus MSAA 4x option; sky-synced aerial-perspective LUT + froxel volumetric fog & shadowed light shafts + refracted/reflected water (including screen-space refraction pass for MAT5 glass); physical DOF, motion blur, auto-exposure histogram, 3D LUT color grading, and OUT-05 Harding <3Hz safety pass wired",
+        "Replaces isolated two-sine BiomeWindUniform sway (biome_grass.wgsl) and sin(time) wiggle (mesh.wgsl) with unified GPU CorrelatedWindField (FluidPressureField u(x,t), P(x,t)) steerable by compact InstructiveDirectionEnvelope uniforms (VibeScript aura/pulse ABI) driving all 6 couplings: (1) phase-lagged cohort aero-mechanics (EI proportional to r^4), (2) forced convective cooling H=h_c(u)*(T_s-T_a) verified on the Black vs. White probe + free thermal buoyancy plumes, (3) evaporative/stomatal latent flux LE, (4) particulate/pollen/smoke advection, (5) GPU-reduced foliar flutter kinetic energy driving .qac aero-acoustic synthesis (no static wind loops), and (6) capillary water Fresnel sun-glint in water.wgsl",
+        "Exposes selectable FaunaSensoriumProfile (pollinator/avian UV 300-400 nm, thermal LWIR, Stokes polarization, geomagnetic inclination) and AssistiveCrossSpectrumLens observer passes in output_transform.wgsl / OUT-01..06, and enforces bounded command encoder + persistent staging buffer pools"
       ],
       "evidence": [],
       "escalation_log": []
@@ -424,7 +462,7 @@
       "phase": 3,
       "title": "End-to-End Anvil H0-H5 Specializer Wiring & Same-Master Multi-Tier Visual Parity Suite",
       "repos": ["mediaprophet/anvil", "mediaprophet/etalon", "mediaprophet/qualiaDB"],
-      "depends_on": ["WP-SOTA-13", "WP-SOTA-14", "WP-SOTA-15", "WP-SOTA-16"],
+      "depends_on": ["WP-SOTA-12B", "WP-SOTA-13B", "WP-SOTA-14", "WP-SOTA-15", "WP-SOTA-16"],
       "status": "OPEN",
       "redirect_count": 0,
       "required_probes": ["multi_tier_h0_h1_h3_h5_parity", "zero_fallback_enforcement"],
@@ -439,16 +477,17 @@
     {
       "id": "WP-SOTA-18",
       "phase": 4,
-      "title": "Live Hot-Reloaded Look-Dev Studio & H0-H6/Multi-Display Tier Emulator in Poet & Webizen Browser",
+      "title": "Live Hot-Reloaded Look-Dev Studio, M0-M3 Assistive Diagnostics & Multi-Lens Tier Emulator in Poet & Webizen Browser",
       "repos": ["mediaprophet/poet", "mediaprophet/webizen-browser", "mediaprophet/Aether", "mediaprophet/synth"],
       "depends_on": ["WP-SOTA-17"],
       "status": "OPEN",
       "redirect_count": 0,
-      "required_probes": ["live_lookdev_zero_rebuild"],
+      "required_probes": ["live_lookdev_zero_rebuild", "spp_hospitality_and_lens_switch"],
       "required_aovs": ["beauty"],
       "acceptance_criteria": [
-        "Interactive sliders/inspectors update sun/sky, exposure/AgX/ACES/LUT, Material DAG parameters, scatter density, and camera lens live with zero Rust/WASM rebuilds",
-        "One-click viewport emulator switches between H0 Phone, H1 Mobile, H3 Desktop, H5 Cinema, and H6MultiDisplay (multi-monitor / wall / dome) preview"
+        "Interactive sliders/inspectors update sun/sky, exposure/AgX/ACES/LUT, Material DAG parameters, scatter density, FaunaSensoriumProfile, and camera lens live with zero Rust/WASM rebuilds",
+        "One-click emulator switches between H0 Phone, H1 Mobile, H3 Desktop, H5 Cinema, and H6MultiDisplay (multi-monitor / wall / dome) previews",
+        "Displays unobtrusive M0-M3 commons maturity & epistemic-confidence badges, toggleable Source Whisper (oa:Annotation -> .q42), assistive diagnostics (HEX/sRGB & blind-mesh fallback warnings, empirical .m64 range helpers, PC-PAYDOWN-1.0 ODRL attribution), serene-hospitality-default, and instant one-click switching between Spatial Lens (including Assistive Micro Lens), Page Lens, and Map Lens (retiring legacy '3D Scene'/'3D Asset' UI copy)"
       ],
       "evidence": [],
       "escalation_log": []
@@ -456,16 +495,17 @@
     {
       "id": "WP-SOTA-19",
       "phase": 4,
-      "title": "Canonical Permissive-Commons PBR & Spectral Material Library (30+ Hero Materials)",
+      "title": "Canonical Permissive-Commons Matter-64 & Spectral Material Library (30+ Hero Materials) + Phase 3 Reference Vertical Slice",
       "repos": ["mediaprophet/ecopunk", "mediaprophet/synth", "mediaprophet/hypermedia-production"],
-      "depends_on": ["WP-SOTA-13", "WP-SOTA-18"],
+      "depends_on": ["WP-SOTA-12B", "WP-SOTA-13B", "WP-SOTA-18"],
       "status": "OPEN",
       "redirect_count": 0,
-      "required_probes": ["hmc_texture_integrity", "mat5_optical_layers_probe"],
+      "required_probes": ["hmc_texture_integrity", "mat5_optical_layers_probe", "reference_vertical_slice_tree_and_thermal"],
       "required_aovs": ["beauty", "albedo", "normal", "orm"],
       "acceptance_criteria": [
-        "30+ authored procedural DAG + 2K-4K tiled KTX2 + .emf spectral materials (barks, granite/sandstone/basalt, cobble/silt, leaf litter, foliage cards, water, timber, textiles, glass/metals)",
-        "Every material passes visual QA on standardized shader-ball + biome test scenes under ETALON_STRICT_NO_FALLBACK=1"
+        "30+ authored procedural DAG + 2K-4K tiled KTX2 + .emf spectral materials (barks, granite/sandstone/basalt, cobble/silt, leaf litter, foliage cards, water, timber, textiles, glass/metals), each shipping calibrated Matter64Record constitutive/thermal constants (rho, E, G, c_p, k, alpha_solar, eps_lwir), honest M0-M3 commons maturity tags, and mediaprophet/license PC-PAYDOWN-1.0 ODRL metadata",
+        "Delivers the Phase 3 Reference Vertical Slice: a multi-cohort tree STEM-E (diameter-grouped branches EI proportional to r^4 + foliar saponin profile) bristling under an advecting CorrelatedWindField driving .qac aero-acoustic rustle alongside the Black vs. White solar-heated & wind-cooled vehicle panel / water container benchmark with zero CPU readbacks",
+        "Every material and benchmark passes visual QA under ETALON_STRICT_NO_FALLBACK=1"
       ],
       "evidence": [],
       "escalation_log": []
