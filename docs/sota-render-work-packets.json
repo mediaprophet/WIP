@@ -340,8 +340,8 @@
       "title": "Closed-Loop .emf <-> .m64 Radiative-Thermal Energy Conservation & Full-Spectrum Wave-State ABI",
       "repos": ["mediaprophet/etalon", "mediaprophet/qualiaDB", "mediaprophet/hypermedia-production"],
       "depends_on": ["WP-SOTA-12"],
-      "status": "IN_PROGRESS",
-      "redirect_count": 0,
+      "status": "ACCEPTED",
+      "redirect_count": 1,
       "required_probes": ["differential_solar_heating_black_vs_white", "pass_trace_reachability"],
       "required_aovs": ["beauty", "albedo", "indirect"],
       "acceptance_criteria": [
@@ -349,8 +349,19 @@
         "GPU surface/volume kernels enforce spectral conservation rho(lambda) + tau(lambda) + alpha(lambda) = 1: absorbed radiative flux P_abs = integral alpha(lambda)*E_inc(lambda) dlambda accumulates into GPU .m64 thermal energy (delta-Q -> delta-T) and drives Kirchhoff/Planck LWIR thermal re-emission eps(lambda,T)=alpha(lambda,T) rather than discarding absorbed flux",
         "Mandatory Differential Solar-Heating Probe (Black vs. White Water Container / Vehicle Panel under 1,000 W/m^2 solar irradiance; carbon-black alpha_solar~=0.95 vs titanium-white alpha_solar~=0.18, eps_lwir~=0.93-0.95) passes: emergent dark vs. bright reflection AND substantially faster .m64 delta-T heating, thermal conduction into contained fluid/interior, and stronger LWIR .emf emission on the black container"
       ],
-      "evidence": [],
-      "escalation_log": []
+      "evidence": [
+        "etalon@0.0.41.6:d03b5b75d94b452532e4094e9a479204e6ca2b92",
+        "qualiaDB@0.0.41.6:aab9348043d1eecec28d06d53e6b82e7c346fbf9",
+        "hypermedia-production@0.0.41.6:4a8719f998fd7555803aa99e359d1b2d0ccb9f02",
+        "etalon-render: 727 + 2 GPU tests passing (frozen Matter64Record 64B align 64 & EmfWaveState 80B align 16, arbitrary-interval WavebandProfile, race-free ping-pong thermal_emf.wgsl WGSL/SPIR-V/ABI verified, dimensionally consistent Stokes S0 in W/m^2, optical refractive_index_real preserved, full 15-field Matter64Record + reciprocal topology + ThermalEnvUniform fail-closed validation, WebGL2 ES300 <= 14/14 TUs preserved)",
+        "qualia-core-db: 13/13 container_10d::material_ (MM64 sidecar + MAT1-MAT5 backward compat) + 1/1 viewport_shader_prism_tests + 3/3 sota_optical_probes passing under ETALON_STRICT_NO_FALLBACK=1 (thermal_emf_solve dispatches=360, black +26.43K / water +7.60K vs white +3.50K / water +1.00K, 9.83x beauty & 5.94x LWIR contrast, water n=1.333 preserved, conduction pair residual=0.0 J, f64 RK4 drift=0.00163 K, 0 fallbacks)",
+        "hypermedia-production: 6/6 asset-production-vibe compile_10d_pbr tests passing (bind_wave_matter_preset_to_mat5 + MM64 round-trip + MAT5 backward compat)",
+        "Tier-3 Principal Graphics Architect (pro): ARCHITECT VERDICT APPROVE (Redirect #1); Independent Adversarial QA Reviewer: QA VERDICT PASS"
+      ],
+      "escalation_log": [
+        "2026-12-20 Trigger #4 (Cross-Repo .m64/.emf ABI & Physics Review) — Principal Graphics Architect (pro, ARCHITECT VERDICT REDIRECT) + Independent Adversarial QA (QA VERDICT FAIL). Binding directive: (1) fix Stokes S0 unit mixing via pi*delta_lambda_um hemispherical exitance in W/m^2, preserve optical refractive_index_real via ping-pong wave_in->wave_out (never overwrite water n=1.333 with static DC sqrt(eps_r)), drive Planck wavelengths from active WavebandProfile in ThermalEnvUniform (80B) instead of hardcoded 4/10 um, and account for inc_hi.zw + tau across all 8 bands; (2) validate all 15 f32 fields in Matter64Record::validate(); (3) enforce fail-closed ThermalNodeTopology, reciprocal symmetric coupling (mutual COUPLED_NEIGHBOR & matching area/h_internal), ThermalEnvUniform bounds, and Kirchhoff parity in both ThermalEmfGpu::configure and solve_thermal_emf_reference (removing assert_eq! panics); (4) harden MM64 sidecar bounds (non-negative radiance, physical Stokes, profile_id match, BROADBAND_SOLAR_THERMAL RGB guard).",
+        "2026-12-20 Redirect #1 Re-Audit — Principal Graphics Architect (pro): ARCHITECT VERDICT APPROVE (7-significant-digit independent f64 parity); Independent Adversarial QA Reviewer: QA VERDICT PASS."
+      ]
     },
     {
       "id": "WP-SOTA-13",
