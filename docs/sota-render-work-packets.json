@@ -400,8 +400,8 @@
       "title": "Header-Discoverable qhmc:OntologicalIndex, Multi-Scale Meronymy, Tier-0..4 Streaming & M0-M3 Maturity Gate",
       "repos": ["mediaprophet/qualiaDB", "mediaprophet/anvil", "mediaprophet/hypermedia-production", "mediaprophet/synth"],
       "depends_on": ["WP-SOTA-13"],
-      "status": "IN_PROGRESS",
-      "redirect_count": 0,
+      "status": "ACCEPTED",
+      "redirect_count": 2,
       "required_probes": ["hmc_ontological_index_range_read", "hmc_maturity_gate_fail_closed"],
       "required_aovs": ["beauty"],
       "acceptance_criteria": [
@@ -409,8 +409,21 @@
         "Encodes multi-scale meronymy (hasStructuralPart, hostsMicroOrganism, hasCellularSample) + [scale_min_m, scale_max_m] for Assistive Micro Lens uplift (10^2 m -> 10^-3 m -> 10^-6 m), 5-tier (Tier-0..4) 4 KB chunk offset table, StructuralCohortSelector directory, and full-spectrum .emf + .qac (infrasound/audible/ultrasound/seismic) WavebandCoverageDescriptor + qrel:transducesWaveBetween (superseding 3-band AcousticAnchors while keeping read compatibility)",
         "Enforces mandatory M0-M3 CommonsMaturityTier with fail-closed rejection of probabilistic AI self-attestation for M2/M3 or M2/M3 relying on legacy HEX/sRGB fallbacks"
       ],
-      "evidence": [],
-      "escalation_log": []
+      "evidence": [
+        "anvil@0.0.41.6:497a44fc14b5",
+        "qualiaDB@0.0.41.6:d538f32bb580",
+        "hypermedia-production@0.0.41.6:f93224c7326eb217d69f9efa1113ba4f80b52d2c",
+        "synth@0.0.41.6:a5988868611251890aa0540ce22e6a44f924558c",
+        "anvil: no_std hmc_streaming.rs + maturity_gate.rs + anvil-gpu tier budgets passing (QA PASS)",
+        "qualiaDB: ontological_index.rs, ontological_validate.rs (Kahn cycle check, RFC 8949 canonical CBOR, M0-M3 fail-closed gate), ontological_range.rs (byte-range read reusing stream::index), cbor_ld_manifest.rs (parcel_key wire flip with payload_key serde alias, Option<AcousticAnchors>), qualia-semantic-library migrated from ZIP writer to 4 KB QBDL v1 with bounded legacy ZIP reader & cached entries (Architect APPROVE + QA PASS)",
+        "hypermedia-production: hmc_chronicle_packager.rs canonical QBDL v1 + qhmc:OntologicalIndex packaging + Track B vibe_tools.rs match arms (Architect APPROVE + QA PASS)",
+        "synth: src/production/ontological_verify.rs + src/model_validation.rs fail-closed header-first QBDL v1 verification (26/26 production:: & model_validation:: tests passing including flags_zero_bundle_with_forged_ontological_index_fails_closed, hmc_ontological_index_range_read, hmc_maturity_gate_fail_closed, rejects_legacy_zip_hmc_fail_closed)",
+        "Tier-3 Principal Graphics Architect (pro): ARCHITECT VERDICT APPROVE (qualiaDB, hypermedia-production, synth Redirect #2); Independent Adversarial QA Reviewer: QA VERDICT PASS"
+      ],
+      "escalation_log": [
+        "2026-12-20 Redirect #1 — Principal Graphics Architect (pro) + Independent QA required reusing stream::index admission in ontological_range.rs, Kahn cycle detection & RFC 8949 canonical CBOR in ontological_validate.rs, flipping parcel_key + Option<AcousticAnchors>, bounding legacy ZIP reads in qualia-semantic-library, and wiring header-first .hmc verification into synth. Resolved and approved for qualiaDB and hypermedia-production.",
+        "2026-12-20 Redirect #2 (synth) — Principal Graphics Architect (pro) flagged fail-open swallow of 'is not aligned to 4096 bytes' into Ok(None) in synth/src/production/ontological_verify.rs. Fixed to inspect flags==0 footers via stream::index and fail closed if manifest/ontological_index.cborld is present or flags are invalid, with defense-in-depth in model_validation.rs and regression test flags_zero_bundle_with_forged_ontological_index_fails_closed. Principal Graphics Architect (pro): ARCHITECT VERDICT APPROVE."
+      ]
     },
     {
       "id": "WP-SOTA-14",
@@ -418,7 +431,7 @@
       "title": "Hierarchical Meshlet Cluster DAG (MSHL v2), GPU Screen-Error LOD & Addressable Structural Cohort Compute",
       "repos": ["mediaprophet/qualiaDB", "mediaprophet/etalon", "mediaprophet/hypermedia-production"],
       "depends_on": ["WP-SOTA-10", "WP-SOTA-13B"],
-      "status": "OPEN",
+      "status": "IN_PROGRESS",
       "redirect_count": 0,
       "required_probes": ["meshlet_watertight_probe", "master_lod0_integrity", "cohort_euler_bernoulli_compute_probe"],
       "required_aovs": ["beauty", "lod_heatmap"],
