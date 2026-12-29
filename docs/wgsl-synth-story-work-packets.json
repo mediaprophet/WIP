@@ -1,0 +1,150 @@
+{
+  "schema_version": "2.0.0",
+  "created": "2026-12-15",
+  "branch": "0.0.41.6",
+  "standard": "STD-ETALON-WESL-SOTA-2026-12-12",
+  "plan_doc": "docs/WGSL-ANVIL-SYNTH-STORY-FULL-IMPLEMENTATION-PLAN.md",
+  "wesl_archetype_coverage": {
+    "total_archetypes": 256,
+    "domains": {
+      "OUT": 6,
+      "BIO": 30,
+      "FAU": 34,
+      "FLO": 28,
+      "ECO": 32,
+      "COS": 24,
+      "SEN": 14,
+      "QNT": 14,
+      "POI": 22,
+      "STU": 28,
+      "VEC": 24
+    },
+    "sota_extensions": [
+      "wavefront_pathtrace_restir_di_gi_pt_spectral_mis_stokes",
+      "meshlet_cluster_dag_visbuffer_hybrid_10d_3dgs_adjoint_autodiff",
+      "spatial_audio_fdtd_ambisonics_hrtf"
+    ]
+  },
+  "zero_mock_policy": {
+    "forbid_math_helper_only_archetypes": true,
+    "forbid_synthetic_pixel_ramps": true,
+    "forbid_sine_wave_audio_placeholders": true,
+    "forbid_fake_binary_blobs": true,
+    "forbid_hardcoded_pass_gates": true,
+    "forbid_cpu_mirror_only_gpu_oracles": true,
+    "forbid_static_demo_ui_panels": true,
+    "forbid_caller_boolean_security_fallbacks": true
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "title": "Anvil-Etalon Live Specialization, Standalone Gate CLI, Reference Kernels & ABI",
+      "parallel_workers": 4,
+      "packets": [
+        { "id": "WP-R1-01", "model": "pro", "repo": "c:/github/etalon", "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_linker.rs", "crates/etalon-wgsl-forge/src/wesl_stdlib/anvil_bridge.rs", "crates/etalon-wgsl-forge/src/wesl_stdlib/artistic_debug.wesl", "crates/etalon-wgsl-forge/Cargo.toml"], "depends_on": [], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_linker" },
+        { "id": "WP-R1-02", "model": "pro", "repo": "c:/github/etalon", "owned_paths": ["crates/etalon-gate-validator/"], "depends_on": [], "verification_cmd": "cargo test -p etalon-gate-validator" },
+        { "id": "WP-R1-03", "model": "pro", "repo": "c:/github/etalon", "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_domains/ref_bio27_tissue.wesl", "crates/etalon-wgsl-forge/src/wesl_domains/ref_flo11_20_foliar.wesl", "crates/etalon-wgsl-forge/src/wesl_domains/ref_cos16_19_kerr.wesl"], "depends_on": [], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_domains" },
+        { "id": "WP-R1-04", "model": "inherit", "repo": "c:/github/etalon", "secondary_repos": ["c:/github/qualiaDB"], "owned_paths": ["etalon/crates/etalon-wgsl-forge/src/wesl_stdlib/containers.wesl", "etalon/crates/etalon-wgsl-forge/src/wesl_stdlib/host_types.rs", "qualiaDB/crates/qualia-core-db/src/wgsl_forge/abi_exports.rs"], "depends_on": [], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib host_types" }
+      ]
+    },
+    {
+      "round": 2,
+      "title": "Live OUT-01..06 Passes, GPU Stage 4 Oracles & SOTA Core Extensions",
+      "parallel_workers": 4,
+      "packets": [
+        { "id": "WP-R2-01", "model": "pro", "repo": "c:/github/etalon", "archetypes": ["OUT-01..06"], "owned_paths": ["crates/etalon-render/src/shaders/output_transform.wgsl", "crates/etalon-render/src/passes/output_adaptation.rs", "crates/etalon-render/Cargo.toml"], "depends_on": ["WP-R1-01"], "verification_cmd": "cargo test -p etalon-render --lib output_adaptation" },
+        { "id": "WP-R2-02", "model": "pro", "repo": "c:/github/etalon", "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_domains/gpu_oracles.rs", "crates/etalon-wgsl-forge/tests/stage4_gpu_oracles.rs"], "depends_on": ["WP-R1-01", "WP-R1-04"], "verification_cmd": "cargo test -p etalon-wgsl-forge --test stage4_gpu_oracles" },
+        { "id": "WP-R2-03", "model": "pro", "repo": "c:/github/etalon", "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_sota/wavefront_restir/", "crates/etalon-render/src/passes/wavefront_pathtrace.rs"], "depends_on": ["WP-R1-01", "WP-R1-04"], "verification_cmd": "cargo test -p etalon-render --lib wavefront_pathtrace" },
+        { "id": "WP-R2-04", "model": "pro", "repo": "c:/github/etalon", "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_sota/visbuffer_autodiff/", "crates/etalon-render/src/passes/visbuffer_hybrid.rs"], "depends_on": ["WP-R1-01", "WP-R1-04"], "verification_cmd": "cargo test -p etalon-render --lib visbuffer_hybrid" }
+      ]
+    },
+    {
+      "round": 3,
+      "title": "100% Domain I (BIO-01..30) & Domain II (FAU-01..34) GPU Kernel Triads",
+      "parallel_workers": 4,
+      "packets": [
+        { "id": "WP-R3-01", "model": "pro", "repo": "c:/github/etalon", "archetypes": ["BIO-01..16"], "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_triads/bio_cellular/"], "depends_on": ["WP-R1-01", "WP-R1-04"], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_triads::bio_cellular" },
+        { "id": "WP-R3-02", "model": "pro", "repo": "c:/github/etalon", "archetypes": ["BIO-17..30"], "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_triads/bio_clinical/"], "depends_on": ["WP-R1-01", "WP-R1-03", "WP-R1-04"], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_triads::bio_clinical" },
+        { "id": "WP-R3-03", "model": "pro", "repo": "c:/github/etalon", "archetypes": ["FAU-01..17"], "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_triads/fau_biomech/"], "depends_on": ["WP-R1-01", "WP-R1-04"], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_triads::fau_biomech" },
+        { "id": "WP-R3-04", "model": "pro", "repo": "c:/github/etalon", "archetypes": ["FAU-18..34"], "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_triads/fau_appearance/"], "depends_on": ["WP-R1-01", "WP-R1-04"], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_triads::fau_appearance" }
+      ]
+    },
+    {
+      "round": 4,
+      "title": "100% Domain III (FLO-01..28) & Domain IV (ECO-01..32) GPU Kernel Triads",
+      "parallel_workers": 4,
+      "packets": [
+        { "id": "WP-R4-01", "model": "pro", "repo": "c:/github/etalon", "archetypes": ["FLO-01..14"], "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_triads/flo_dynamics/"], "depends_on": ["WP-R1-01", "WP-R1-03", "WP-R1-04"], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_triads::flo_dynamics" },
+        { "id": "WP-R4-02", "model": "pro", "repo": "c:/github/etalon", "archetypes": ["FLO-15..28"], "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_triads/flo_radiative/"], "depends_on": ["WP-R1-01", "WP-R1-03", "WP-R1-04"], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_triads::flo_radiative" },
+        { "id": "WP-R4-03", "model": "pro", "repo": "c:/github/etalon", "archetypes": ["ECO-01..16"], "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_triads/eco_geosphere/"], "depends_on": ["WP-R1-01", "WP-R1-04"], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_triads::eco_geosphere" },
+        { "id": "WP-R4-04", "model": "pro", "repo": "c:/github/etalon", "archetypes": ["ECO-17..32"], "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_triads/eco_atmosphere/"], "depends_on": ["WP-R1-01", "WP-R1-04"], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_triads::eco_atmosphere" }
+      ]
+    },
+    {
+      "round": 5,
+      "title": "100% Domain V (COS-01..24), Domain VI (SEN-01..14) & Domain VII (QNT-01..14) GPU Kernel Triads",
+      "parallel_workers": 4,
+      "packets": [
+        { "id": "WP-R5-01", "model": "pro", "repo": "c:/github/etalon", "archetypes": ["COS-01..12"], "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_triads/cos_planetary/"], "depends_on": ["WP-R1-01", "WP-R1-04"], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_triads::cos_planetary" },
+        { "id": "WP-R5-02", "model": "pro", "repo": "c:/github/etalon", "archetypes": ["COS-13..24"], "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_triads/cos_relativistic/", "crates/etalon-wgsl-forge/src/wesl_domains/archetype_table.rs"], "depends_on": ["WP-R1-01", "WP-R1-03", "WP-R1-04"], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_triads::cos_relativistic" },
+        { "id": "WP-R5-03", "model": "pro", "repo": "c:/github/etalon", "archetypes": ["SEN-01..14"], "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_triads/sen_empirical/"], "depends_on": ["WP-R1-01", "WP-R1-04", "WP-R2-04"], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_triads::sen_empirical" },
+        { "id": "WP-R5-04", "model": "pro", "repo": "c:/github/etalon", "archetypes": ["QNT-01..14"], "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_triads/qnt_l6/"], "depends_on": ["WP-R1-01", "WP-R1-04"], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_triads::qnt_l6" }
+      ]
+    },
+    {
+      "round": 6,
+      "title": "100% Domain VIII (POI-01..22), Domain IX (STU-01..28) & Domain X (VEC-01..24) GPU Kernel Triads",
+      "parallel_workers": 4,
+      "packets": [
+        { "id": "WP-R6-01", "model": "pro", "repo": "c:/github/etalon", "archetypes": ["POI-01..22"], "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_triads/poi_made_world/"], "depends_on": ["WP-R1-01", "WP-R1-04"], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_triads::poi_made_world" },
+        { "id": "WP-R6-02", "model": "pro", "repo": "c:/github/etalon", "archetypes": ["STU-01..14"], "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_triads/stu_optics/"], "depends_on": ["WP-R1-01", "WP-R2-03"], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_triads::stu_optics" },
+        { "id": "WP-R6-03", "model": "pro", "repo": "c:/github/etalon", "archetypes": ["STU-15..28"], "owned_paths": ["crates/etalon-wgsl-forge/src/wesl_triads/stu_grade_qc/"], "depends_on": ["WP-R1-01", "WP-R2-01"], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_triads::stu_grade_qc" },
+        { "id": "WP-R6-04", "model": "pro", "repo": "c:/github/etalon", "secondary_repos": ["c:/github/hypermedia-production"], "archetypes": ["VEC-01..24"], "owned_paths": ["etalon/crates/etalon-wgsl-forge/src/wesl_triads/vec_compute/", "hypermedia-production/crates/vector-compute-shaders/"], "depends_on": ["WP-R1-01", "WP-R1-04"], "verification_cmd": "cargo test -p etalon-wgsl-forge --lib wesl_triads::vec_compute" }
+      ]
+    },
+    {
+      "round": 7,
+      "title": "Synth Storytelling Volume I: Multi-Modal Ingestion, Audience Rhetoric & Bible/Breakdown",
+      "parallel_workers": 4,
+      "packets": [
+        { "id": "WP-R7-01", "model": "pro", "repo": "c:/github/synth", "secondary_repos": ["c:/github/hypermedia-production"], "owned_paths": ["src/story/multimodal_ingest.rs", "src/story/ingest_and_audience.rs"], "depends_on": ["WP-R1-04"], "verification_cmd": "cargo test --lib story::multimodal_ingest" },
+        { "id": "WP-R7-02", "model": "pro", "repo": "c:/github/synth", "secondary_repos": ["c:/github/qualiaDB"], "owned_paths": ["synth/src/story/audience_compiler.rs", "qualiaDB/crates/qualia-core-db/src/story_bible/audience_graph.rs"], "depends_on": ["WP-R1-04"], "verification_cmd": "cargo test --lib story::audience_compiler" },
+        { "id": "WP-R7-03", "model": "inherit", "repo": "c:/github/synth", "owned_paths": ["src/story/bible_schema.rs", "src/story/bible_and_script.rs"], "depends_on": [], "verification_cmd": "cargo test --lib story::bible_schema" },
+        { "id": "WP-R7-04", "model": "inherit", "repo": "c:/github/synth", "owned_paths": ["src/story/breakdown_cube.rs", "src/story/script_sync.rs"], "depends_on": [], "verification_cmd": "cargo test --lib story::breakdown_cube" }
+      ]
+    },
+    {
+      "round": 8,
+      "title": "Synth Storytelling Volume II: Colab Wave v3, Real ExternalBurstAdapter & GPU 3D Previs",
+      "parallel_workers": 4,
+      "packets": [
+        { "id": "WP-R8-01", "model": "pro", "repo": "c:/github/synth", "owned_paths": ["src/mcp_full/colab.rs", "src/providers/colab_v3_client.rs"], "depends_on": ["WP-R1-02"], "verification_cmd": "cargo test --lib providers::colab_v3_client" },
+        { "id": "WP-R8-02", "model": "pro", "repo": "c:/github/synth", "owned_paths": ["vendor/colab/colab_wave_v3.py", "vendor/colab/colab_worker.py", "vendor/colab/model-pins.json"], "depends_on": ["WP-R1-02", "WP-R8-01"], "verification_cmd": "pytest vendor/colab/tests/test_colab_wave_v3.py" },
+        { "id": "WP-R8-03", "model": "pro", "repo": "c:/github/synth", "owned_paths": ["src/providers/mod.rs", "src/providers/external_http.rs", "src/providers/scrubber.rs"], "depends_on": ["WP-R1-02"], "verification_cmd": "cargo test --lib providers" },
+        { "id": "WP-R8-04", "model": "pro", "repo": "c:/github/synth", "owned_paths": ["src/story/previs_gpu.rs", "src/story/previs_and_burst.rs"], "depends_on": ["WP-R2-01", "WP-R6-02"], "verification_cmd": "cargo test --lib story::previs_gpu" }
+      ]
+    },
+    {
+      "round": 9,
+      "title": "Synth Storytelling Volume II: Real Media Assembly, Playable CMAF, Spatial Audio/TTS & Print/C2PA",
+      "parallel_workers": 4,
+      "packets": [
+        { "id": "WP-R9-01", "model": "pro", "repo": "c:/github/synth", "secondary_repos": ["c:/github/etalon"], "owned_paths": ["etalon/crates/etalon-render/src/studio_story/studio_previs.rs", "synth/src/story/assembler.rs"], "depends_on": ["WP-R8-04", "WP-R6-03"], "verification_cmd": "cargo test --lib story::tests" },
+        { "id": "WP-R9-02", "model": "pro", "repo": "c:/github/synth", "owned_paths": ["src/story/video_cmaf_muxer.rs", "src/story/qac_emf_hmc.rs"], "depends_on": ["WP-R9-01"], "verification_cmd": "cargo test --lib story::video_cmaf_muxer" },
+        { "id": "WP-R9-03", "model": "pro", "repo": "c:/github/synth", "owned_paths": ["src/story/audio_pipeline.rs"], "depends_on": ["WP-R7-02"], "verification_cmd": "cargo test --lib story::audio_pipeline" },
+        { "id": "WP-R9-04", "model": "pro", "repo": "c:/github/synth", "secondary_repos": ["c:/github/hypermedia-production"], "owned_paths": ["src/story/wgsl_overlay_compositor.rs", "src/story/epub_and_pdfx4.rs"], "depends_on": ["WP-R6-04", "WP-R9-01", "WP-R9-03"], "verification_cmd": "cargo test --lib story::wgsl_overlay_compositor" }
+      ]
+    },
+    {
+      "round": 10,
+      "title": "Interactive Poet Story Studio, Webizen-Website Sync, GPU Visual Audit & Pin Cascade",
+      "parallel_workers": 4,
+      "packets": [
+        { "id": "WP-R10-01", "model": "pro", "repo": "c:/github/poet", "owned_paths": ["crates/poet-aether-ui/src/story_studio/"], "depends_on": ["WP-R7-01", "WP-R7-02", "WP-R8-01", "WP-R9-01"], "verification_cmd": "cargo test -p poet-aether-ui --lib story_studio" },
+        { "id": "WP-R10-02", "model": "inherit", "repo": "c:/github/webizen-website", "owned_paths": ["native/world-host/src/runtime/"], "depends_on": ["WP-R2-01", "WP-R2-02"], "verification_cmd": "cargo check --target wasm32-unknown-unknown" },
+        { "id": "WP-R10-03", "model": "pro", "repo": "c:/github/etalon", "secondary_repos": ["c:/github/synth"], "owned_paths": ["etalon/crates/etalon-render/tests/sota_visual_audit.rs"], "depends_on": ["WP-R2-03", "WP-R2-04", "WP-R6-04", "WP-R9-04"], "verification_cmd": "cargo test -p etalon-render --test sota_visual_audit" },
+        { "id": "WP-R10-04", "model": "inherit", "repo": "c:/github/WIP", "owned_paths": ["docs/CONSOLIDATED-WGSL-AND-SYNTH-STORYTELLING-MASTER-PLAN.md"], "depends_on": ["WP-R10-01", "WP-R10-02", "WP-R10-03"], "verification_cmd": "cargo test --locked" }
+      ]
+    }
+  ]
+}
